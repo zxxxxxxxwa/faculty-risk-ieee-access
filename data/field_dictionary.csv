@@ -1,0 +1,666 @@
+year,section,code,field,flag,title
+2012,HD,HD2012,UNITID,,Unique identification number of the institution
+2012,HD,HD2012,STABBR,,State abbreviation
+2012,HD,HD2012,SECTOR,,Sector of institution
+2012,HD,HD2012,DEGGRANT,,Degree-granting status
+2012,HD,HD2012,PSET4FLG,,Postsecondary and Title IV institution indicator
+2012,HD,HD2012,CYACTIVE,,Institution is active in current year
+2012,HD,HD2012,NEWID,,UNITID for merged schools
+2012,HD,HD2012,CLOSEDAT,,Date institution closed
+2012,HD,HD2012,MEDICAL,,Institution grants a medical degree
+2012,HD,HD2012,HDEGOFR1,,Highest degree offered
+2012,HD,HD2012,LOCALE,,Degree of urbanization (Urban-centric locale)
+2012,HD,HD2012,OBEREG,,Geographic region
+2012,IC,IC2012,UNITID,,Unique identification number of the institution
+2012,IC,IC2012,CALSYS,,Calendar system
+2012,FLAGS,FLAGS2012,UNITID,,Unique identification number of the institution
+2012,FLAGS,FLAGS2012,STAT_HR,,Response status of institution for Human Resources (HR) component
+2012,FLAGS,FLAGS2012,STAT_EAP,,Response status for EAP
+2012,FLAGS,FLAGS2012,STAT_EF,,Response status of institution - Fall enrollment
+2012,FLAGS,FLAGS2012,STAT_F,,Response status for Finance survey
+2012,FLAGS,FLAGS2012,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2012,FLAGS,FLAGS2012,IMP_EF,,Type of imputation method - Fall enrollment
+2012,FLAGS,FLAGS2012,IMP_F,,Type of imputation method Finance
+2012,FLAGS,FLAGS2012,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2012,FLAGS,FLAGS2012,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2012,FLAGS,FLAGS2012,PRCH_F,,Parent/child indicator for Finance survey
+2012,FLAGS,FLAGS2012,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2012,FLAGS,FLAGS2012,IDX_EF,,ID number of parent institution - Fall enrollment
+2012,FLAGS,FLAGS2012,IDX_F,,ID number of parent institution for Finance survey
+2012,FLAGS,FLAGS2012,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2012,FLAGS,FLAGS2012,FYBEG,,Beginning date of fiscal year covered (all finance)
+2012,FLAGS,FLAGS2012,FYEND,,End date of fiscal year covered (all finance)
+2012,FLAGS,FLAGS2012,TENURSYS,,Does institution have a tenure system
+2012,EAP,EAP2012,UNITID,,Unique identification number of the institution
+2012,EAP,EAP2012,EAPCAT,,Occupation and faculty/tenure status
+2012,EAP,EAP2012,EAPTOT,XEAPTOT,Total employees
+2012,EAP,EAP2012,EAPFT,XEAPFT,Full-time employees
+2012,EAP,EAP2012,EAPPT,XEAPPT,Part-time employees
+2012,EAP,EAP2012,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2012,EAP,EAP2012,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2012,SIS,S2012_SIS,UNITID,,Unique identification number of the institution
+2012,SIS,S2012_SIS,FACSTAT,,Faculty and tenure status
+2012,SIS,S2012_SIS,SISTOTL,XSISTOTL,All ranks
+2012,EF,EF2012A,UNITID,,Unique identification number of the institution
+2012,EF,EF2012A,EFALEVEL,,Level of student
+2012,EF,EF2012A,EFTOTLT,XEFTOTLT,Grand total
+2012,F1A,F1112_F1A,UNITID,,Unique identification number of the institution
+2012,F1A,F1112_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2012,F1A,F1112_F1A,F1B11,XF1B11,State appropriations
+2012,F1A,F1112_F1A,F1C011,XF1C011,Instruction - Current year total
+2012,F2,F1112_F2,UNITID,,Unique identification number of the institution
+2012,F2,F1112_F2,F2D01,XF2D01,Tuition and fees - Total
+2012,F2,F1112_F2,F2D03,XF2D03,State appropriations - Total
+2012,F2,F1112_F2,F2E011,XF2E011,Instruction-Total amount
+2013,HD,HD2013,UNITID,,Unique identification number of the institution
+2013,HD,HD2013,STABBR,,State abbreviation
+2013,HD,HD2013,SECTOR,,Sector of institution
+2013,HD,HD2013,DEGGRANT,,Degree-granting status
+2013,HD,HD2013,PSET4FLG,,Postsecondary and Title IV institution indicator
+2013,HD,HD2013,CYACTIVE,,Institution is active in current year
+2013,HD,HD2013,NEWID,,UNITID for merged schools
+2013,HD,HD2013,CLOSEDAT,,Date institution closed
+2013,HD,HD2013,MEDICAL,,Institution grants a medical degree
+2013,HD,HD2013,HDEGOFR1,,Highest degree offered
+2013,HD,HD2013,LOCALE,,Degree of urbanization (Urban-centric locale)
+2013,HD,HD2013,OBEREG,,Geographic region
+2013,IC,IC2013,UNITID,,Unique identification number of the institution
+2013,IC,IC2013,CALSYS,,Calendar system
+2013,FLAGS,FLAGS2013,UNITID,,Unique identification number of the institution
+2013,FLAGS,FLAGS2013,STAT_HR,,Response status of institution for Human Resources (HR) component
+2013,FLAGS,FLAGS2013,STAT_EAP,,Response status for EAP
+2013,FLAGS,FLAGS2013,STAT_EF,,Response status of institution - Fall enrollment
+2013,FLAGS,FLAGS2013,STAT_F,,Response status for Finance survey
+2013,FLAGS,FLAGS2013,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2013,FLAGS,FLAGS2013,IMP_EF,,Type of imputation method - Fall enrollment
+2013,FLAGS,FLAGS2013,IMP_F,,Type of imputation method Finance
+2013,FLAGS,FLAGS2013,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2013,FLAGS,FLAGS2013,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2013,FLAGS,FLAGS2013,PRCH_F,,Parent/child indicator for Finance survey
+2013,FLAGS,FLAGS2013,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2013,FLAGS,FLAGS2013,IDX_EF,,ID number of parent institution - Fall enrollment
+2013,FLAGS,FLAGS2013,IDX_F,,ID number of parent institution for Finance survey
+2013,FLAGS,FLAGS2013,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2013,FLAGS,FLAGS2013,FYBEG,,Beginning date of fiscal year covered (all finance)
+2013,FLAGS,FLAGS2013,FYEND,,End date of fiscal year covered (all finance)
+2013,FLAGS,FLAGS2013,TENURSYS,,Does institution have a tenure system
+2013,EAP,EAP2013,UNITID,,Unique identification number of the institution
+2013,EAP,EAP2013,EAPCAT,,Occupation and faculty/tenure status
+2013,EAP,EAP2013,EAPTOT,XEAPTOT,Total employees
+2013,EAP,EAP2013,EAPFT,XEAPFT,Full-time employees
+2013,EAP,EAP2013,EAPPT,XEAPPT,Part-time employees
+2013,EAP,EAP2013,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2013,EAP,EAP2013,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2013,SIS,S2013_SIS,UNITID,,Unique identification number of the institution
+2013,SIS,S2013_SIS,FACSTAT,,Faculty and tenure status
+2013,SIS,S2013_SIS,SISTOTL,XSISTOTL,All ranks
+2013,EF,EF2013A,UNITID,,Unique identification number of the institution
+2013,EF,EF2013A,EFALEVEL,,Level of student
+2013,EF,EF2013A,EFTOTLT,XEFTOTLT,Grand total
+2013,F1A,F1213_F1A,UNITID,,Unique identification number of the institution
+2013,F1A,F1213_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2013,F1A,F1213_F1A,F1B11,XF1B11,State appropriations
+2013,F1A,F1213_F1A,F1C011,XF1C011,Instruction - Current year total
+2013,F2,F1213_F2,UNITID,,Unique identification number of the institution
+2013,F2,F1213_F2,F2D01,XF2D01,Tuition and fees - Total
+2013,F2,F1213_F2,F2D03,XF2D03,State appropriations - Total
+2013,F2,F1213_F2,F2E011,XF2E011,Instruction-Total amount
+2014,HD,HD2014,UNITID,,Unique identification number of the institution
+2014,HD,HD2014,STABBR,,State abbreviation
+2014,HD,HD2014,SECTOR,,Sector of institution
+2014,HD,HD2014,DEGGRANT,,Degree-granting status
+2014,HD,HD2014,PSET4FLG,,Postsecondary and Title IV institution indicator
+2014,HD,HD2014,CYACTIVE,,Institution is active in current year
+2014,HD,HD2014,NEWID,,UNITID for merged schools
+2014,HD,HD2014,CLOSEDAT,,Date institution closed
+2014,HD,HD2014,MEDICAL,,Institution grants a medical degree
+2014,HD,HD2014,HDEGOFR1,,Highest degree offered
+2014,HD,HD2014,LOCALE,,Degree of urbanization (Urban-centric locale)
+2014,HD,HD2014,OBEREG,,Geographic region
+2014,IC,IC2014,UNITID,,Unique identification number of the institution
+2014,IC,IC2014,CALSYS,,Calendar system
+2014,FLAGS,FLAGS2014,UNITID,,Unique identification number of the institution
+2014,FLAGS,FLAGS2014,STAT_HR,,Response status of institution for Human Resources (HR) component
+2014,FLAGS,FLAGS2014,STAT_EAP,,Response status for EAP
+2014,FLAGS,FLAGS2014,STAT_EF,,Response status of institution - Fall enrollment
+2014,FLAGS,FLAGS2014,STAT_F,,Response status for Finance survey
+2014,FLAGS,FLAGS2014,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2014,FLAGS,FLAGS2014,IMP_EF,,Type of imputation method - Fall enrollment
+2014,FLAGS,FLAGS2014,IMP_F,,Type of imputation method Finance
+2014,FLAGS,FLAGS2014,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2014,FLAGS,FLAGS2014,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2014,FLAGS,FLAGS2014,PRCH_F,,Parent/child indicator for Finance survey
+2014,FLAGS,FLAGS2014,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2014,FLAGS,FLAGS2014,IDX_EF,,ID number of parent institution - Fall enrollment
+2014,FLAGS,FLAGS2014,IDX_F,,ID number of parent institution for Finance survey
+2014,FLAGS,FLAGS2014,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2014,FLAGS,FLAGS2014,FYBEG,,Beginning date of fiscal year covered (all finance)
+2014,FLAGS,FLAGS2014,FYEND,,End date of fiscal year covered (all finance)
+2014,FLAGS,FLAGS2014,TENURSYS,,Does institution have a tenure system
+2014,EAP,EAP2014,UNITID,,Unique identification number of the institution
+2014,EAP,EAP2014,EAPCAT,,Occupation and faculty/tenure status
+2014,EAP,EAP2014,EAPTOT,XEAPTOT,Total employees
+2014,EAP,EAP2014,EAPFT,XEAPFT,Full-time employees
+2014,EAP,EAP2014,EAPPT,XEAPPT,Part-time employees
+2014,EAP,EAP2014,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2014,EAP,EAP2014,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2014,SIS,S2014_SIS,UNITID,,Unique identification number of the institution
+2014,SIS,S2014_SIS,FACSTAT,,Faculty and tenure status
+2014,SIS,S2014_SIS,SISTOTL,XSISTOTL,All ranks
+2014,EF,EF2014A,UNITID,,Unique identification number of the institution
+2014,EF,EF2014A,EFALEVEL,,Level of student
+2014,EF,EF2014A,EFTOTLT,XEFTOTLT,Grand total
+2014,F1A,F1314_F1A,UNITID,,Unique identification number of the institution
+2014,F1A,F1314_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2014,F1A,F1314_F1A,F1B11,XF1B11,State appropriations
+2014,F1A,F1314_F1A,F1C011,XF1C011,Instruction - Current year total
+2014,F2,F1314_F2,UNITID,,Unique identification number of the institution
+2014,F2,F1314_F2,F2D01,XF2D01,Tuition and fees - Total
+2014,F2,F1314_F2,F2D03,XF2D03,State appropriations - Total
+2014,F2,F1314_F2,F2E011,XF2E011,Instruction-Total amount
+2015,HD,HD2015,UNITID,,Unique identification number of the institution
+2015,HD,HD2015,STABBR,,State abbreviation
+2015,HD,HD2015,SECTOR,,Sector of institution
+2015,HD,HD2015,DEGGRANT,,Degree-granting status
+2015,HD,HD2015,PSET4FLG,,Postsecondary and Title IV institution indicator
+2015,HD,HD2015,CYACTIVE,,Institution is active in current year
+2015,HD,HD2015,NEWID,,UNITID for merged schools
+2015,HD,HD2015,CLOSEDAT,,Date institution closed
+2015,HD,HD2015,MEDICAL,,Institution grants a medical degree
+2015,HD,HD2015,HDEGOFR1,,Highest degree offered
+2015,HD,HD2015,LOCALE,,Degree of urbanization (Urban-centric locale)
+2015,HD,HD2015,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2015,IC,IC2015,UNITID,,Unique identification number of the institution
+2015,IC,IC2015,CALSYS,,Calendar system
+2015,FLAGS,FLAGS2015,UNITID,,Unique identification number of the institution
+2015,FLAGS,FLAGS2015,STAT_HR,,Response status of institution for Human Resources (HR) component
+2015,FLAGS,FLAGS2015,STAT_EAP,,Response status for EAP
+2015,FLAGS,FLAGS2015,STAT_EF,,Response status of institution - Fall enrollment
+2015,FLAGS,FLAGS2015,STAT_F,,Response status for Finance survey
+2015,FLAGS,FLAGS2015,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2015,FLAGS,FLAGS2015,IMP_EF,,Type of imputation method - Fall enrollment
+2015,FLAGS,FLAGS2015,IMP_F,,Type of imputation method Finance
+2015,FLAGS,FLAGS2015,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2015,FLAGS,FLAGS2015,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2015,FLAGS,FLAGS2015,PRCH_F,,Parent/child indicator for Finance survey
+2015,FLAGS,FLAGS2015,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2015,FLAGS,FLAGS2015,IDX_EF,,ID number of parent institution - Fall enrollment
+2015,FLAGS,FLAGS2015,IDX_F,,ID number of parent institution for Finance survey
+2015,FLAGS,FLAGS2015,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2015,FLAGS,FLAGS2015,FYBEG,,Beginning date of fiscal year covered (all finance)
+2015,FLAGS,FLAGS2015,FYEND,,End date of fiscal year covered (all finance)
+2015,FLAGS,FLAGS2015,TENURSYS,,Does institution have a tenure system
+2015,EAP,EAP2015,UNITID,,Unique identification number of the institution
+2015,EAP,EAP2015,EAPCAT,,Occupation and faculty/tenure status
+2015,EAP,EAP2015,EAPTOT,XEAPTOT,Total employees
+2015,EAP,EAP2015,EAPFT,XEAPFT,Full-time employees
+2015,EAP,EAP2015,EAPPT,XEAPPT,Part-time employees
+2015,EAP,EAP2015,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2015,EAP,EAP2015,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2015,SIS,S2015_SIS,UNITID,,Unique identification number of the institution
+2015,SIS,S2015_SIS,FACSTAT,,Faculty and tenure status
+2015,SIS,S2015_SIS,SISTOTL,XSISTOTL,All ranks
+2015,EF,EF2015A,UNITID,,Unique identification number of the institution
+2015,EF,EF2015A,EFALEVEL,,Level of student
+2015,EF,EF2015A,EFTOTLT,XEFTOTLT,Grand total
+2015,F1A,F1415_F1A,UNITID,,Unique identification number of the institution
+2015,F1A,F1415_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2015,F1A,F1415_F1A,F1B11,XF1B11,State appropriations
+2015,F1A,F1415_F1A,F1C011,XF1C011,Instruction - Current year total
+2015,F2,F1415_F2,UNITID,,Unique identification number of the institution
+2015,F2,F1415_F2,F2D01,XF2D01,Tuition and fees - Total
+2015,F2,F1415_F2,F2D03,XF2D03,State appropriations - Total
+2015,F2,F1415_F2,F2E011,XF2E011,Instruction-Total amount
+2016,HD,HD2016,UNITID,,Unique identification number of the institution
+2016,HD,HD2016,STABBR,,State abbreviation
+2016,HD,HD2016,SECTOR,,Sector of institution
+2016,HD,HD2016,DEGGRANT,,Degree-granting status
+2016,HD,HD2016,PSET4FLG,,Postsecondary and Title IV institution indicator
+2016,HD,HD2016,CYACTIVE,,Institution is active in current year
+2016,HD,HD2016,NEWID,,UNITID for merged schools
+2016,HD,HD2016,CLOSEDAT,,Date institution closed
+2016,HD,HD2016,MEDICAL,,Institution grants a medical degree
+2016,HD,HD2016,HDEGOFR1,,Highest degree offered
+2016,HD,HD2016,LOCALE,,Degree of urbanization (Urban-centric locale)
+2016,HD,HD2016,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2016,IC,IC2016,UNITID,,Unique identification number of the institution
+2016,IC,IC2016,CALSYS,,Calendar system
+2016,FLAGS,FLAGS2016,UNITID,,Unique identification number of the institution
+2016,FLAGS,FLAGS2016,STAT_HR,,Response status of institution for Human Resources (HR) component
+2016,FLAGS,FLAGS2016,STAT_EAP,,Response status for EAP
+2016,FLAGS,FLAGS2016,STAT_EF,,Response status of institution - Fall enrollment
+2016,FLAGS,FLAGS2016,STAT_F,,Response status for Finance survey
+2016,FLAGS,FLAGS2016,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2016,FLAGS,FLAGS2016,IMP_EF,,Type of imputation method - Fall enrollment
+2016,FLAGS,FLAGS2016,IMP_F,,Type of imputation method Finance
+2016,FLAGS,FLAGS2016,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2016,FLAGS,FLAGS2016,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2016,FLAGS,FLAGS2016,PRCH_F,,Parent/child indicator - Finance
+2016,FLAGS,FLAGS2016,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2016,FLAGS,FLAGS2016,IDX_EF,,ID number of parent institution - Fall enrollment
+2016,FLAGS,FLAGS2016,IDX_F,,ID number of parent institution - Finance
+2016,FLAGS,FLAGS2016,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2016,FLAGS,FLAGS2016,FYBEG,,Beginning date of fiscal year covered (all finance)
+2016,FLAGS,FLAGS2016,FYEND,,End date of fiscal year covered (all finance)
+2016,FLAGS,FLAGS2016,TENURSYS,,Does institution have a tenure system
+2016,EAP,EAP2016,UNITID,,Unique identification number of the institution
+2016,EAP,EAP2016,EAPCAT,,Occupation and faculty/tenure status
+2016,EAP,EAP2016,EAPTOT,XEAPTOT,Total employees
+2016,EAP,EAP2016,EAPFT,XEAPFT,Full-time employees
+2016,EAP,EAP2016,EAPPT,XEAPPT,Part-time employees
+2016,EAP,EAP2016,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2016,EAP,EAP2016,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2016,SIS,S2016_SIS,UNITID,,Unique identification number of the institution
+2016,SIS,S2016_SIS,FACSTAT,,Faculty and tenure status
+2016,SIS,S2016_SIS,SISTOTL,XSISTOTL,All ranks
+2016,EF,EF2016A,UNITID,,Unique identification number of the institution
+2016,EF,EF2016A,EFALEVEL,,Level of student
+2016,EF,EF2016A,EFTOTLT,XEFTOTLT,Grand total
+2016,F1A,F1516_F1A,UNITID,,Unique identification number of the institution
+2016,F1A,F1516_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2016,F1A,F1516_F1A,F1B11,XF1B11,State appropriations
+2016,F1A,F1516_F1A,F1C011,XF1C011,Instruction - Current year total
+2016,F2,F1516_F2,UNITID,,Unique identification number of the institution
+2016,F2,F1516_F2,F2D01,XF2D01,Tuition and fees - Total
+2016,F2,F1516_F2,F2D03,XF2D03,State appropriations - Total
+2016,F2,F1516_F2,F2E011,XF2E011,Instruction-Total amount
+2017,HD,HD2017,UNITID,,Unique identification number of the institution
+2017,HD,HD2017,STABBR,,State abbreviation
+2017,HD,HD2017,SECTOR,,Sector of institution
+2017,HD,HD2017,DEGGRANT,,Degree-granting status
+2017,HD,HD2017,PSET4FLG,,Postsecondary and Title IV institution indicator
+2017,HD,HD2017,CYACTIVE,,Institution is active in current year
+2017,HD,HD2017,NEWID,,UNITID for merged schools
+2017,HD,HD2017,CLOSEDAT,,Date institution closed
+2017,HD,HD2017,MEDICAL,,Institution grants a medical degree
+2017,HD,HD2017,HDEGOFR1,,Highest degree offered
+2017,HD,HD2017,LOCALE,,Degree of urbanization (Urban-centric locale)
+2017,HD,HD2017,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2017,IC,IC2017,UNITID,,Unique identification number of the institution
+2017,IC,IC2017,CALSYS,,Calendar system
+2017,FLAGS,FLAGS2017,UNITID,,Unique identification number of the institution
+2017,FLAGS,FLAGS2017,STAT_HR,,Response status of institution for Human Resources (HR) component
+2017,FLAGS,FLAGS2017,STAT_EAP,,Response status for EAP
+2017,FLAGS,FLAGS2017,STAT_EF,,Response status of institution - Fall enrollment
+2017,FLAGS,FLAGS2017,STAT_F,,Response status for Finance survey
+2017,FLAGS,FLAGS2017,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2017,FLAGS,FLAGS2017,IMP_EF,,Type of imputation method - Fall enrollment
+2017,FLAGS,FLAGS2017,IMP_F,,Type of imputation method Finance
+2017,FLAGS,FLAGS2017,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2017,FLAGS,FLAGS2017,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2017,FLAGS,FLAGS2017,PRCH_F,,Parent/child indicator - Finance
+2017,FLAGS,FLAGS2017,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2017,FLAGS,FLAGS2017,IDX_EF,,ID number of parent institution - Fall enrollment
+2017,FLAGS,FLAGS2017,IDX_F,,ID number of parent institution - Finance
+2017,FLAGS,FLAGS2017,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2017,FLAGS,FLAGS2017,FYBEG,,Beginning date of fiscal year covered (all finance)
+2017,FLAGS,FLAGS2017,FYEND,,End date of fiscal year covered (all finance)
+2017,FLAGS,FLAGS2017,TENURSYS,,Does institution have a tenure system
+2017,EAP,EAP2017,UNITID,,Unique identification number of the institution
+2017,EAP,EAP2017,EAPCAT,,Occupation and faculty/tenure status
+2017,EAP,EAP2017,EAPTOT,XEAPTOT,Total employees
+2017,EAP,EAP2017,EAPFT,XEAPFT,Full-time employees
+2017,EAP,EAP2017,EAPPT,XEAPPT,Part-time employees
+2017,EAP,EAP2017,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2017,EAP,EAP2017,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2017,SIS,S2017_SIS,UNITID,,Unique identification number of the institution
+2017,SIS,S2017_SIS,FACSTAT,,Faculty and tenure status
+2017,SIS,S2017_SIS,SISTOTL,XSISTOTL,All ranks
+2017,EF,EF2017A,UNITID,,Unique identification number of the institution
+2017,EF,EF2017A,EFALEVEL,,Level of student
+2017,EF,EF2017A,EFTOTLT,XEFTOTLT,Grand total
+2017,F1A,F1617_F1A,UNITID,,Unique identification number of the institution
+2017,F1A,F1617_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2017,F1A,F1617_F1A,F1B11,XF1B11,State appropriations
+2017,F1A,F1617_F1A,F1C011,XF1C011,Instruction - Current year total
+2017,F2,F1617_F2,UNITID,,Unique identification number of the institution
+2017,F2,F1617_F2,F2D01,XF2D01,Tuition and fees - Total
+2017,F2,F1617_F2,F2D03,XF2D03,State appropriations - Total
+2017,F2,F1617_F2,F2E011,XF2E011,Instruction-Total amount
+2018,HD,HD2018,UNITID,,Unique identification number of the institution
+2018,HD,HD2018,STABBR,,State abbreviation
+2018,HD,HD2018,SECTOR,,Sector of institution
+2018,HD,HD2018,DEGGRANT,,Degree-granting status
+2018,HD,HD2018,PSET4FLG,,Postsecondary and Title IV institution indicator
+2018,HD,HD2018,CYACTIVE,,Institution is active in current year
+2018,HD,HD2018,NEWID,,UNITID for merged schools
+2018,HD,HD2018,CLOSEDAT,,Date institution closed
+2018,HD,HD2018,MEDICAL,,Institution grants a medical degree
+2018,HD,HD2018,HDEGOFR1,,Highest degree offered
+2018,HD,HD2018,LOCALE,,Degree of urbanization (Urban-centric locale)
+2018,HD,HD2018,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2018,IC,IC2018,UNITID,,Unique identification number of the institution
+2018,IC,IC2018,CALSYS,,Calendar system
+2018,FLAGS,FLAGS2018,UNITID,,Unique identification number of the institution
+2018,FLAGS,FLAGS2018,STAT_HR,,Response status of institution for Human Resources (HR) component
+2018,FLAGS,FLAGS2018,STAT_EAP,,Response status for EAP
+2018,FLAGS,FLAGS2018,STAT_EF,,Response status of institution - Fall enrollment
+2018,FLAGS,FLAGS2018,STAT_F,,Response status for Finance survey
+2018,FLAGS,FLAGS2018,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2018,FLAGS,FLAGS2018,IMP_EF,,Type of imputation method - Fall enrollment
+2018,FLAGS,FLAGS2018,IMP_F,,Type of imputation method Finance
+2018,FLAGS,FLAGS2018,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2018,FLAGS,FLAGS2018,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2018,FLAGS,FLAGS2018,PRCH_F,,Parent/child indicator - Finance
+2018,FLAGS,FLAGS2018,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2018,FLAGS,FLAGS2018,IDX_EF,,ID number of parent institution - Fall enrollment
+2018,FLAGS,FLAGS2018,IDX_F,,ID number of parent institution - Finance
+2018,FLAGS,FLAGS2018,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2018,FLAGS,FLAGS2018,FYBEG,,Beginning date of fiscal year covered (all finance)
+2018,FLAGS,FLAGS2018,FYEND,,End date of fiscal year covered (all finance)
+2018,FLAGS,FLAGS2018,TENURSYS,,Does institution have a tenure system
+2018,EAP,EAP2018,UNITID,,Unique identification number of the institution
+2018,EAP,EAP2018,EAPCAT,,Occupation and faculty/tenure status
+2018,EAP,EAP2018,EAPTOT,XEAPTOT,Total employees
+2018,EAP,EAP2018,EAPFT,XEAPFT,Full-time employees
+2018,EAP,EAP2018,EAPPT,XEAPPT,Part-time employees
+2018,EAP,EAP2018,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2018,EAP,EAP2018,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2018,SIS,S2018_SIS,UNITID,,Unique identification number of the institution
+2018,SIS,S2018_SIS,FACSTAT,,Faculty and tenure status
+2018,SIS,S2018_SIS,SISTOTL,XSISTOTL,All ranks
+2018,EF,EF2018A,UNITID,,Unique identification number of the institution
+2018,EF,EF2018A,EFALEVEL,,Level of student
+2018,EF,EF2018A,EFTOTLT,XEFTOTLT,Grand total
+2018,F1A,F1718_F1A,UNITID,,Unique identification number of the institution
+2018,F1A,F1718_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2018,F1A,F1718_F1A,F1B11,XF1B11,State appropriations
+2018,F1A,F1718_F1A,F1C011,XF1C011,Instruction - Current year total
+2018,F2,F1718_F2,UNITID,,Unique identification number of the institution
+2018,F2,F1718_F2,F2D01,XF2D01,Tuition and fees - Total
+2018,F2,F1718_F2,F2D03,XF2D03,State appropriations - Total
+2018,F2,F1718_F2,F2E011,XF2E011,Instruction-Total amount
+2019,HD,HD2019,UNITID,,Unique identification number of the institution
+2019,HD,HD2019,STABBR,,State abbreviation
+2019,HD,HD2019,SECTOR,,Sector of institution
+2019,HD,HD2019,DEGGRANT,,Degree-granting status
+2019,HD,HD2019,PSET4FLG,,Postsecondary and Title IV institution indicator
+2019,HD,HD2019,CYACTIVE,,Institution is active in current year
+2019,HD,HD2019,NEWID,,UNITID for merged schools
+2019,HD,HD2019,CLOSEDAT,,Date institution closed
+2019,HD,HD2019,MEDICAL,,Institution grants a medical degree
+2019,HD,HD2019,HDEGOFR1,,Highest degree offered
+2019,HD,HD2019,LOCALE,,Degree of urbanization (Urban-centric locale)
+2019,HD,HD2019,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2019,IC,IC2019,UNITID,,Unique identification number of the institution
+2019,IC,IC2019,CALSYS,,Calendar system
+2019,FLAGS,FLAGS2019,UNITID,,Unique identification number of the institution
+2019,FLAGS,FLAGS2019,STAT_HR,,Response status of institution for Human Resources (HR) component
+2019,FLAGS,FLAGS2019,STAT_EAP,,Response status for EAP
+2019,FLAGS,FLAGS2019,STAT_EF,,Response status of institution - Fall enrollment
+2019,FLAGS,FLAGS2019,STAT_F,,Response status for Finance survey
+2019,FLAGS,FLAGS2019,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2019,FLAGS,FLAGS2019,IMP_EF,,Type of imputation method - Fall enrollment
+2019,FLAGS,FLAGS2019,IMP_F,,Type of imputation method Finance
+2019,FLAGS,FLAGS2019,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2019,FLAGS,FLAGS2019,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2019,FLAGS,FLAGS2019,PRCH_F,,Parent/child indicator - Finance
+2019,FLAGS,FLAGS2019,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2019,FLAGS,FLAGS2019,IDX_EF,,ID number of parent institution - Fall enrollment
+2019,FLAGS,FLAGS2019,IDX_F,,ID number of parent institution - Finance
+2019,FLAGS,FLAGS2019,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2019,FLAGS,FLAGS2019,FYBEG,,Beginning date of fiscal year covered (all finance)
+2019,FLAGS,FLAGS2019,FYEND,,End date of fiscal year covered (all finance)
+2019,FLAGS,FLAGS2019,TENURSYS,,Does institution have a tenure system
+2019,EAP,EAP2019,UNITID,,Unique identification number of the institution
+2019,EAP,EAP2019,EAPCAT,,Occupation and faculty/tenure status
+2019,EAP,EAP2019,EAPTOT,XEAPTOT,Total employees
+2019,EAP,EAP2019,EAPFT,XEAPFT,Full-time employees
+2019,EAP,EAP2019,EAPPT,XEAPPT,Part-time employees
+2019,EAP,EAP2019,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2019,EAP,EAP2019,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2019,SIS,S2019_SIS,UNITID,,Unique identification number of the institution
+2019,SIS,S2019_SIS,FACSTAT,,Faculty and tenure status
+2019,SIS,S2019_SIS,SISTOTL,XSISTOTL,All ranks
+2019,EF,EF2019A,UNITID,,Unique identification number of the institution
+2019,EF,EF2019A,EFALEVEL,,Level of student
+2019,EF,EF2019A,EFTOTLT,XEFTOTLT,Grand total
+2019,F1A,F1819_F1A,UNITID,,Unique identification number of the institution
+2019,F1A,F1819_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2019,F1A,F1819_F1A,F1B11,XF1B11,State appropriations
+2019,F1A,F1819_F1A,F1C011,XF1C011,Instruction - Current year total
+2019,F2,F1819_F2,UNITID,,Unique identification number of the institution
+2019,F2,F1819_F2,F2D01,XF2D01,Tuition and fees - Total
+2019,F2,F1819_F2,F2D03,XF2D03,State appropriations - Total
+2019,F2,F1819_F2,F2E011,XF2E011,Instruction-Total amount
+2020,HD,HD2020,UNITID,,Unique identification number of the institution
+2020,HD,HD2020,STABBR,,State abbreviation
+2020,HD,HD2020,SECTOR,,Sector of institution
+2020,HD,HD2020,DEGGRANT,,Degree-granting status
+2020,HD,HD2020,PSET4FLG,,Postsecondary and Title IV institution indicator
+2020,HD,HD2020,CYACTIVE,,Institution is active in current year
+2020,HD,HD2020,NEWID,,UNITID for merged schools
+2020,HD,HD2020,CLOSEDAT,,Date institution closed
+2020,HD,HD2020,MEDICAL,,Institution grants a medical degree
+2020,HD,HD2020,HDEGOFR1,,Highest degree offered
+2020,HD,HD2020,LOCALE,,Degree of urbanization (Urban-centric locale)
+2020,HD,HD2020,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2020,IC,IC2020,UNITID,,Unique identification number of the institution
+2020,IC,IC2020,CALSYS,,Calendar system
+2020,FLAGS,FLAGS2020,UNITID,,Unique identification number of the institution
+2020,FLAGS,FLAGS2020,STAT_HR,,Response status of institution for Human Resources (HR) component
+2020,FLAGS,FLAGS2020,STAT_EAP,,Response status for EAP
+2020,FLAGS,FLAGS2020,STAT_EF,,Response status of institution - Fall enrollment
+2020,FLAGS,FLAGS2020,STAT_F,,Response status for Finance survey
+2020,FLAGS,FLAGS2020,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2020,FLAGS,FLAGS2020,IMP_EF,,Type of imputation method - Fall enrollment
+2020,FLAGS,FLAGS2020,IMP_F,,Type of imputation method Finance
+2020,FLAGS,FLAGS2020,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2020,FLAGS,FLAGS2020,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2020,FLAGS,FLAGS2020,PRCH_F,,Parent/child indicator - Finance
+2020,FLAGS,FLAGS2020,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2020,FLAGS,FLAGS2020,IDX_EF,,ID number of parent institution - Fall enrollment
+2020,FLAGS,FLAGS2020,IDX_F,,ID number of parent institution - Finance
+2020,FLAGS,FLAGS2020,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2020,FLAGS,FLAGS2020,FYBEG,,Beginning date of fiscal year covered (all finance)
+2020,FLAGS,FLAGS2020,FYEND,,End date of fiscal year covered (all finance)
+2020,FLAGS,FLAGS2020,TENURSYS,,Does institution have a tenure system
+2020,EAP,EAP2020,UNITID,,Unique identification number of the institution
+2020,EAP,EAP2020,EAPCAT,,Occupation and faculty/tenure status
+2020,EAP,EAP2020,EAPTOT,XEAPTOT,Total employees
+2020,EAP,EAP2020,EAPFT,XEAPFT,Full-time employees
+2020,EAP,EAP2020,EAPPT,XEAPPT,Part-time employees
+2020,EAP,EAP2020,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2020,EAP,EAP2020,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2020,SIS,S2020_SIS,UNITID,,Unique identification number of the institution
+2020,SIS,S2020_SIS,FACSTAT,,Faculty and tenure status
+2020,SIS,S2020_SIS,SISTOTL,XSISTOTL,All ranks
+2020,EF,EF2020A,UNITID,,Unique identification number of the institution
+2020,EF,EF2020A,EFALEVEL,,Level of student
+2020,EF,EF2020A,EFTOTLT,XEFTOTLT,Grand total
+2020,F1A,F1920_F1A,UNITID,,Unique identification number of the institution
+2020,F1A,F1920_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2020,F1A,F1920_F1A,F1B11,XF1B11,State appropriations
+2020,F1A,F1920_F1A,F1C011,XF1C011,Instruction - Current year total
+2020,F2,F1920_F2,UNITID,,Unique identification number of the institution
+2020,F2,F1920_F2,F2D01,XF2D01,Tuition and fees - Total
+2020,F2,F1920_F2,F2D03,XF2D03,State appropriations - Total
+2020,F2,F1920_F2,F2E011,XF2E011,Instruction-Total amount
+2021,HD,HD2021,UNITID,,Unique identification number of the institution
+2021,HD,HD2021,STABBR,,State abbreviation
+2021,HD,HD2021,SECTOR,,Sector of institution
+2021,HD,HD2021,DEGGRANT,,Degree-granting status
+2021,HD,HD2021,PSET4FLG,,Postsecondary and Title IV institution indicator
+2021,HD,HD2021,CYACTIVE,,Institution is active in current year
+2021,HD,HD2021,NEWID,,UNITID for merged schools
+2021,HD,HD2021,CLOSEDAT,,Date institution closed
+2021,HD,HD2021,MEDICAL,,Institution grants a medical degree
+2021,HD,HD2021,HDEGOFR1,,Highest degree offered
+2021,HD,HD2021,LOCALE,,Degree of urbanization (Urban-centric locale)
+2021,HD,HD2021,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2021,IC,IC2021,UNITID,,Unique identification number of the institution
+2021,IC,IC2021,CALSYS,,Calendar system
+2021,FLAGS,FLAGS2021,UNITID,,Unique identification number of the institution
+2021,FLAGS,FLAGS2021,STAT_HR,,Response status of institution for Human Resources (HR) component
+2021,FLAGS,FLAGS2021,STAT_EAP,,Response status for EAP
+2021,FLAGS,FLAGS2021,STAT_EF,,Response status of institution - Fall enrollment
+2021,FLAGS,FLAGS2021,STAT_F,,Response status for Finance survey
+2021,FLAGS,FLAGS2021,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2021,FLAGS,FLAGS2021,IMP_EF,,Type of imputation method - Fall enrollment
+2021,FLAGS,FLAGS2021,IMP_F,,Type of imputation method Finance
+2021,FLAGS,FLAGS2021,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2021,FLAGS,FLAGS2021,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2021,FLAGS,FLAGS2021,PRCH_F,,Parent/child indicator - Finance
+2021,FLAGS,FLAGS2021,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2021,FLAGS,FLAGS2021,IDX_EF,,ID number of parent institution - Fall enrollment
+2021,FLAGS,FLAGS2021,IDX_F,,ID number of parent institution - Finance
+2021,FLAGS,FLAGS2021,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2021,FLAGS,FLAGS2021,FYBEG,,Beginning date of fiscal year covered (all finance)
+2021,FLAGS,FLAGS2021,FYEND,,End date of fiscal year covered (all finance)
+2021,FLAGS,FLAGS2021,TENURSYS,,Does institution have a tenure system
+2021,EAP,EAP2021,UNITID,,Unique identification number of the institution
+2021,EAP,EAP2021,EAPCAT,,Occupation and faculty/tenure status
+2021,EAP,EAP2021,EAPTOT,XEAPTOT,Total employees
+2021,EAP,EAP2021,EAPFT,XEAPFT,Full-time employees
+2021,EAP,EAP2021,EAPPT,XEAPPT,Part-time employees
+2021,EAP,EAP2021,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2021,EAP,EAP2021,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2021,SIS,S2021_SIS,UNITID,,Unique identification number of the institution
+2021,SIS,S2021_SIS,FACSTAT,,Faculty and tenure status
+2021,SIS,S2021_SIS,SISTOTL,XSISTOTL,All ranks
+2021,EF,EF2021A,UNITID,,Unique identification number of the institution
+2021,EF,EF2021A,EFALEVEL,,Level of student
+2021,EF,EF2021A,EFTOTLT,XEFTOTLT,Grand total
+2021,F1A,F2021_F1A,UNITID,,Unique identification number of the institution
+2021,F1A,F2021_F1A,F1B01,XF1B01,"Tuition and fees, after deducting discounts and allowances"
+2021,F1A,F2021_F1A,F1B11,XF1B11,State appropriations
+2021,F1A,F2021_F1A,F1C011,XF1C011,Instruction - Current year total
+2021,F2,F2021_F2,UNITID,,Unique identification number of the institution
+2021,F2,F2021_F2,F2D01,XF2D01,Tuition and fees - Total
+2021,F2,F2021_F2,F2D03,XF2D03,State appropriations - Total
+2021,F2,F2021_F2,F2E011,XF2E011,Instruction-Total amount
+2022,HD,HD2022,UNITID,,Unique identification number of the institution
+2022,HD,HD2022,STABBR,,State abbreviation
+2022,HD,HD2022,SECTOR,,Sector of institution
+2022,HD,HD2022,DEGGRANT,,Degree-granting status
+2022,HD,HD2022,PSET4FLG,,Postsecondary and Title IV institution indicator
+2022,HD,HD2022,CYACTIVE,,Institution is active in current year
+2022,HD,HD2022,NEWID,,UNITID for merged schools
+2022,HD,HD2022,CLOSEDAT,,Date institution closed
+2022,HD,HD2022,MEDICAL,,Institution grants a medical degree
+2022,HD,HD2022,HDEGOFR1,,Highest degree offered
+2022,HD,HD2022,LOCALE,,Degree of urbanization (Urban-centric locale)
+2022,HD,HD2022,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2022,IC,IC2022,UNITID,,Unique identification number of the institution
+2022,IC,IC2022,CALSYS,,Calendar system
+2022,FLAGS,FLAGS2022,UNITID,,Unique identification number of the institution
+2022,FLAGS,FLAGS2022,STAT_HR,,Response status of institution for Human Resources (HR) component
+2022,FLAGS,FLAGS2022,STAT_EAP,,Response status for EAP
+2022,FLAGS,FLAGS2022,STAT_EF,,Response status of institution - Fall enrollment
+2022,FLAGS,FLAGS2022,STAT_F,,Response status for Finance survey
+2022,FLAGS,FLAGS2022,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2022,FLAGS,FLAGS2022,IMP_EF,,Type of imputation method - Fall enrollment
+2022,FLAGS,FLAGS2022,IMP_F,,Type of imputation method Finance
+2022,FLAGS,FLAGS2022,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2022,FLAGS,FLAGS2022,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2022,FLAGS,FLAGS2022,PRCH_F,,Parent/child indicator - Finance
+2022,FLAGS,FLAGS2022,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2022,FLAGS,FLAGS2022,IDX_EF,,ID number of parent institution - Fall enrollment
+2022,FLAGS,FLAGS2022,IDX_F,,ID number of parent institution - Finance
+2022,FLAGS,FLAGS2022,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2022,FLAGS,FLAGS2022,FYBEG,,Beginning date of fiscal year covered (all finance)
+2022,FLAGS,FLAGS2022,FYEND,,End date of fiscal year covered (all finance)
+2022,FLAGS,FLAGS2022,TENURSYS,,Does institution have a tenure system
+2022,EAP,EAP2022,UNITID,,Unique identification number of the institution
+2022,EAP,EAP2022,EAPCAT,,Occupation and faculty/tenure status
+2022,EAP,EAP2022,EAPTOT,XEAPTOT,Total employees
+2022,EAP,EAP2022,EAPFT,XEAPFT,Full-time employees
+2022,EAP,EAP2022,EAPPT,XEAPPT,Part-time employees
+2022,EAP,EAP2022,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2022,EAP,EAP2022,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2022,SIS,S2022_SIS,UNITID,,Unique identification number of the institution
+2022,SIS,S2022_SIS,FACSTAT,,Faculty and tenure status
+2022,SIS,S2022_SIS,SISTOTL,XSISTOTL,All ranks
+2022,EF,EF2022A,UNITID,,Unique identification number of the institution
+2022,EF,EF2022A,EFALEVEL,,Level of student
+2022,EF,EF2022A,EFTOTLT,XEFTOTLT,Grand total
+2023,HD,HD2023,UNITID,,Unique identification number of the institution
+2023,HD,HD2023,STABBR,,State abbreviation
+2023,HD,HD2023,SECTOR,,Sector of institution
+2023,HD,HD2023,DEGGRANT,,Degree-granting status
+2023,HD,HD2023,PSET4FLG,,Postsecondary and Title IV institution indicator
+2023,HD,HD2023,CYACTIVE,,Institution is active in current year
+2023,HD,HD2023,NEWID,,UNITID for merged schools
+2023,HD,HD2023,CLOSEDAT,,Date institution closed
+2023,HD,HD2023,MEDICAL,,Institution grants a medical degree
+2023,HD,HD2023,HDEGOFR1,,Highest degree offered
+2023,HD,HD2023,LOCALE,,Degree of urbanization (Urban-centric locale)
+2023,HD,HD2023,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2023,IC,IC2023,UNITID,,Unique identification number of the institution
+2023,IC,IC2023,CALSYS,,Calendar system
+2023,FLAGS,FLAGS2023,UNITID,,Unique identification number of the institution
+2023,FLAGS,FLAGS2023,STAT_HR,,Response status of institution for Human Resources (HR) component
+2023,FLAGS,FLAGS2023,STAT_EAP,,Response status for EAP
+2023,FLAGS,FLAGS2023,STAT_EF,,Response status of institution - Fall enrollment
+2023,FLAGS,FLAGS2023,STAT_F,,Response status for Finance survey
+2023,FLAGS,FLAGS2023,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2023,FLAGS,FLAGS2023,IMP_EF,,Type of imputation method - Fall enrollment
+2023,FLAGS,FLAGS2023,IMP_F,,Type of imputation method Finance
+2023,FLAGS,FLAGS2023,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2023,FLAGS,FLAGS2023,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2023,FLAGS,FLAGS2023,PRCH_F,,Parent/child indicator - Finance
+2023,FLAGS,FLAGS2023,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2023,FLAGS,FLAGS2023,IDX_EF,,ID number of parent institution - Fall enrollment
+2023,FLAGS,FLAGS2023,IDX_F,,ID number of parent institution - Finance
+2023,FLAGS,FLAGS2023,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2023,FLAGS,FLAGS2023,FYBEG,,Beginning date of fiscal year covered (all finance)
+2023,FLAGS,FLAGS2023,FYEND,,End date of fiscal year covered (all finance)
+2023,FLAGS,FLAGS2023,TENURSYS,,Does institution have a tenure system
+2023,EAP,EAP2023,UNITID,,Unique identification number of the institution
+2023,EAP,EAP2023,EAPCAT,,Occupation and faculty/tenure status
+2023,EAP,EAP2023,EAPTOT,XEAPTOT,Total employees
+2023,EAP,EAP2023,EAPFT,XEAPFT,Full-time employees
+2023,EAP,EAP2023,EAPPT,XEAPPT,Part-time employees
+2023,EAP,EAP2023,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2023,EAP,EAP2023,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2023,SIS,S2023_SIS,UNITID,,Unique identification number of the institution
+2023,SIS,S2023_SIS,FACSTAT,,Faculty and tenure status
+2023,SIS,S2023_SIS,SISTOTL,XSISTOTL,All ranks
+2023,EF,EF2023A,UNITID,,Unique identification number of the institution
+2023,EF,EF2023A,EFALEVEL,,Level of student
+2023,EF,EF2023A,EFTOTLT,XEFTOTLT,Grand total
+2024,HD,HD2024,UNITID,,Unique identification number of the institution
+2024,HD,HD2024,STABBR,,State abbreviation
+2024,HD,HD2024,SECTOR,,Sector of institution
+2024,HD,HD2024,DEGGRANT,,Degree-granting status
+2024,HD,HD2024,PSET4FLG,,Postsecondary and Title IV institution indicator
+2024,HD,HD2024,CYACTIVE,,Institution is active in current year
+2024,HD,HD2024,NEWID,,UNITID for merged schools
+2024,HD,HD2024,CLOSEDAT,,Date institution closed
+2024,HD,HD2024,MEDICAL,,Institution grants a medical degree
+2024,HD,HD2024,HDEGOFR1,,Highest degree offered
+2024,HD,HD2024,LOCALE,,Degree of urbanization (Urban-centric locale)
+2024,HD,HD2024,OBEREG,,Bureau of Economic Analysis (BEA) regions
+2024,IC,IC2024,UNITID,,Unique identification number of the institution
+2024,IC,IC2024,CALSYS,,Calendar system
+2024,FLAGS,FLAGS2024,UNITID,,Unique identification number of the institution
+2024,FLAGS,FLAGS2024,STAT_HR,,Response status of institution for Human Resources (HR) component
+2024,FLAGS,FLAGS2024,STAT_EAP,,Response status for EAP
+2024,FLAGS,FLAGS2024,STAT_EF,,Response status of institution - Fall enrollment
+2024,FLAGS,FLAGS2024,STAT_F,,Response status for Finance survey
+2024,FLAGS,FLAGS2024,IMP_HR,,Type of Imputation method - Human Resources (HR) component
+2024,FLAGS,FLAGS2024,IMP_EF,,Type of imputation method - Fall enrollment
+2024,FLAGS,FLAGS2024,IMP_F,,Type of imputation method Finance
+2024,FLAGS,FLAGS2024,PRCH_HR,,Parent/child indicator - Human Resources (HR) component
+2024,FLAGS,FLAGS2024,PRCH_EF,,Parent/child indicator f- Fall enrollment
+2024,FLAGS,FLAGS2024,PRCH_F,,Parent/child indicator - Finance
+2024,FLAGS,FLAGS2024,IDX_HR,,ID of institution where data are reported for the Human Resources (HR) component
+2024,FLAGS,FLAGS2024,IDX_EF,,ID number of parent institution - Fall enrollment
+2024,FLAGS,FLAGS2024,IDX_F,,ID number of parent institution - Finance
+2024,FLAGS,FLAGS2024,FORM_F,,"Identifies reporting standards GASB, FASB, or modified FASB(for-profit institutions) used to report finance data"
+2024,FLAGS,FLAGS2024,FYBEG,,Beginning date of fiscal year covered (all finance)
+2024,FLAGS,FLAGS2024,FYEND,,End date of fiscal year covered (all finance)
+2024,FLAGS,FLAGS2024,TENURSYS,,Does institution have a tenure system
+2024,EAP,EAP2024,UNITID,,Unique identification number of the institution
+2024,EAP,EAP2024,EAPCAT,,Occupation and faculty/tenure status
+2024,EAP,EAP2024,EAPTOT,XEAPTOT,Total employees
+2024,EAP,EAP2024,EAPFT,XEAPFT,Full-time employees
+2024,EAP,EAP2024,EAPPT,XEAPPT,Part-time employees
+2024,EAP,EAP2024,EAPFTMED,XEAPFTMD,Full-time employees (medical school)
+2024,EAP,EAP2024,EAPFTTYP,XEAPFTTY,Full-time employees (excluding medical schools)
+2024,SIS,S2024_SIS,UNITID,,Unique identification number of the institution
+2024,SIS,S2024_SIS,FACSTAT,,Faculty and tenure status
+2024,SIS,S2024_SIS,SISTOTL,XSISTOTL,All ranks
+2024,EF,EF2024A,UNITID,,Unique identification number of the institution
+2024,EF,EF2024A,EFALEVEL,,Level of student
+2024,EF,EF2024A,EFTOTLT,XEFTOTLT,Grand total

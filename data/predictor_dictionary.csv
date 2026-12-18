@@ -1,0 +1,51 @@
+position,feature,group,trim,title,baseline_columns,definition,n,min_raw,max_raw
+1,log_F,shared,True,全职师资人数对数,F,ln(1 + 人数),10537,3.9318256327243257,8.8229116263541165
+2,growth_F,shared,True,全职师资同比,"F, F_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-0.9742731646099142,0.67942583732057416
+3,log_S,shared,True,全日制学生人数对数,S,ln(1 + 人数),10537,3.5835189384561099,11.044328845421948
+4,growth_S,shared,True,全日制学生同比,"S, S_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-1.2392139146148633,1.0948121645796065
+5,log_PT,shared,True,兼职教学人员人数对数,PT,ln(1 + 人数),10537,0,8.3456928732538653
+6,growth_PT,shared,True,兼职教学人员同比,"PT, PT_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-2,2
+7,fraction_T,shared,False,已获终身教职占比,"T, F",T / F,10537,0,0.92307692307692313
+8,change_T,shared,True,已获终身教职占比同比差,"T, F, T_lag, F_lag",T / F − T_lag / F_lag,10537,-0.5414678518423951,0.66728280961182995
+9,fraction_K,shared,False,在轨未获终身教职占比,"K, F",K / F,10537,0,0.93220338983050843
+10,change_K,shared,True,在轨未获终身教职占比同比差,"K, F, K_lag, F_lag",K / F − K_lag / F_lag,10537,-0.85507246376811596,0.65517241379310343
+11,fraction_N,shared,False,非终身轨占比,"N, F",N / F,10537,0.0026455026455026454,0.99621928166351603
+12,change_N,shared,True,非终身轨占比同比差,"N, F, N_lag, F_lag",N / F − N_lag / F_lag,10537,-0.90018484288354894,0.79475703324808189
+13,amount_tuition,shared,True,净学杂费反双曲正弦,tuition,asinh(当期名义美元 / 1000),10537,4.3568731517293173,15.254465203714723
+14,growth_tuition,shared,True,净学杂费同比,"tuition, tuition_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-1.6363710797523041,1.9411320754716981
+15,amount_state,shared,True,州拨款反双曲正弦,state,asinh(当期名义美元 / 1000),10537,0,14.32981093776746
+16,growth_state,shared,True,州拨款同比,"state, state_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-2,2
+17,amount_instruction,shared,True,教学支出反双曲正弦,instruction,asinh(当期名义美元 / 1000),10537,7.8774420769656297,15.648444279662492
+18,growth_instruction,shared,True,教学支出同比,"instruction, instruction_lag",2 × (当期 − 前期) / (|当期| + |前期|)，分母为零记 0,10537,-1.2601571268237934,1.0044801882882508
+19,students_per_F,shared,True,生师比对数,"S, F",ln(1 + S / F),10537,0.30774772479200646,4.9253885929162085
+20,PT_fraction,shared,False,兼职相对规模,"PT, F",PT / (PT + F)，PT 含无教师身份者,10537,0,0.96708643388666282
+21,tuition_per_S,shared,True,生均净学杂费,"tuition, S",asinh(tuition / S / 1000),10537,0.090573784936678725,5.8902757744629444
+22,instruction_per_F,shared,True,师均教学支出,"instruction, F",asinh(instruction / F / 1000),10537,2.8496441243232407,7.9073323308623733
+23,state_fraction,shared,False,州拨款相对规模,"state, tuition",state / (|tuition| + |state|)，分母为零记 0,10537,0,0.99320301191246774
+24,public,shared,False,公立,SECTOR,SECTOR = 1,10537,0,1
+25,gasb,shared,False,GASB 会计制式,FORM_F,FORM_F = 4,10537,0,1
+26,medical,shared,False,授予医学学位,MEDICAL,MEDICAL = 1,10537,0,1
+27,locale_1,shared,False,城市,LOCALE,LOCALE 的十位数为 1,10537,0,1
+28,locale_2,shared,False,郊区,LOCALE,LOCALE 的十位数为 2,10537,0,1
+29,locale_3,shared,False,镇,LOCALE,LOCALE 的十位数为 3,10537,0,1
+30,doctorate,shared,False,最高学位为博士类别,HDEGOFR1,HDEGOFR1 为 11、12、13 或 14,10537,0,1
+31,masters,shared,False,最高学位为硕士,HDEGOFR1,HDEGOFR1 = 20,10537,0,1
+32,region_1,shared,False,地理大区 1,OBEREG,OBEREG = 1，参照为第 8 区,10537,0,1
+33,region_2,shared,False,地理大区 2,OBEREG,OBEREG = 2，参照为第 8 区,10537,0,1
+34,region_3,shared,False,地理大区 3,OBEREG,OBEREG = 3，参照为第 8 区,10537,0,1
+35,region_4,shared,False,地理大区 4,OBEREG,OBEREG = 4，参照为第 8 区,10537,0,1
+36,region_5,shared,False,地理大区 5,OBEREG,OBEREG = 5，参照为第 8 区,10537,0,1
+37,region_6,shared,False,地理大区 6,OBEREG,OBEREG = 6，参照为第 8 区,10537,0,1
+38,region_7,shared,False,地理大区 7,OBEREG,OBEREG = 7，参照为第 8 区,10537,0,1
+39,share_annual,split,False,年度合同占比,"annual, N",annual / N,10537,0,1
+40,share_short,split,False,不足一年合同占比,"short, N",short / N,10537,0,1
+41,growth_F_S_gap,tree_A,True,师资与入学对数增速差,"F, F_lag, S, S_lag",ln(F/F_lag) − ln(S/S_lag),10537,-1.4544234343363953,0.71575295383681548
+42,growth_F_I_gap,tree_A,True,师资与教学支出变化差,"F, F_lag, instruction, instruction_lag",ln(F/F_lag) − (asinh(instruction/1000) − asinh(instruction_lag/1000)),10537,-1.2691448744271254,1.0746619954020158
+43,growth_F_abs,tree_A,True,师资变动绝对幅度,"F, F_lag",|ln(F/F_lag)|,10537,0,1.0645982257411846
+44,growth_S_abs,tree_A,True,学生变动绝对幅度,"S, S_lag",|ln(S/S_lag)|,10537,0,1.4487337387913941
+45,growth_total_churn,tree_A,True,三类职轨人数净变动的绝对值之和除以师资人数,"N, N_lag, T, T_lag, K, K_lag, F",(|N−N_lag| + |T−T_lag| + |K−K_lag|) / F,10537,0,2.0175438596491229
+46,growth_N_scaled,tree_A,True,非终身轨变动相对门槛,"N, N_lag, F",(N−N_lag) / ceil(F/20),10537,-32.81818181818182,13.5
+47,growth_TK_scaled,tree_A,True,终身轨合计变动相对门槛,"T, T_lag, K, K_lag, F",(T+K−T_lag−K_lag) / ceil(F/20),10537,-37,17.392857142857142
+48,growth_F_overhang,tree_A,True,师资上升与学生下降中较小一侧,"F, F_lag, S, S_lag","min(ln(F/F_lag), −ln(S/S_lag))",10537,-1.229340018204359,0.16779345623104486
+49,growth_volatility,tree_A,True,师生较大一侧的变动幅度,"F, F_lag, S, S_lag","max(|ln(F/F_lag)|, |ln(S/S_lag)|)",10537,0,1.4487337387913941
+50,share_year_or_less,merged,False,年度及不足一年合同占比,"annual, short, N",(annual + short) / N，仅在合并规格使用,10537,0,1

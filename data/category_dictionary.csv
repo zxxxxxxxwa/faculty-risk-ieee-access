@@ -1,0 +1,3004 @@
+year,section,field,value,meaning
+2012,HD,STABBR,AL,Alabama
+2012,HD,STABBR,AK,Alaska
+2012,HD,STABBR,AZ,Arizona
+2012,HD,STABBR,AR,Arkansas
+2012,HD,STABBR,CA,California
+2012,HD,STABBR,CO,Colorado
+2012,HD,STABBR,CT,Connecticut
+2012,HD,STABBR,DE,Delaware
+2012,HD,STABBR,DC,District of Columbia
+2012,HD,STABBR,FL,Florida
+2012,HD,STABBR,GA,Georgia
+2012,HD,STABBR,HI,Hawaii
+2012,HD,STABBR,ID,Idaho
+2012,HD,STABBR,IL,Illinois
+2012,HD,STABBR,IN,Indiana
+2012,HD,STABBR,IA,Iowa
+2012,HD,STABBR,KS,Kansas
+2012,HD,STABBR,KY,Kentucky
+2012,HD,STABBR,LA,Louisiana
+2012,HD,STABBR,ME,Maine
+2012,HD,STABBR,MD,Maryland
+2012,HD,STABBR,MA,Massachusetts
+2012,HD,STABBR,MI,Michigan
+2012,HD,STABBR,MN,Minnesota
+2012,HD,STABBR,MS,Mississippi
+2012,HD,STABBR,MO,Missouri
+2012,HD,STABBR,MT,Montana
+2012,HD,STABBR,NE,Nebraska
+2012,HD,STABBR,NV,Nevada
+2012,HD,STABBR,NH,New Hampshire
+2012,HD,STABBR,NJ,New Jersey
+2012,HD,STABBR,NM,New Mexico
+2012,HD,STABBR,NY,New York
+2012,HD,STABBR,NC,North Carolina
+2012,HD,STABBR,ND,North Dakota
+2012,HD,STABBR,OH,Ohio
+2012,HD,STABBR,OK,Oklahoma
+2012,HD,STABBR,OR,Oregon
+2012,HD,STABBR,PA,Pennsylvania
+2012,HD,STABBR,RI,Rhode Island
+2012,HD,STABBR,SC,South Carolina
+2012,HD,STABBR,SD,South Dakota
+2012,HD,STABBR,TN,Tennessee
+2012,HD,STABBR,TX,Texas
+2012,HD,STABBR,UT,Utah
+2012,HD,STABBR,VT,Vermont
+2012,HD,STABBR,VA,Virginia
+2012,HD,STABBR,WA,Washington
+2012,HD,STABBR,WV,West Virginia
+2012,HD,STABBR,WI,Wisconsin
+2012,HD,STABBR,WY,Wyoming
+2012,HD,STABBR,AS,American Samoa
+2012,HD,STABBR,FM,Federated States of Micronesia
+2012,HD,STABBR,GU,Guam
+2012,HD,STABBR,MH,Marshall Islands
+2012,HD,STABBR,MP,Northern Marianas
+2012,HD,STABBR,PW,Palau
+2012,HD,STABBR,PR,Puerto Rico
+2012,HD,STABBR,VI,Virgin Islands
+2012,HD,OBEREG,0,US Service schools
+2012,HD,OBEREG,1,New England CT ME MA NH RI VT
+2012,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2012,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2012,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2012,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2012,HD,OBEREG,6,Southwest AZ NM OK TX
+2012,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2012,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2012,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2012,HD,SECTOR,0,Administrative Unit
+2012,HD,SECTOR,1,"Public, 4-year or above"
+2012,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2012,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2012,HD,SECTOR,4,"Public, 2-year"
+2012,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2012,HD,SECTOR,6,"Private for-profit, 2-year"
+2012,HD,SECTOR,7,"Public, less-than 2-year"
+2012,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2012,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2012,HD,SECTOR,99,Sector unknown (not active)
+2012,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2012,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2012,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2012,HD,HDEGOFR1,14,Doctor's degree - other
+2012,HD,HDEGOFR1,20,Master's degree
+2012,HD,HDEGOFR1,30,Bachelor's degree
+2012,HD,HDEGOFR1,40,Associate's degree
+2012,HD,HDEGOFR1,0,Non-degree granting
+2012,HD,HDEGOFR1,-3,{Not available}
+2012,HD,DEGGRANT,1,Degree-granting
+2012,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2012,HD,DEGGRANT,-3,{Not available}
+2012,HD,MEDICAL,1,Yes
+2012,HD,MEDICAL,2,No
+2012,HD,MEDICAL,-1,Not reported
+2012,HD,MEDICAL,-2,Not applicable
+2012,HD,LOCALE,11,City: Large
+2012,HD,LOCALE,12,City: Midsize
+2012,HD,LOCALE,13,City: Small
+2012,HD,LOCALE,21,Suburb: Large
+2012,HD,LOCALE,22,Suburb: Midsize
+2012,HD,LOCALE,23,Suburb: Small
+2012,HD,LOCALE,31,Town: Fringe
+2012,HD,LOCALE,32,Town: Distant
+2012,HD,LOCALE,33,Town: Remote
+2012,HD,LOCALE,41,Rural: Fringe
+2012,HD,LOCALE,42,Rural: Distant
+2012,HD,LOCALE,43,Rural: Remote
+2012,HD,LOCALE,-3,{Not available}
+2012,HD,CYACTIVE,1,Yes
+2012,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2012,HD,PSET4FLG,1,Title IV postsecondary institution
+2012,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2012,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2012,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2012,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2012,HD,PSET4FLG,9,Institution is not active in current universe
+2012,IC,CALSYS,1,Semester
+2012,IC,CALSYS,2,Quarter
+2012,IC,CALSYS,3,Trimester
+2012,IC,CALSYS,4,Four-one-four plan
+2012,IC,CALSYS,5,Other academic year
+2012,IC,CALSYS,6,Differs by program
+2012,IC,CALSYS,7,Continuous
+2012,IC,CALSYS,-2,Not applicable
+2012,IC,X...,A,Not applicable
+2012,IC,X...,B,Institution left item blank
+2012,IC,X...,C,Analyst corrected reported value
+2012,IC,X...,D,Do not know
+2012,IC,X...,G,Data generated from other data values
+2012,IC,X...,H,Value not derived - data not usable
+2012,IC,X...,J,Logical imputation
+2012,IC,X...,K,Ratio adjustment
+2012,IC,X...,L,Imputed using the Group Median procedure
+2012,IC,X...,N,Imputed using Nearest Neighbor procedure
+2012,IC,X...,P,Imputed using Carry Forward procedure
+2012,IC,X...,R,Reported
+2012,IC,X...,Z,Implied zero;
+2012,FLAGS,STAT_HR,1,Respondent
+2012,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2012,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2012,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2012,FLAGS,STAT_HR,-2,Not applicable
+2012,FLAGS,STAT_HR,-9,Not active
+2012,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2012,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2012,FLAGS,PRCH_HR,-2,Not applicable
+2012,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2012,FLAGS,IMP_HR,-2,Not applicable
+2012,FLAGS,TENURSYS,1,Has tenure system
+2012,FLAGS,TENURSYS,2,No tenure system
+2012,FLAGS,TENURSYS,-1,Not reported
+2012,FLAGS,TENURSYS,-2,Not applicable
+2012,FLAGS,STAT_EAP,1,Respondent
+2012,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2012,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2012,FLAGS,STAT_EAP,-2,Not applicable
+2012,FLAGS,STAT_EAP,-9,Not active
+2012,FLAGS,STAT_EF,1,Respondent
+2012,FLAGS,STAT_EF,2,Partial respondent imputed
+2012,FLAGS,STAT_EF,4,Nonrespondent imputed
+2012,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2012,FLAGS,STAT_EF,-2,Not applicable
+2012,FLAGS,STAT_EF,-9,Not active
+2012,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2012,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2012,FLAGS,PRCH_EF,-2,Not applicable
+2012,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2012,FLAGS,IMP_EF,-2,Not applicable
+2012,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2012,FLAGS,FORM_F,2,FASB Reporting Standards
+2012,FLAGS,FORM_F,3,Private for-profit institutions
+2012,FLAGS,FORM_F,-1,Not reported
+2012,FLAGS,FORM_F,-2,Not applicable
+2012,FLAGS,STAT_F,1,Respondent
+2012,FLAGS,STAT_F,4,Nonrespondent imputed
+2012,FLAGS,STAT_F,5,Nonrespondent not imputed
+2012,FLAGS,STAT_F,-2,Not applicable
+2012,FLAGS,STAT_F,-9,Not active
+2012,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2012,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2012,FLAGS,PRCH_F,3,Partial child record - reports partial data and other data reported with parent campus
+2012,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2012,FLAGS,PRCH_F,-2,Not applicable
+2012,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2012,FLAGS,IMP_F,-2,Not applicable
+2012,EAP,EAPCAT,21000,"Instructional staff, total"
+2012,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2012,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2012,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2012,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2012,EAP,EAPCAT,21041,"Instructional staff, Multi-year contract"
+2012,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2012,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2012,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2012,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2012,EAP,X...,A,Not applicable
+2012,EAP,X...,B,Institution left item blank
+2012,EAP,X...,C,Analyst corrected reported value
+2012,EAP,X...,D,Do not know
+2012,EAP,X...,G,Data generated from other data values
+2012,EAP,X...,H,Value not derived - data not usable
+2012,EAP,X...,J,Logical imputation
+2012,EAP,X...,K,Ratio adjustment
+2012,EAP,X...,L,Imputed using the Group Median procedure
+2012,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2012,EAP,X...,P,Imputed using Carry Forward procedure
+2012,EAP,X...,R,Reported
+2012,EAP,X...,Z,Implied zero;
+2012,SIS,FACSTAT,0,All full-time instructional staff
+2012,SIS,FACSTAT,10,"With faculty status, total"
+2012,SIS,FACSTAT,20,"With faculty status, tenured"
+2012,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2012,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2012,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2012,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2012,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2012,SIS,FACSTAT,50,Without faculty status
+2012,SIS,X...,A,Not applicable
+2012,SIS,X...,B,Institution left item blank
+2012,SIS,X...,C,Analyst corrected reported value
+2012,SIS,X...,D,Do not know
+2012,SIS,X...,G,Data generated from other data values
+2012,SIS,X...,H,Value not derived - data not usable
+2012,SIS,X...,J,Logical imputation
+2012,SIS,X...,K,Ratio adjustment
+2012,SIS,X...,L,Imputed using the Group Median procedure
+2012,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2012,SIS,X...,P,Imputed using Carry Forward procedure
+2012,SIS,X...,R,Reported
+2012,SIS,X...,Z,Implied zero;
+2012,EF,EFALEVEL,1,All students total
+2012,EF,EFALEVEL,21,Full-time students total
+2012,EF,X...,A,Not applicable
+2012,EF,X...,B,Institution left item blank
+2012,EF,X...,C,Analyst corrected reported value
+2012,EF,X...,D,Do not know
+2012,EF,X...,G,Data generated from other data values
+2012,EF,X...,H,Value not derived - data not usable
+2012,EF,X...,J,Logical imputation
+2012,EF,X...,K,Ratio adjustment
+2012,EF,X...,L,Imputed using the Group Median procedure
+2012,EF,X...,N,Imputed using Nearest Neighbor procedure
+2012,EF,X...,P,Imputed using Carry Forward procedure
+2012,EF,X...,R,Reported
+2012,EF,X...,Z,Implied zero;
+2012,F1A,X...,A,Not applicable
+2012,F1A,X...,B,Institution left item blank
+2012,F1A,X...,C,Analyst corrected reported value
+2012,F1A,X...,D,Do not know
+2012,F1A,X...,G,Data generated from other data values
+2012,F1A,X...,H,Value not derived - data not usable
+2012,F1A,X...,J,Logical imputation
+2012,F1A,X...,K,Ratio adjustment
+2012,F1A,X...,L,Imputed using the Group Median procedure
+2012,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2012,F1A,X...,P,Imputed using Carry Forward procedure
+2012,F1A,X...,R,Reported
+2012,F1A,X...,Z,Implied zero;
+2012,F2,X...,A,Not applicable
+2012,F2,X...,B,Institution left item blank
+2012,F2,X...,C,Analyst corrected reported value
+2012,F2,X...,D,Do not know
+2012,F2,X...,G,Data generated from other data values
+2012,F2,X...,H,Value not derived - data not usable
+2012,F2,X...,J,Logical imputation
+2012,F2,X...,K,Ratio adjustment
+2012,F2,X...,L,Imputed using the Group Median procedure
+2012,F2,X...,N,Imputed using Nearest Neighbor procedure
+2012,F2,X...,P,Imputed using Carry Forward procedure
+2012,F2,X...,R,Reported
+2012,F2,X...,Z,Implied zero;
+2013,HD,STABBR,AL,Alabama
+2013,HD,STABBR,AK,Alaska
+2013,HD,STABBR,AZ,Arizona
+2013,HD,STABBR,AR,Arkansas
+2013,HD,STABBR,CA,California
+2013,HD,STABBR,CO,Colorado
+2013,HD,STABBR,CT,Connecticut
+2013,HD,STABBR,DE,Delaware
+2013,HD,STABBR,DC,District of Columbia
+2013,HD,STABBR,FL,Florida
+2013,HD,STABBR,GA,Georgia
+2013,HD,STABBR,HI,Hawaii
+2013,HD,STABBR,ID,Idaho
+2013,HD,STABBR,IL,Illinois
+2013,HD,STABBR,IN,Indiana
+2013,HD,STABBR,IA,Iowa
+2013,HD,STABBR,KS,Kansas
+2013,HD,STABBR,KY,Kentucky
+2013,HD,STABBR,LA,Louisiana
+2013,HD,STABBR,ME,Maine
+2013,HD,STABBR,MD,Maryland
+2013,HD,STABBR,MA,Massachusetts
+2013,HD,STABBR,MI,Michigan
+2013,HD,STABBR,MN,Minnesota
+2013,HD,STABBR,MS,Mississippi
+2013,HD,STABBR,MO,Missouri
+2013,HD,STABBR,MT,Montana
+2013,HD,STABBR,NE,Nebraska
+2013,HD,STABBR,NV,Nevada
+2013,HD,STABBR,NH,New Hampshire
+2013,HD,STABBR,NJ,New Jersey
+2013,HD,STABBR,NM,New Mexico
+2013,HD,STABBR,NY,New York
+2013,HD,STABBR,NC,North Carolina
+2013,HD,STABBR,ND,North Dakota
+2013,HD,STABBR,OH,Ohio
+2013,HD,STABBR,OK,Oklahoma
+2013,HD,STABBR,OR,Oregon
+2013,HD,STABBR,PA,Pennsylvania
+2013,HD,STABBR,RI,Rhode Island
+2013,HD,STABBR,SC,South Carolina
+2013,HD,STABBR,SD,South Dakota
+2013,HD,STABBR,TN,Tennessee
+2013,HD,STABBR,TX,Texas
+2013,HD,STABBR,UT,Utah
+2013,HD,STABBR,VT,Vermont
+2013,HD,STABBR,VA,Virginia
+2013,HD,STABBR,WA,Washington
+2013,HD,STABBR,WV,West Virginia
+2013,HD,STABBR,WI,Wisconsin
+2013,HD,STABBR,WY,Wyoming
+2013,HD,STABBR,AS,American Samoa
+2013,HD,STABBR,FM,Federated States of Micronesia
+2013,HD,STABBR,GU,Guam
+2013,HD,STABBR,MH,Marshall Islands
+2013,HD,STABBR,MP,Northern Marianas
+2013,HD,STABBR,PW,Palau
+2013,HD,STABBR,PR,Puerto Rico
+2013,HD,STABBR,VI,Virgin Islands
+2013,HD,OBEREG,0,US Service schools
+2013,HD,OBEREG,1,New England CT ME MA NH RI VT
+2013,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2013,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2013,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2013,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2013,HD,OBEREG,6,Southwest AZ NM OK TX
+2013,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2013,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2013,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2013,HD,SECTOR,0,Administrative Unit
+2013,HD,SECTOR,1,"Public, 4-year or above"
+2013,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2013,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2013,HD,SECTOR,4,"Public, 2-year"
+2013,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2013,HD,SECTOR,6,"Private for-profit, 2-year"
+2013,HD,SECTOR,7,"Public, less-than 2-year"
+2013,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2013,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2013,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2013,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2013,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2013,HD,HDEGOFR1,14,Doctor's degree - other
+2013,HD,HDEGOFR1,20,Master's degree
+2013,HD,HDEGOFR1,30,Bachelor's degree
+2013,HD,HDEGOFR1,40,Associate's degree
+2013,HD,HDEGOFR1,0,Non-degree granting
+2013,HD,DEGGRANT,1,Degree-granting
+2013,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2013,HD,MEDICAL,1,Yes
+2013,HD,MEDICAL,2,No
+2013,HD,MEDICAL,-1,Not reported
+2013,HD,MEDICAL,-2,Not applicable
+2013,HD,LOCALE,11,City: Large
+2013,HD,LOCALE,12,City: Midsize
+2013,HD,LOCALE,13,City: Small
+2013,HD,LOCALE,21,Suburb: Large
+2013,HD,LOCALE,22,Suburb: Midsize
+2013,HD,LOCALE,23,Suburb: Small
+2013,HD,LOCALE,31,Town: Fringe
+2013,HD,LOCALE,32,Town: Distant
+2013,HD,LOCALE,33,Town: Remote
+2013,HD,LOCALE,41,Rural: Fringe
+2013,HD,LOCALE,42,Rural: Distant
+2013,HD,LOCALE,43,Rural: Remote
+2013,HD,LOCALE,-3,{Not available}
+2013,HD,CYACTIVE,1,Yes
+2013,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2013,HD,PSET4FLG,1,Title IV postsecondary institution
+2013,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2013,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2013,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2013,HD,PSET4FLG,5,Title IV postsecondary institution that is NOT open to the public
+2013,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2013,HD,PSET4FLG,9,Institution is not active in current universe
+2013,IC,CALSYS,1,Semester
+2013,IC,CALSYS,2,Quarter
+2013,IC,CALSYS,3,Trimester
+2013,IC,CALSYS,4,Four-one-four plan
+2013,IC,CALSYS,5,Other academic year
+2013,IC,CALSYS,6,Differs by program
+2013,IC,CALSYS,7,Continuous
+2013,IC,CALSYS,-2,Not applicable
+2013,IC,X...,A,Not applicable
+2013,IC,X...,B,Institution left item blank
+2013,IC,X...,C,Analyst corrected reported value
+2013,IC,X...,D,Do not know
+2013,IC,X...,G,Data generated from other data values
+2013,IC,X...,H,Value not derived - data not usable
+2013,IC,X...,J,Logical imputation
+2013,IC,X...,K,Ratio adjustment
+2013,IC,X...,L,Imputed using the Group Median procedure
+2013,IC,X...,N,Imputed using Nearest Neighbor procedure
+2013,IC,X...,P,Imputed using Carry Forward procedure
+2013,IC,X...,R,Reported
+2013,IC,X...,Z,Implied zero;
+2013,FLAGS,STAT_HR,1,Respondent
+2013,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2013,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2013,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2013,FLAGS,STAT_HR,-2,Not applicable
+2013,FLAGS,STAT_HR,-9,Not active
+2013,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2013,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2013,FLAGS,PRCH_HR,-2,Not applicable
+2013,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2013,FLAGS,IMP_HR,-2,Not applicable
+2013,FLAGS,TENURSYS,1,Has tenure system
+2013,FLAGS,TENURSYS,2,No tenure system
+2013,FLAGS,TENURSYS,-1,Not reported
+2013,FLAGS,TENURSYS,-2,Not applicable
+2013,FLAGS,STAT_EAP,1,Respondent
+2013,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2013,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2013,FLAGS,STAT_EAP,-2,Not applicable
+2013,FLAGS,STAT_EAP,-9,Not active
+2013,FLAGS,STAT_EF,1,Respondent
+2013,FLAGS,STAT_EF,2,Partial respondent imputed
+2013,FLAGS,STAT_EF,4,Nonrespondent imputed
+2013,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2013,FLAGS,STAT_EF,-2,Not applicable
+2013,FLAGS,STAT_EF,-9,Not active
+2013,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2013,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2013,FLAGS,PRCH_EF,-2,Not applicable
+2013,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2013,FLAGS,IMP_EF,-2,Not applicable
+2013,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2013,FLAGS,FORM_F,2,FASB Reporting Standards
+2013,FLAGS,FORM_F,3,Private for-profit institutions
+2013,FLAGS,FORM_F,-1,Not reported
+2013,FLAGS,FORM_F,-2,Not applicable
+2013,FLAGS,STAT_F,1,Respondent
+2013,FLAGS,STAT_F,4,Nonrespondent imputed
+2013,FLAGS,STAT_F,5,Nonrespondent not imputed
+2013,FLAGS,STAT_F,-2,Not applicable
+2013,FLAGS,STAT_F,-9,Not active
+2013,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2013,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2013,FLAGS,PRCH_F,3,Partial child record - reports partial data and other data reported with parent campus
+2013,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2013,FLAGS,PRCH_F,-2,Not applicable
+2013,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2013,FLAGS,IMP_F,-2,Not applicable
+2013,EAP,EAPCAT,21000,"Instructional staff, total"
+2013,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2013,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2013,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2013,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2013,EAP,EAPCAT,21041,"Instructional staff, Multi-year contract"
+2013,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2013,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2013,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2013,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2013,EAP,X...,A,Not applicable
+2013,EAP,X...,B,Institution left item blank
+2013,EAP,X...,C,Analyst corrected reported value
+2013,EAP,X...,D,Do not know
+2013,EAP,X...,G,Data generated from other data values
+2013,EAP,X...,H,Value not derived - data not usable
+2013,EAP,X...,J,Logical imputation
+2013,EAP,X...,K,Ratio adjustment
+2013,EAP,X...,L,Imputed using the Group Median procedure
+2013,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2013,EAP,X...,P,Imputed using Carry Forward procedure
+2013,EAP,X...,R,Reported
+2013,EAP,X...,Z,Implied zero;
+2013,SIS,FACSTAT,0,All full-time instructional staff
+2013,SIS,FACSTAT,10,"With faculty status, total"
+2013,SIS,FACSTAT,20,"With faculty status, tenured"
+2013,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2013,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2013,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2013,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2013,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2013,SIS,FACSTAT,50,Without faculty status
+2013,SIS,X...,A,Not applicable
+2013,SIS,X...,B,Institution left item blank
+2013,SIS,X...,C,Analyst corrected reported value
+2013,SIS,X...,D,Do not know
+2013,SIS,X...,G,Data generated from other data values
+2013,SIS,X...,H,Value not derived - data not usable
+2013,SIS,X...,J,Logical imputation
+2013,SIS,X...,K,Ratio adjustment
+2013,SIS,X...,L,Imputed using the Group Median procedure
+2013,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2013,SIS,X...,P,Imputed using Carry Forward procedure
+2013,SIS,X...,R,Reported
+2013,SIS,X...,Z,Implied zero;
+2013,EF,EFALEVEL,1,All students total
+2013,EF,EFALEVEL,21,Full-time students total
+2013,EF,X...,A,Not applicable
+2013,EF,X...,B,Institution left item blank
+2013,EF,X...,C,Analyst corrected reported value
+2013,EF,X...,D,Do not know
+2013,EF,X...,G,Data generated from other data values
+2013,EF,X...,H,Value not derived - data not usable
+2013,EF,X...,J,Logical imputation
+2013,EF,X...,K,Ratio adjustment
+2013,EF,X...,L,Imputed using the Group Median procedure
+2013,EF,X...,N,Imputed using Nearest Neighbor procedure
+2013,EF,X...,P,Imputed using Carry Forward procedure
+2013,EF,X...,R,Reported
+2013,EF,X...,Z,Implied zero;
+2013,F1A,X...,A,Not applicable
+2013,F1A,X...,B,Institution left item blank
+2013,F1A,X...,C,Analyst corrected reported value
+2013,F1A,X...,D,Do not know
+2013,F1A,X...,G,Data generated from other data values
+2013,F1A,X...,H,Value not derived - data not usable
+2013,F1A,X...,J,Logical imputation
+2013,F1A,X...,K,Ratio adjustment
+2013,F1A,X...,L,Imputed using the Group Median procedure
+2013,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2013,F1A,X...,P,Imputed using Carry Forward procedure
+2013,F1A,X...,R,Reported
+2013,F1A,X...,Z,Implied zero;
+2013,F2,X...,A,Not applicable
+2013,F2,X...,B,Institution left item blank
+2013,F2,X...,C,Analyst corrected reported value
+2013,F2,X...,D,Do not know
+2013,F2,X...,G,Data generated from other data values
+2013,F2,X...,H,Value not derived - data not usable
+2013,F2,X...,J,Logical imputation
+2013,F2,X...,K,Ratio adjustment
+2013,F2,X...,L,Imputed using the Group Median procedure
+2013,F2,X...,N,Imputed using Nearest Neighbor procedure
+2013,F2,X...,P,Imputed using Carry Forward procedure
+2013,F2,X...,R,Reported
+2013,F2,X...,Z,Implied zero;
+2014,HD,STABBR,AL,Alabama
+2014,HD,STABBR,AK,Alaska
+2014,HD,STABBR,AZ,Arizona
+2014,HD,STABBR,AR,Arkansas
+2014,HD,STABBR,CA,California
+2014,HD,STABBR,CO,Colorado
+2014,HD,STABBR,CT,Connecticut
+2014,HD,STABBR,DE,Delaware
+2014,HD,STABBR,DC,District of Columbia
+2014,HD,STABBR,FL,Florida
+2014,HD,STABBR,GA,Georgia
+2014,HD,STABBR,HI,Hawaii
+2014,HD,STABBR,ID,Idaho
+2014,HD,STABBR,IL,Illinois
+2014,HD,STABBR,IN,Indiana
+2014,HD,STABBR,IA,Iowa
+2014,HD,STABBR,KS,Kansas
+2014,HD,STABBR,KY,Kentucky
+2014,HD,STABBR,LA,Louisiana
+2014,HD,STABBR,ME,Maine
+2014,HD,STABBR,MD,Maryland
+2014,HD,STABBR,MA,Massachusetts
+2014,HD,STABBR,MI,Michigan
+2014,HD,STABBR,MN,Minnesota
+2014,HD,STABBR,MS,Mississippi
+2014,HD,STABBR,MO,Missouri
+2014,HD,STABBR,MT,Montana
+2014,HD,STABBR,NE,Nebraska
+2014,HD,STABBR,NV,Nevada
+2014,HD,STABBR,NH,New Hampshire
+2014,HD,STABBR,NJ,New Jersey
+2014,HD,STABBR,NM,New Mexico
+2014,HD,STABBR,NY,New York
+2014,HD,STABBR,NC,North Carolina
+2014,HD,STABBR,ND,North Dakota
+2014,HD,STABBR,OH,Ohio
+2014,HD,STABBR,OK,Oklahoma
+2014,HD,STABBR,OR,Oregon
+2014,HD,STABBR,PA,Pennsylvania
+2014,HD,STABBR,RI,Rhode Island
+2014,HD,STABBR,SC,South Carolina
+2014,HD,STABBR,SD,South Dakota
+2014,HD,STABBR,TN,Tennessee
+2014,HD,STABBR,TX,Texas
+2014,HD,STABBR,UT,Utah
+2014,HD,STABBR,VT,Vermont
+2014,HD,STABBR,VA,Virginia
+2014,HD,STABBR,WA,Washington
+2014,HD,STABBR,WV,West Virginia
+2014,HD,STABBR,WI,Wisconsin
+2014,HD,STABBR,WY,Wyoming
+2014,HD,STABBR,AS,American Samoa
+2014,HD,STABBR,FM,Federated States of Micronesia
+2014,HD,STABBR,GU,Guam
+2014,HD,STABBR,MH,Marshall Islands
+2014,HD,STABBR,MP,Northern Marianas
+2014,HD,STABBR,PW,Palau
+2014,HD,STABBR,PR,Puerto Rico
+2014,HD,STABBR,VI,Virgin Islands
+2014,HD,OBEREG,0,US Service schools
+2014,HD,OBEREG,1,New England CT ME MA NH RI VT
+2014,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2014,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2014,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2014,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2014,HD,OBEREG,6,Southwest AZ NM OK TX
+2014,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2014,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2014,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2014,HD,SECTOR,0,Administrative Unit
+2014,HD,SECTOR,1,"Public, 4-year or above"
+2014,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2014,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2014,HD,SECTOR,4,"Public, 2-year"
+2014,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2014,HD,SECTOR,6,"Private for-profit, 2-year"
+2014,HD,SECTOR,7,"Public, less-than 2-year"
+2014,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2014,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2014,HD,SECTOR,99,Sector unknown (not active)
+2014,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2014,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2014,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2014,HD,HDEGOFR1,14,Doctor's degree - other
+2014,HD,HDEGOFR1,20,Master's degree
+2014,HD,HDEGOFR1,30,Bachelor's degree
+2014,HD,HDEGOFR1,40,Associate's degree
+2014,HD,HDEGOFR1,0,Non-degree granting
+2014,HD,HDEGOFR1,-3,{Not available}
+2014,HD,DEGGRANT,1,Degree-granting
+2014,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2014,HD,DEGGRANT,-3,{Not available}
+2014,HD,MEDICAL,1,Yes
+2014,HD,MEDICAL,2,No
+2014,HD,MEDICAL,-1,Not reported
+2014,HD,MEDICAL,-2,Not applicable
+2014,HD,LOCALE,11,City: Large
+2014,HD,LOCALE,12,City: Midsize
+2014,HD,LOCALE,13,City: Small
+2014,HD,LOCALE,21,Suburb: Large
+2014,HD,LOCALE,22,Suburb: Midsize
+2014,HD,LOCALE,23,Suburb: Small
+2014,HD,LOCALE,31,Town: Fringe
+2014,HD,LOCALE,32,Town: Distant
+2014,HD,LOCALE,33,Town: Remote
+2014,HD,LOCALE,41,Rural: Fringe
+2014,HD,LOCALE,42,Rural: Distant
+2014,HD,LOCALE,43,Rural: Remote
+2014,HD,LOCALE,-3,{Not available}
+2014,HD,CYACTIVE,1,Yes
+2014,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2014,HD,PSET4FLG,1,Title IV postsecondary institution
+2014,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2014,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2014,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2014,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2014,HD,PSET4FLG,9,Institution is not active in current universe
+2014,IC,CALSYS,1,Semester
+2014,IC,CALSYS,2,Quarter
+2014,IC,CALSYS,3,Trimester
+2014,IC,CALSYS,4,Four-one-four plan
+2014,IC,CALSYS,5,Other academic year
+2014,IC,CALSYS,6,Differs by program
+2014,IC,CALSYS,7,Continuous
+2014,IC,CALSYS,-2,Not applicable
+2014,FLAGS,STAT_HR,1,Respondent
+2014,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2014,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2014,FLAGS,STAT_HR,-2,Not applicable
+2014,FLAGS,STAT_HR,-9,Not active
+2014,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2014,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2014,FLAGS,PRCH_HR,-2,Not applicable
+2014,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2014,FLAGS,IMP_HR,-2,Not applicable
+2014,FLAGS,TENURSYS,1,Has tenure system
+2014,FLAGS,TENURSYS,2,No tenure system
+2014,FLAGS,TENURSYS,-1,Not reported
+2014,FLAGS,TENURSYS,-2,Not applicable
+2014,FLAGS,STAT_EAP,1,Respondent
+2014,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2014,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2014,FLAGS,STAT_EAP,-2,Not applicable
+2014,FLAGS,STAT_EAP,-9,Not active
+2014,FLAGS,STAT_EF,1,Respondent
+2014,FLAGS,STAT_EF,4,Nonrespondent imputed
+2014,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2014,FLAGS,STAT_EF,-2,Not applicable
+2014,FLAGS,STAT_EF,-9,Not active
+2014,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2014,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2014,FLAGS,PRCH_EF,-2,Not applicable
+2014,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2014,FLAGS,IMP_EF,-2,Not applicable
+2014,FLAGS,STAT_F,1,Respondent
+2014,FLAGS,STAT_F,4,Nonrespondent imputed
+2014,FLAGS,STAT_F,5,Nonrespondent not imputed
+2014,FLAGS,STAT_F,-2,Not applicable
+2014,FLAGS,STAT_F,-9,Not active
+2014,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2014,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2014,FLAGS,PRCH_F,3,Partial child record - reports partial data and other data reported with parent campus
+2014,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2014,FLAGS,PRCH_F,-2,Not applicable
+2014,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2014,FLAGS,IMP_F,-2,Not applicable
+2014,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2014,FLAGS,FORM_F,2,FASB Reporting Standards
+2014,FLAGS,FORM_F,3,Private for-profit institutions
+2014,FLAGS,FORM_F,-2,Not applicable
+2014,EAP,EAPCAT,21000,"Instructional staff, total"
+2014,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2014,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2014,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2014,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2014,EAP,EAPCAT,21041,"Instructional staff, Multi-year contract"
+2014,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2014,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2014,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2014,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2014,EAP,X...,A,Not applicable
+2014,EAP,X...,B,Institution left item blank
+2014,EAP,X...,C,Analyst corrected reported value
+2014,EAP,X...,D,Do not know
+2014,EAP,X...,G,Data generated from other data values
+2014,EAP,X...,H,Value not derived - data not usable
+2014,EAP,X...,J,Logical imputation
+2014,EAP,X...,K,Ratio adjustment
+2014,EAP,X...,L,Imputed using the Group Median procedure
+2014,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2014,EAP,X...,P,Imputed using Carry Forward procedure
+2014,EAP,X...,R,Reported
+2014,EAP,X...,Z,Implied zero;
+2014,SIS,FACSTAT,0,All full-time instructional staff
+2014,SIS,FACSTAT,10,"With faculty status, total"
+2014,SIS,FACSTAT,20,"With faculty status, tenured"
+2014,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2014,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2014,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2014,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2014,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2014,SIS,FACSTAT,50,Without faculty status
+2014,SIS,X...,A,Not applicable
+2014,SIS,X...,B,Institution left item blank
+2014,SIS,X...,C,Analyst corrected reported value
+2014,SIS,X...,D,Do not know
+2014,SIS,X...,G,Data generated from other data values
+2014,SIS,X...,H,Value not derived - data not usable
+2014,SIS,X...,J,Logical imputation
+2014,SIS,X...,K,Ratio adjustment
+2014,SIS,X...,L,Imputed using the Group Median procedure
+2014,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2014,SIS,X...,P,Imputed using Carry Forward procedure
+2014,SIS,X...,R,Reported
+2014,SIS,X...,Z,Implied zero;
+2014,EF,EFALEVEL,1,All students total
+2014,EF,EFALEVEL,21,Full-time students total
+2014,EF,X...,A,Not applicable
+2014,EF,X...,B,Institution left item blank
+2014,EF,X...,C,Analyst corrected reported value
+2014,EF,X...,D,Do not know
+2014,EF,X...,G,Data generated from other data values
+2014,EF,X...,H,Value not derived - data not usable
+2014,EF,X...,J,Logical imputation
+2014,EF,X...,K,Ratio adjustment
+2014,EF,X...,L,Imputed using the Group Median procedure
+2014,EF,X...,N,Imputed using Nearest Neighbor procedure
+2014,EF,X...,P,Imputed using Carry Forward procedure
+2014,EF,X...,R,Reported
+2014,EF,X...,Z,Implied zero;
+2014,F1A,X...,A,Not applicable
+2014,F1A,X...,B,Institution left item blank
+2014,F1A,X...,C,Analyst corrected reported value
+2014,F1A,X...,D,Do not know
+2014,F1A,X...,G,Data generated from other data values
+2014,F1A,X...,H,Value not derived - data not usable
+2014,F1A,X...,J,Logical imputation
+2014,F1A,X...,K,Ratio adjustment
+2014,F1A,X...,L,Imputed using the Group Median procedure
+2014,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2014,F1A,X...,P,Imputed using Carry Forward procedure
+2014,F1A,X...,R,Reported
+2014,F1A,X...,Z,Implied zero;
+2014,F2,X...,A,Not applicable
+2014,F2,X...,B,Institution left item blank
+2014,F2,X...,C,Analyst corrected reported value
+2014,F2,X...,D,Do not know
+2014,F2,X...,G,Data generated from other data values
+2014,F2,X...,H,Value not derived - data not usable
+2014,F2,X...,J,Logical imputation
+2014,F2,X...,K,Ratio adjustment
+2014,F2,X...,L,Imputed using the Group Median procedure
+2014,F2,X...,N,Imputed using Nearest Neighbor procedure
+2014,F2,X...,P,Imputed using Carry Forward procedure
+2014,F2,X...,R,Reported
+2014,F2,X...,Z,Implied zero;
+2015,HD,STABBR,AL,Alabama
+2015,HD,STABBR,AK,Alaska
+2015,HD,STABBR,AZ,Arizona
+2015,HD,STABBR,AR,Arkansas
+2015,HD,STABBR,CA,California
+2015,HD,STABBR,CO,Colorado
+2015,HD,STABBR,CT,Connecticut
+2015,HD,STABBR,DE,Delaware
+2015,HD,STABBR,DC,District of Columbia
+2015,HD,STABBR,FL,Florida
+2015,HD,STABBR,GA,Georgia
+2015,HD,STABBR,HI,Hawaii
+2015,HD,STABBR,ID,Idaho
+2015,HD,STABBR,IL,Illinois
+2015,HD,STABBR,IN,Indiana
+2015,HD,STABBR,IA,Iowa
+2015,HD,STABBR,KS,Kansas
+2015,HD,STABBR,KY,Kentucky
+2015,HD,STABBR,LA,Louisiana
+2015,HD,STABBR,ME,Maine
+2015,HD,STABBR,MD,Maryland
+2015,HD,STABBR,MA,Massachusetts
+2015,HD,STABBR,MI,Michigan
+2015,HD,STABBR,MN,Minnesota
+2015,HD,STABBR,MS,Mississippi
+2015,HD,STABBR,MO,Missouri
+2015,HD,STABBR,MT,Montana
+2015,HD,STABBR,NE,Nebraska
+2015,HD,STABBR,NV,Nevada
+2015,HD,STABBR,NH,New Hampshire
+2015,HD,STABBR,NJ,New Jersey
+2015,HD,STABBR,NM,New Mexico
+2015,HD,STABBR,NY,New York
+2015,HD,STABBR,NC,North Carolina
+2015,HD,STABBR,ND,North Dakota
+2015,HD,STABBR,OH,Ohio
+2015,HD,STABBR,OK,Oklahoma
+2015,HD,STABBR,OR,Oregon
+2015,HD,STABBR,PA,Pennsylvania
+2015,HD,STABBR,RI,Rhode Island
+2015,HD,STABBR,SC,South Carolina
+2015,HD,STABBR,SD,South Dakota
+2015,HD,STABBR,TN,Tennessee
+2015,HD,STABBR,TX,Texas
+2015,HD,STABBR,UT,Utah
+2015,HD,STABBR,VT,Vermont
+2015,HD,STABBR,VA,Virginia
+2015,HD,STABBR,WA,Washington
+2015,HD,STABBR,WV,West Virginia
+2015,HD,STABBR,WI,Wisconsin
+2015,HD,STABBR,WY,Wyoming
+2015,HD,STABBR,AS,American Samoa
+2015,HD,STABBR,FM,Federated States of Micronesia
+2015,HD,STABBR,GU,Guam
+2015,HD,STABBR,MH,Marshall Islands
+2015,HD,STABBR,MP,Northern Marianas
+2015,HD,STABBR,PW,Palau
+2015,HD,STABBR,PR,Puerto Rico
+2015,HD,STABBR,VI,Virgin Islands
+2015,HD,OBEREG,0,US Service schools
+2015,HD,OBEREG,1,New England CT ME MA NH RI VT
+2015,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2015,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2015,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2015,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2015,HD,OBEREG,6,Southwest AZ NM OK TX
+2015,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2015,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2015,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2015,HD,SECTOR,0,Administrative Unit
+2015,HD,SECTOR,1,"Public, 4-year or above"
+2015,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2015,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2015,HD,SECTOR,4,"Public, 2-year"
+2015,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2015,HD,SECTOR,6,"Private for-profit, 2-year"
+2015,HD,SECTOR,7,"Public, less-than 2-year"
+2015,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2015,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2015,HD,SECTOR,99,Sector unknown (not active)
+2015,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2015,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2015,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2015,HD,HDEGOFR1,14,Doctor's degree - other
+2015,HD,HDEGOFR1,20,Master's degree
+2015,HD,HDEGOFR1,30,Bachelor's degree
+2015,HD,HDEGOFR1,40,Associate's degree
+2015,HD,HDEGOFR1,0,Non-degree granting
+2015,HD,HDEGOFR1,-3,{Not available}
+2015,HD,DEGGRANT,1,Degree-granting
+2015,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2015,HD,DEGGRANT,-3,{Not available}
+2015,HD,MEDICAL,1,Yes
+2015,HD,MEDICAL,2,No
+2015,HD,MEDICAL,-1,Not reported
+2015,HD,MEDICAL,-2,Not applicable
+2015,HD,LOCALE,11,City: Large
+2015,HD,LOCALE,12,City: Midsize
+2015,HD,LOCALE,13,City: Small
+2015,HD,LOCALE,21,Suburb: Large
+2015,HD,LOCALE,22,Suburb: Midsize
+2015,HD,LOCALE,23,Suburb: Small
+2015,HD,LOCALE,31,Town: Fringe
+2015,HD,LOCALE,32,Town: Distant
+2015,HD,LOCALE,33,Town: Remote
+2015,HD,LOCALE,41,Rural: Fringe
+2015,HD,LOCALE,42,Rural: Distant
+2015,HD,LOCALE,43,Rural: Remote
+2015,HD,LOCALE,-3,{Not available}
+2015,HD,CYACTIVE,1,Yes
+2015,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2015,HD,PSET4FLG,1,Title IV postsecondary institution
+2015,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2015,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2015,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2015,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2015,HD,PSET4FLG,9,Institution is not active in current universe
+2015,IC,CALSYS,1,Semester
+2015,IC,CALSYS,2,Quarter
+2015,IC,CALSYS,3,Trimester
+2015,IC,CALSYS,4,Four-one-four plan
+2015,IC,CALSYS,5,Other academic year
+2015,IC,CALSYS,6,Differs by program
+2015,IC,CALSYS,7,Continuous
+2015,IC,CALSYS,-2,Not applicable
+2015,FLAGS,STAT_HR,1,Respondent
+2015,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2015,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2015,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2015,FLAGS,STAT_HR,-2,Not applicable
+2015,FLAGS,STAT_HR,-9,Not active
+2015,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2015,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2015,FLAGS,PRCH_HR,-2,Not applicable
+2015,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2015,FLAGS,IMP_HR,-2,Not applicable
+2015,FLAGS,TENURSYS,1,Has tenure system
+2015,FLAGS,TENURSYS,2,No tenure system
+2015,FLAGS,TENURSYS,-1,Not reported
+2015,FLAGS,TENURSYS,-2,Not applicable
+2015,FLAGS,STAT_EAP,1,Respondent
+2015,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2015,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2015,FLAGS,STAT_EAP,-2,Not applicable
+2015,FLAGS,STAT_EAP,-9,Not active
+2015,FLAGS,STAT_EF,1,Respondent
+2015,FLAGS,STAT_EF,2,Partial respondent imputed
+2015,FLAGS,STAT_EF,4,Nonrespondent imputed
+2015,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2015,FLAGS,STAT_EF,-2,Not applicable
+2015,FLAGS,STAT_EF,-9,Not active
+2015,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2015,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2015,FLAGS,PRCH_EF,-2,Not applicable
+2015,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2015,FLAGS,IMP_EF,-2,Not applicable
+2015,FLAGS,STAT_F,1,Respondent
+2015,FLAGS,STAT_F,2,Partial respondent imputed
+2015,FLAGS,STAT_F,4,Nonrespondent imputed
+2015,FLAGS,STAT_F,5,Nonrespondent not imputed
+2015,FLAGS,STAT_F,-2,Not applicable
+2015,FLAGS,STAT_F,-9,Not active
+2015,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2015,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2015,FLAGS,PRCH_F,3,Partial child record - reports partial data and other data reported with parent campus
+2015,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2015,FLAGS,PRCH_F,-2,Not applicable
+2015,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2015,FLAGS,IMP_F,-2,Not applicable
+2015,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2015,FLAGS,FORM_F,2,FASB Reporting Standards
+2015,FLAGS,FORM_F,3,Private for-profit institutions
+2015,FLAGS,FORM_F,-2,Not applicable
+2015,EAP,EAPCAT,21000,"Instructional staff, total"
+2015,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2015,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2015,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2015,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2015,EAP,EAPCAT,21041,"Instructional staff, Multi-year, continuing, or at-will contract"
+2015,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2015,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2015,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2015,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2015,EAP,X...,A,Not applicable
+2015,EAP,X...,B,Institution left item blank
+2015,EAP,X...,C,Analyst corrected reported value
+2015,EAP,X...,D,Do not know
+2015,EAP,X...,G,Data generated from other data values
+2015,EAP,X...,H,Value not derived - data not usable
+2015,EAP,X...,J,Logical imputation
+2015,EAP,X...,K,Ratio adjustment
+2015,EAP,X...,L,Imputed using the Group Median procedure
+2015,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2015,EAP,X...,P,Imputed using Carry Forward procedure
+2015,EAP,X...,R,Reported
+2015,EAP,X...,Z,Implied zero;
+2015,SIS,FACSTAT,0,All full-time instructional staff
+2015,SIS,FACSTAT,10,"With faculty status, total"
+2015,SIS,FACSTAT,20,"With faculty status, tenured"
+2015,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2015,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2015,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2015,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2015,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2015,SIS,FACSTAT,50,Without faculty status
+2015,SIS,X...,A,Not applicable
+2015,SIS,X...,B,Institution left item blank
+2015,SIS,X...,C,Analyst corrected reported value
+2015,SIS,X...,D,Do not know
+2015,SIS,X...,G,Data generated from other data values
+2015,SIS,X...,H,Value not derived - data not usable
+2015,SIS,X...,J,Logical imputation
+2015,SIS,X...,K,Ratio adjustment
+2015,SIS,X...,L,Imputed using the Group Median procedure
+2015,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2015,SIS,X...,P,Imputed using Carry Forward procedure
+2015,SIS,X...,R,Reported
+2015,SIS,X...,Z,Implied zero;
+2015,EF,EFALEVEL,1,All students total
+2015,EF,EFALEVEL,21,Full-time students total
+2015,EF,X...,A,Not applicable
+2015,EF,X...,B,Institution left item blank
+2015,EF,X...,C,Analyst corrected reported value
+2015,EF,X...,D,Do not know
+2015,EF,X...,G,Data generated from other data values
+2015,EF,X...,H,Value not derived - data not usable
+2015,EF,X...,J,Logical imputation
+2015,EF,X...,K,Ratio adjustment
+2015,EF,X...,L,Imputed using the Group Median procedure
+2015,EF,X...,N,Imputed using Nearest Neighbor procedure
+2015,EF,X...,P,Imputed using Carry Forward procedure
+2015,EF,X...,R,Reported
+2015,EF,X...,Z,Implied zero;
+2015,F1A,X...,A,Not applicable
+2015,F1A,X...,B,Institution left item blank
+2015,F1A,X...,C,Analyst corrected reported value
+2015,F1A,X...,D,Do not know
+2015,F1A,X...,G,Data generated from other data values
+2015,F1A,X...,H,Value not derived - data not usable
+2015,F1A,X...,J,Logical imputation
+2015,F1A,X...,K,Ratio adjustment
+2015,F1A,X...,L,Imputed using the Group Median procedure
+2015,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2015,F1A,X...,P,Imputed using Carry Forward procedure
+2015,F1A,X...,R,Reported
+2015,F1A,X...,Z,Implied zero;
+2015,F2,X...,A,Not applicable
+2015,F2,X...,B,Institution left item blank
+2015,F2,X...,C,Analyst corrected reported value
+2015,F2,X...,D,Do not know
+2015,F2,X...,G,Data generated from other data values
+2015,F2,X...,H,Value not derived - data not usable
+2015,F2,X...,J,Logical imputation
+2015,F2,X...,K,Ratio adjustment
+2015,F2,X...,L,Imputed using the Group Median procedure
+2015,F2,X...,N,Imputed using Nearest Neighbor procedure
+2015,F2,X...,P,Imputed using Carry Forward procedure
+2015,F2,X...,R,Reported
+2015,F2,X...,Z,Implied zero;
+2016,HD,STABBR,AL,Alabama
+2016,HD,STABBR,AK,Alaska
+2016,HD,STABBR,AZ,Arizona
+2016,HD,STABBR,AR,Arkansas
+2016,HD,STABBR,CA,California
+2016,HD,STABBR,CO,Colorado
+2016,HD,STABBR,CT,Connecticut
+2016,HD,STABBR,DE,Delaware
+2016,HD,STABBR,DC,District of Columbia
+2016,HD,STABBR,FL,Florida
+2016,HD,STABBR,GA,Georgia
+2016,HD,STABBR,HI,Hawaii
+2016,HD,STABBR,ID,Idaho
+2016,HD,STABBR,IL,Illinois
+2016,HD,STABBR,IN,Indiana
+2016,HD,STABBR,IA,Iowa
+2016,HD,STABBR,KS,Kansas
+2016,HD,STABBR,KY,Kentucky
+2016,HD,STABBR,LA,Louisiana
+2016,HD,STABBR,ME,Maine
+2016,HD,STABBR,MD,Maryland
+2016,HD,STABBR,MA,Massachusetts
+2016,HD,STABBR,MI,Michigan
+2016,HD,STABBR,MN,Minnesota
+2016,HD,STABBR,MS,Mississippi
+2016,HD,STABBR,MO,Missouri
+2016,HD,STABBR,MT,Montana
+2016,HD,STABBR,NE,Nebraska
+2016,HD,STABBR,NV,Nevada
+2016,HD,STABBR,NH,New Hampshire
+2016,HD,STABBR,NJ,New Jersey
+2016,HD,STABBR,NM,New Mexico
+2016,HD,STABBR,NY,New York
+2016,HD,STABBR,NC,North Carolina
+2016,HD,STABBR,ND,North Dakota
+2016,HD,STABBR,OH,Ohio
+2016,HD,STABBR,OK,Oklahoma
+2016,HD,STABBR,OR,Oregon
+2016,HD,STABBR,PA,Pennsylvania
+2016,HD,STABBR,RI,Rhode Island
+2016,HD,STABBR,SC,South Carolina
+2016,HD,STABBR,SD,South Dakota
+2016,HD,STABBR,TN,Tennessee
+2016,HD,STABBR,TX,Texas
+2016,HD,STABBR,UT,Utah
+2016,HD,STABBR,VT,Vermont
+2016,HD,STABBR,VA,Virginia
+2016,HD,STABBR,WA,Washington
+2016,HD,STABBR,WV,West Virginia
+2016,HD,STABBR,WI,Wisconsin
+2016,HD,STABBR,WY,Wyoming
+2016,HD,STABBR,AS,American Samoa
+2016,HD,STABBR,FM,Federated States of Micronesia
+2016,HD,STABBR,GU,Guam
+2016,HD,STABBR,MH,Marshall Islands
+2016,HD,STABBR,MP,Northern Marianas
+2016,HD,STABBR,PW,Palau
+2016,HD,STABBR,PR,Puerto Rico
+2016,HD,STABBR,VI,Virgin Islands
+2016,HD,OBEREG,0,US Service schools
+2016,HD,OBEREG,1,New England CT ME MA NH RI VT
+2016,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2016,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2016,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2016,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2016,HD,OBEREG,6,Southwest AZ NM OK TX
+2016,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2016,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2016,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2016,HD,SECTOR,0,Administrative Unit
+2016,HD,SECTOR,1,"Public, 4-year or above"
+2016,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2016,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2016,HD,SECTOR,4,"Public, 2-year"
+2016,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2016,HD,SECTOR,6,"Private for-profit, 2-year"
+2016,HD,SECTOR,7,"Public, less-than 2-year"
+2016,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2016,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2016,HD,SECTOR,99,Sector unknown (not active)
+2016,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2016,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2016,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2016,HD,HDEGOFR1,14,Doctor's degree - other
+2016,HD,HDEGOFR1,20,Master's degree
+2016,HD,HDEGOFR1,30,Bachelor's degree
+2016,HD,HDEGOFR1,40,Associate's degree
+2016,HD,HDEGOFR1,0,Non-degree granting
+2016,HD,HDEGOFR1,-3,{Not available}
+2016,HD,DEGGRANT,1,Degree-granting
+2016,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2016,HD,DEGGRANT,-3,{Not available}
+2016,HD,MEDICAL,1,Yes
+2016,HD,MEDICAL,2,No
+2016,HD,MEDICAL,-1,Not reported
+2016,HD,MEDICAL,-2,Not applicable
+2016,HD,LOCALE,11,City: Large
+2016,HD,LOCALE,12,City: Midsize
+2016,HD,LOCALE,13,City: Small
+2016,HD,LOCALE,21,Suburb: Large
+2016,HD,LOCALE,22,Suburb: Midsize
+2016,HD,LOCALE,23,Suburb: Small
+2016,HD,LOCALE,31,Town: Fringe
+2016,HD,LOCALE,32,Town: Distant
+2016,HD,LOCALE,33,Town: Remote
+2016,HD,LOCALE,41,Rural: Fringe
+2016,HD,LOCALE,42,Rural: Distant
+2016,HD,LOCALE,43,Rural: Remote
+2016,HD,LOCALE,-3,{Not available}
+2016,HD,CYACTIVE,1,Yes
+2016,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2016,HD,PSET4FLG,1,Title IV postsecondary institution
+2016,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2016,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2016,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2016,HD,PSET4FLG,5,Title IV postsecondary institution that is NOT open to the public
+2016,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2016,HD,PSET4FLG,9,Institution is not active in current universe
+2016,IC,CALSYS,1,Semester
+2016,IC,CALSYS,2,Quarter
+2016,IC,CALSYS,3,Trimester
+2016,IC,CALSYS,4,Four-one-four plan
+2016,IC,CALSYS,5,Other academic year
+2016,IC,CALSYS,6,Differs by program
+2016,IC,CALSYS,7,Continuous
+2016,IC,CALSYS,-2,Not applicable
+2016,FLAGS,STAT_HR,1,Respondent
+2016,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2016,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2016,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2016,FLAGS,STAT_HR,-2,Not applicable
+2016,FLAGS,STAT_HR,-9,Not active
+2016,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2016,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2016,FLAGS,PRCH_HR,-2,Not applicable
+2016,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2016,FLAGS,IMP_HR,-2,Not applicable
+2016,FLAGS,TENURSYS,1,Has tenure system
+2016,FLAGS,TENURSYS,2,No tenure system
+2016,FLAGS,TENURSYS,-1,Not reported
+2016,FLAGS,TENURSYS,-2,Not applicable
+2016,FLAGS,STAT_EAP,1,Respondent
+2016,FLAGS,STAT_EAP,2,"Partial respondent, imputed"
+2016,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2016,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2016,FLAGS,STAT_EAP,-2,Not applicable
+2016,FLAGS,STAT_EAP,-9,Not active
+2016,FLAGS,STAT_EF,1,Respondent
+2016,FLAGS,STAT_EF,2,Partial respondent imputed
+2016,FLAGS,STAT_EF,4,Nonrespondent imputed
+2016,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2016,FLAGS,STAT_EF,-2,Not applicable
+2016,FLAGS,STAT_EF,-9,Not active
+2016,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2016,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2016,FLAGS,PRCH_EF,-2,Not applicable
+2016,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2016,FLAGS,IMP_EF,-2,Not applicable
+2016,FLAGS,STAT_F,1,Respondent
+2016,FLAGS,STAT_F,2,Partial respondent imputed
+2016,FLAGS,STAT_F,4,Nonrespondent imputed
+2016,FLAGS,STAT_F,5,Nonrespondent not imputed
+2016,FLAGS,STAT_F,-2,Not applicable
+2016,FLAGS,STAT_F,-9,Not active
+2016,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2016,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2016,FLAGS,PRCH_F,3,Partial child record - reports revenues/expenses and assets/liabilities reported with parent campus
+2016,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes branch campuses. Assets/liabilties reported with parent
+2016,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2016,FLAGS,PRCH_F,-2,Not applicable
+2016,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2016,FLAGS,IMP_F,-2,Not applicable
+2016,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2016,FLAGS,FORM_F,2,FASB Reporting Standards
+2016,FLAGS,FORM_F,3,Private for-profit institutions
+2016,FLAGS,FORM_F,-2,Not applicable
+2016,EAP,EAPCAT,21000,"Instructional staff, total"
+2016,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2016,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2016,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2016,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2016,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2016,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2016,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2016,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2016,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2016,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2016,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2016,EAP,X...,A,Not applicable
+2016,EAP,X...,B,Institution left item blank
+2016,EAP,X...,C,Analyst corrected reported value
+2016,EAP,X...,D,Do not know
+2016,EAP,X...,G,Data generated from other data values
+2016,EAP,X...,H,Value not derived - data not usable
+2016,EAP,X...,J,Logical imputation
+2016,EAP,X...,K,Ratio adjustment
+2016,EAP,X...,L,Imputed using the Group Median procedure
+2016,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2016,EAP,X...,P,Imputed using Carry Forward procedure
+2016,EAP,X...,R,Reported
+2016,EAP,X...,Z,Implied zero;
+2016,SIS,FACSTAT,0,All full-time instructional staff
+2016,SIS,FACSTAT,10,"With faculty status, total"
+2016,SIS,FACSTAT,20,"With faculty status, tenured"
+2016,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2016,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2016,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2016,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2016,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2016,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2016,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2016,SIS,FACSTAT,50,Without faculty status
+2016,SIS,X...,A,Not applicable
+2016,SIS,X...,B,Institution left item blank
+2016,SIS,X...,C,Analyst corrected reported value
+2016,SIS,X...,D,Do not know
+2016,SIS,X...,G,Data generated from other data values
+2016,SIS,X...,H,Value not derived - data not usable
+2016,SIS,X...,J,Logical imputation
+2016,SIS,X...,K,Ratio adjustment
+2016,SIS,X...,L,Imputed using the Group Median procedure
+2016,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2016,SIS,X...,P,Imputed using Carry Forward procedure
+2016,SIS,X...,R,Reported
+2016,SIS,X...,Z,Implied zero;
+2016,EF,EFALEVEL,1,All students total
+2016,EF,EFALEVEL,21,Full-time students total
+2016,EF,X...,A,Not applicable
+2016,EF,X...,B,Institution left item blank
+2016,EF,X...,C,Analyst corrected reported value
+2016,EF,X...,D,Do not know
+2016,EF,X...,G,Data generated from other data values
+2016,EF,X...,H,Value not derived - data not usable
+2016,EF,X...,J,Logical imputation
+2016,EF,X...,K,Ratio adjustment
+2016,EF,X...,L,Imputed using the Group Median procedure
+2016,EF,X...,N,Imputed using Nearest Neighbor procedure
+2016,EF,X...,P,Imputed using Carry Forward procedure
+2016,EF,X...,R,Reported
+2016,EF,X...,Z,Implied zero;
+2016,F1A,X...,A,Not applicable
+2016,F1A,X...,B,Institution left item blank
+2016,F1A,X...,C,Analyst corrected reported value
+2016,F1A,X...,D,Do not know
+2016,F1A,X...,G,Data generated from other data values
+2016,F1A,X...,H,Value not derived - data not usable
+2016,F1A,X...,J,Logical imputation
+2016,F1A,X...,K,Ratio adjustment
+2016,F1A,X...,L,Imputed using the Group Median procedure
+2016,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2016,F1A,X...,P,Imputed using Carry Forward procedure
+2016,F1A,X...,R,Reported
+2016,F1A,X...,Z,Implied zero;
+2016,F2,X...,A,Not applicable
+2016,F2,X...,B,Institution left item blank
+2016,F2,X...,C,Analyst corrected reported value
+2016,F2,X...,D,Do not know
+2016,F2,X...,G,Data generated from other data values
+2016,F2,X...,H,Value not derived - data not usable
+2016,F2,X...,J,Logical imputation
+2016,F2,X...,K,Ratio adjustment
+2016,F2,X...,L,Imputed using the Group Median procedure
+2016,F2,X...,N,Imputed using Nearest Neighbor procedure
+2016,F2,X...,P,Imputed using Carry Forward procedure
+2016,F2,X...,R,Reported
+2016,F2,X...,Z,Implied zero;
+2017,HD,STABBR,AL,Alabama
+2017,HD,STABBR,AK,Alaska
+2017,HD,STABBR,AZ,Arizona
+2017,HD,STABBR,AR,Arkansas
+2017,HD,STABBR,CA,California
+2017,HD,STABBR,CO,Colorado
+2017,HD,STABBR,CT,Connecticut
+2017,HD,STABBR,DE,Delaware
+2017,HD,STABBR,DC,District of Columbia
+2017,HD,STABBR,FL,Florida
+2017,HD,STABBR,GA,Georgia
+2017,HD,STABBR,HI,Hawaii
+2017,HD,STABBR,ID,Idaho
+2017,HD,STABBR,IL,Illinois
+2017,HD,STABBR,IN,Indiana
+2017,HD,STABBR,IA,Iowa
+2017,HD,STABBR,KS,Kansas
+2017,HD,STABBR,KY,Kentucky
+2017,HD,STABBR,LA,Louisiana
+2017,HD,STABBR,ME,Maine
+2017,HD,STABBR,MD,Maryland
+2017,HD,STABBR,MA,Massachusetts
+2017,HD,STABBR,MI,Michigan
+2017,HD,STABBR,MN,Minnesota
+2017,HD,STABBR,MS,Mississippi
+2017,HD,STABBR,MO,Missouri
+2017,HD,STABBR,MT,Montana
+2017,HD,STABBR,NE,Nebraska
+2017,HD,STABBR,NV,Nevada
+2017,HD,STABBR,NH,New Hampshire
+2017,HD,STABBR,NJ,New Jersey
+2017,HD,STABBR,NM,New Mexico
+2017,HD,STABBR,NY,New York
+2017,HD,STABBR,NC,North Carolina
+2017,HD,STABBR,ND,North Dakota
+2017,HD,STABBR,OH,Ohio
+2017,HD,STABBR,OK,Oklahoma
+2017,HD,STABBR,OR,Oregon
+2017,HD,STABBR,PA,Pennsylvania
+2017,HD,STABBR,RI,Rhode Island
+2017,HD,STABBR,SC,South Carolina
+2017,HD,STABBR,SD,South Dakota
+2017,HD,STABBR,TN,Tennessee
+2017,HD,STABBR,TX,Texas
+2017,HD,STABBR,UT,Utah
+2017,HD,STABBR,VT,Vermont
+2017,HD,STABBR,VA,Virginia
+2017,HD,STABBR,WA,Washington
+2017,HD,STABBR,WV,West Virginia
+2017,HD,STABBR,WI,Wisconsin
+2017,HD,STABBR,WY,Wyoming
+2017,HD,STABBR,AS,American Samoa
+2017,HD,STABBR,FM,Federated States of Micronesia
+2017,HD,STABBR,GU,Guam
+2017,HD,STABBR,MH,Marshall Islands
+2017,HD,STABBR,MP,Northern Marianas
+2017,HD,STABBR,PW,Palau
+2017,HD,STABBR,PR,Puerto Rico
+2017,HD,STABBR,VI,Virgin Islands
+2017,HD,OBEREG,0,US Service schools
+2017,HD,OBEREG,1,New England CT ME MA NH RI VT
+2017,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2017,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2017,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2017,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2017,HD,OBEREG,6,Southwest AZ NM OK TX
+2017,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2017,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2017,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2017,HD,SECTOR,0,Administrative Unit
+2017,HD,SECTOR,1,"Public, 4-year or above"
+2017,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2017,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2017,HD,SECTOR,4,"Public, 2-year"
+2017,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2017,HD,SECTOR,6,"Private for-profit, 2-year"
+2017,HD,SECTOR,7,"Public, less-than 2-year"
+2017,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2017,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2017,HD,SECTOR,99,Sector unknown (not active)
+2017,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2017,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2017,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2017,HD,HDEGOFR1,14,Doctor's degree - other
+2017,HD,HDEGOFR1,20,Master's degree
+2017,HD,HDEGOFR1,30,Bachelor's degree
+2017,HD,HDEGOFR1,40,Associate's degree
+2017,HD,HDEGOFR1,0,Non-degree granting
+2017,HD,HDEGOFR1,-3,{Not available}
+2017,HD,DEGGRANT,1,Degree-granting
+2017,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2017,HD,DEGGRANT,-3,{Not available}
+2017,HD,MEDICAL,1,Yes
+2017,HD,MEDICAL,2,No
+2017,HD,MEDICAL,-1,Not reported
+2017,HD,MEDICAL,-2,Not applicable
+2017,HD,LOCALE,11,City: Large
+2017,HD,LOCALE,12,City: Midsize
+2017,HD,LOCALE,13,City: Small
+2017,HD,LOCALE,21,Suburb: Large
+2017,HD,LOCALE,22,Suburb: Midsize
+2017,HD,LOCALE,23,Suburb: Small
+2017,HD,LOCALE,31,Town: Fringe
+2017,HD,LOCALE,32,Town: Distant
+2017,HD,LOCALE,33,Town: Remote
+2017,HD,LOCALE,41,Rural: Fringe
+2017,HD,LOCALE,42,Rural: Distant
+2017,HD,LOCALE,43,Rural: Remote
+2017,HD,LOCALE,-3,{Not available}
+2017,HD,CYACTIVE,1,Yes
+2017,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2017,HD,PSET4FLG,1,Title IV postsecondary institution
+2017,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2017,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2017,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2017,HD,PSET4FLG,5,Title IV postsecondary institution that is NOT open to the public
+2017,HD,PSET4FLG,9,Institution is not active in current universe
+2017,IC,CALSYS,1,Semester
+2017,IC,CALSYS,2,Quarter
+2017,IC,CALSYS,3,Trimester
+2017,IC,CALSYS,4,Four-one-four plan
+2017,IC,CALSYS,5,Other academic year
+2017,IC,CALSYS,6,Differs by program
+2017,IC,CALSYS,7,Continuous
+2017,IC,CALSYS,-2,Not applicable
+2017,FLAGS,STAT_HR,1,Respondent
+2017,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2017,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2017,FLAGS,STAT_HR,8,"Nonrespondent hurricane-related problems, imputed"
+2017,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2017,FLAGS,STAT_HR,-2,Not applicable
+2017,FLAGS,STAT_HR,-9,Not active
+2017,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2017,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2017,FLAGS,PRCH_HR,-2,Not applicable
+2017,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2017,FLAGS,IMP_HR,-2,Not applicable
+2017,FLAGS,TENURSYS,1,Has tenure system
+2017,FLAGS,TENURSYS,2,No tenure system
+2017,FLAGS,TENURSYS,-1,Not reported
+2017,FLAGS,TENURSYS,-2,Not applicable
+2017,FLAGS,STAT_EAP,1,Respondent
+2017,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2017,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2017,FLAGS,STAT_EAP,-2,Not applicable
+2017,FLAGS,STAT_EAP,-9,Not active
+2017,FLAGS,STAT_EF,1,Respondent
+2017,FLAGS,STAT_EF,2,Partial respondent imputed
+2017,FLAGS,STAT_EF,4,Nonrespondent imputed
+2017,FLAGS,STAT_EF,8,"Nonrespondent hurricane-related problems, imputed"
+2017,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2017,FLAGS,STAT_EF,-2,Not applicable
+2017,FLAGS,STAT_EF,-9,Not active
+2017,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2017,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2017,FLAGS,PRCH_EF,-2,Not applicable
+2017,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2017,FLAGS,IMP_EF,-2,Not applicable
+2017,FLAGS,STAT_F,1,Respondent
+2017,FLAGS,STAT_F,2,Partial respondent imputed
+2017,FLAGS,STAT_F,4,Nonrespondent imputed
+2017,FLAGS,STAT_F,8,"Nonrespondent hurricane-related problems, imputed"
+2017,FLAGS,STAT_F,5,Nonrespondent not imputed
+2017,FLAGS,STAT_F,-2,Not applicable
+2017,FLAGS,STAT_F,-9,Not active
+2017,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2017,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2017,FLAGS,PRCH_F,3,Partial child record - reports revenues and expenses. Assets/liabilities are reported with parent campus
+2017,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes branch campuses. Assets/liabilties reported with parent
+2017,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2017,FLAGS,PRCH_F,-2,Not applicable
+2017,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2017,FLAGS,IMP_F,5,Ratio adjustment
+2017,FLAGS,IMP_F,-2,Not applicable
+2017,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2017,FLAGS,FORM_F,2,FASB Reporting Standards
+2017,FLAGS,FORM_F,3,Private for-profit institutions
+2017,FLAGS,FORM_F,-2,Not applicable
+2017,EAP,EAPCAT,21000,"Instructional staff, total"
+2017,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2017,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2017,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2017,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2017,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2017,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2017,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2017,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2017,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2017,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2017,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2017,EAP,X...,A,Not applicable
+2017,EAP,X...,B,Institution left item blank
+2017,EAP,X...,C,Analyst corrected reported value
+2017,EAP,X...,D,Do not know
+2017,EAP,X...,G,Data generated from other data values
+2017,EAP,X...,H,Value not derived - data not usable
+2017,EAP,X...,J,Logical imputation
+2017,EAP,X...,K,Ratio adjustment
+2017,EAP,X...,L,Imputed using the Group Median procedure
+2017,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2017,EAP,X...,P,Imputed using Carry Forward procedure
+2017,EAP,X...,R,Reported
+2017,EAP,X...,Z,Implied zero;
+2017,SIS,FACSTAT,0,All full-time instructional staff
+2017,SIS,FACSTAT,10,"With faculty status, total"
+2017,SIS,FACSTAT,20,"With faculty status, tenured"
+2017,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2017,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2017,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2017,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2017,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2017,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2017,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2017,SIS,FACSTAT,50,Without faculty status
+2017,SIS,X...,A,Not applicable
+2017,SIS,X...,B,Institution left item blank
+2017,SIS,X...,C,Analyst corrected reported value
+2017,SIS,X...,D,Do not know
+2017,SIS,X...,G,Data generated from other data values
+2017,SIS,X...,H,Value not derived - data not usable
+2017,SIS,X...,J,Logical imputation
+2017,SIS,X...,K,Ratio adjustment
+2017,SIS,X...,L,Imputed using the Group Median procedure
+2017,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2017,SIS,X...,P,Imputed using Carry Forward procedure
+2017,SIS,X...,R,Reported
+2017,SIS,X...,Z,Implied zero;
+2017,EF,EFALEVEL,1,All students total
+2017,EF,EFALEVEL,21,Full-time students total
+2017,EF,X...,A,Not applicable
+2017,EF,X...,B,Institution left item blank
+2017,EF,X...,C,Analyst corrected reported value
+2017,EF,X...,D,Do not know
+2017,EF,X...,G,Data generated from other data values
+2017,EF,X...,H,Value not derived - data not usable
+2017,EF,X...,J,Logical imputation
+2017,EF,X...,K,Ratio adjustment
+2017,EF,X...,L,Imputed using the Group Median procedure
+2017,EF,X...,N,Imputed using Nearest Neighbor procedure
+2017,EF,X...,P,Imputed using Carry Forward procedure
+2017,EF,X...,R,Reported
+2017,EF,X...,Z,Implied zero;
+2017,F1A,X...,A,Not applicable
+2017,F1A,X...,B,Institution left item blank
+2017,F1A,X...,C,Analyst corrected reported value
+2017,F1A,X...,D,Do not know
+2017,F1A,X...,G,Data generated from other data values
+2017,F1A,X...,H,Value not derived - data not usable
+2017,F1A,X...,J,Logical imputation
+2017,F1A,X...,K,Ratio adjustment
+2017,F1A,X...,L,Imputed using the Group Median procedure
+2017,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2017,F1A,X...,P,Imputed using Carry Forward procedure
+2017,F1A,X...,R,Reported
+2017,F1A,X...,Z,Implied zero;
+2017,F2,X...,A,Not applicable
+2017,F2,X...,B,Institution left item blank
+2017,F2,X...,C,Analyst corrected reported value
+2017,F2,X...,D,Do not know
+2017,F2,X...,G,Data generated from other data values
+2017,F2,X...,H,Value not derived - data not usable
+2017,F2,X...,J,Logical imputation
+2017,F2,X...,K,Ratio adjustment
+2017,F2,X...,L,Imputed using the Group Median procedure
+2017,F2,X...,N,Imputed using Nearest Neighbor procedure
+2017,F2,X...,P,Imputed using Carry Forward procedure
+2017,F2,X...,R,Reported
+2017,F2,X...,Z,Implied zero;
+2018,HD,STABBR,AL,Alabama
+2018,HD,STABBR,AK,Alaska
+2018,HD,STABBR,AZ,Arizona
+2018,HD,STABBR,AR,Arkansas
+2018,HD,STABBR,CA,California
+2018,HD,STABBR,CO,Colorado
+2018,HD,STABBR,CT,Connecticut
+2018,HD,STABBR,DE,Delaware
+2018,HD,STABBR,DC,District of Columbia
+2018,HD,STABBR,FL,Florida
+2018,HD,STABBR,GA,Georgia
+2018,HD,STABBR,HI,Hawaii
+2018,HD,STABBR,ID,Idaho
+2018,HD,STABBR,IL,Illinois
+2018,HD,STABBR,IN,Indiana
+2018,HD,STABBR,IA,Iowa
+2018,HD,STABBR,KS,Kansas
+2018,HD,STABBR,KY,Kentucky
+2018,HD,STABBR,LA,Louisiana
+2018,HD,STABBR,ME,Maine
+2018,HD,STABBR,MD,Maryland
+2018,HD,STABBR,MA,Massachusetts
+2018,HD,STABBR,MI,Michigan
+2018,HD,STABBR,MN,Minnesota
+2018,HD,STABBR,MS,Mississippi
+2018,HD,STABBR,MO,Missouri
+2018,HD,STABBR,MT,Montana
+2018,HD,STABBR,NE,Nebraska
+2018,HD,STABBR,NV,Nevada
+2018,HD,STABBR,NH,New Hampshire
+2018,HD,STABBR,NJ,New Jersey
+2018,HD,STABBR,NM,New Mexico
+2018,HD,STABBR,NY,New York
+2018,HD,STABBR,NC,North Carolina
+2018,HD,STABBR,ND,North Dakota
+2018,HD,STABBR,OH,Ohio
+2018,HD,STABBR,OK,Oklahoma
+2018,HD,STABBR,OR,Oregon
+2018,HD,STABBR,PA,Pennsylvania
+2018,HD,STABBR,RI,Rhode Island
+2018,HD,STABBR,SC,South Carolina
+2018,HD,STABBR,SD,South Dakota
+2018,HD,STABBR,TN,Tennessee
+2018,HD,STABBR,TX,Texas
+2018,HD,STABBR,UT,Utah
+2018,HD,STABBR,VT,Vermont
+2018,HD,STABBR,VA,Virginia
+2018,HD,STABBR,WA,Washington
+2018,HD,STABBR,WV,West Virginia
+2018,HD,STABBR,WI,Wisconsin
+2018,HD,STABBR,WY,Wyoming
+2018,HD,STABBR,AS,American Samoa
+2018,HD,STABBR,FM,Federated States of Micronesia
+2018,HD,STABBR,GU,Guam
+2018,HD,STABBR,MH,Marshall Islands
+2018,HD,STABBR,MP,Northern Marianas
+2018,HD,STABBR,PW,Palau
+2018,HD,STABBR,PR,Puerto Rico
+2018,HD,STABBR,VI,Virgin Islands
+2018,HD,OBEREG,0,US Service schools
+2018,HD,OBEREG,1,New England CT ME MA NH RI VT
+2018,HD,OBEREG,2,Mid East DE DC MD NJ NY PA
+2018,HD,OBEREG,3,Great Lakes IL IN MI OH WI
+2018,HD,OBEREG,4,Plains IA KS MN MO NE ND SD
+2018,HD,OBEREG,5,Southeast AL AR FL GA KY LA MS NC SC TN VA WV
+2018,HD,OBEREG,6,Southwest AZ NM OK TX
+2018,HD,OBEREG,7,Rocky Mountains CO ID MT UT WY
+2018,HD,OBEREG,8,Far West AK CA HI NV OR WA
+2018,HD,OBEREG,9,Outlying areas AS FM GU MH MP PR PW VI
+2018,HD,SECTOR,0,Administrative Unit
+2018,HD,SECTOR,1,"Public, 4-year or above"
+2018,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2018,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2018,HD,SECTOR,4,"Public, 2-year"
+2018,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2018,HD,SECTOR,6,"Private for-profit, 2-year"
+2018,HD,SECTOR,7,"Public, less-than 2-year"
+2018,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2018,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2018,HD,SECTOR,99,Sector unknown (not active)
+2018,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2018,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2018,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2018,HD,HDEGOFR1,14,Doctor's degree - other
+2018,HD,HDEGOFR1,20,Master's degree
+2018,HD,HDEGOFR1,30,Bachelor's degree
+2018,HD,HDEGOFR1,40,Associate's degree
+2018,HD,HDEGOFR1,0,Non-degree granting
+2018,HD,HDEGOFR1,-3,{Not available}
+2018,HD,DEGGRANT,1,Degree-granting
+2018,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2018,HD,DEGGRANT,-3,{Not available}
+2018,HD,MEDICAL,1,Yes
+2018,HD,MEDICAL,2,No
+2018,HD,MEDICAL,-1,Not reported
+2018,HD,MEDICAL,-2,Not applicable
+2018,HD,LOCALE,11,City: Large
+2018,HD,LOCALE,12,City: Midsize
+2018,HD,LOCALE,13,City: Small
+2018,HD,LOCALE,21,Suburb: Large
+2018,HD,LOCALE,22,Suburb: Midsize
+2018,HD,LOCALE,23,Suburb: Small
+2018,HD,LOCALE,31,Town: Fringe
+2018,HD,LOCALE,32,Town: Distant
+2018,HD,LOCALE,33,Town: Remote
+2018,HD,LOCALE,41,Rural: Fringe
+2018,HD,LOCALE,42,Rural: Distant
+2018,HD,LOCALE,43,Rural: Remote
+2018,HD,LOCALE,-3,{Not available}
+2018,HD,CYACTIVE,1,Yes
+2018,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2018,HD,PSET4FLG,1,Title IV postsecondary institution
+2018,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2018,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2018,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2018,HD,PSET4FLG,9,Institution is not active in current universe
+2018,IC,CALSYS,1,Semester
+2018,IC,CALSYS,2,Quarter
+2018,IC,CALSYS,3,Trimester
+2018,IC,CALSYS,4,Four-one-four plan
+2018,IC,CALSYS,5,Other academic year
+2018,IC,CALSYS,6,Differs by program
+2018,IC,CALSYS,7,Continuous
+2018,IC,CALSYS,-2,Not applicable
+2018,FLAGS,STAT_HR,1,Respondent
+2018,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2018,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2018,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2018,FLAGS,STAT_HR,-2,Not applicable
+2018,FLAGS,STAT_HR,-9,Not active
+2018,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2018,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2018,FLAGS,PRCH_HR,-2,Not applicable
+2018,FLAGS,IMP_HR,1,Carry foreward (CF)
+2018,FLAGS,IMP_HR,-2,Not applicable
+2018,FLAGS,TENURSYS,1,Has tenure system
+2018,FLAGS,TENURSYS,2,No tenure system
+2018,FLAGS,TENURSYS,-1,Not reported
+2018,FLAGS,TENURSYS,-2,Not applicable
+2018,FLAGS,STAT_EAP,1,Respondent
+2018,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2018,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2018,FLAGS,STAT_EAP,-2,Not applicable
+2018,FLAGS,STAT_EAP,-9,Not active
+2018,FLAGS,STAT_EF,1,Respondent
+2018,FLAGS,STAT_EF,2,Partial respondent imputed
+2018,FLAGS,STAT_EF,4,Nonrespondent imputed
+2018,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2018,FLAGS,STAT_EF,-2,Not applicable
+2018,FLAGS,STAT_EF,-9,Not active
+2018,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2018,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2018,FLAGS,PRCH_EF,-2,Not applicable
+2018,FLAGS,IMP_EF,1,Carry foreward (CF)
+2018,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2018,FLAGS,IMP_EF,-2,Not applicable
+2018,FLAGS,STAT_F,1,Respondent
+2018,FLAGS,STAT_F,4,Nonrespondent imputed
+2018,FLAGS,STAT_F,5,Nonrespondent not imputed
+2018,FLAGS,STAT_F,-2,Not applicable
+2018,FLAGS,STAT_F,-9,Not active
+2018,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2018,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2018,FLAGS,PRCH_F,3,Partial child record - reports partial data and other data reported with parent campus
+2018,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes data from other branch campuses. Assets/liabilties reported with parent
+2018,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2018,FLAGS,PRCH_F,-2,Not applicable
+2018,FLAGS,IMP_F,1,Carry foreward (CF)
+2018,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2018,FLAGS,IMP_F,-2,Not applicable
+2018,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2018,FLAGS,FORM_F,2,FASB Reporting Standards
+2018,FLAGS,FORM_F,3,Private for-profit institutions
+2018,FLAGS,FORM_F,-2,Not applicable
+2018,EAP,EAPCAT,21000,"Instructional staff, total"
+2018,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2018,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2018,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2018,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2018,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2018,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2018,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2018,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2018,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2018,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2018,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2018,EAP,X...,A,Not applicable
+2018,EAP,X...,B,Institution left item blank
+2018,EAP,X...,C,Analyst corrected reported value
+2018,EAP,X...,D,Do not know
+2018,EAP,X...,G,Data generated from other data values
+2018,EAP,X...,H,Value not derived - data not usable
+2018,EAP,X...,J,Logical imputation
+2018,EAP,X...,K,Ratio adjustment
+2018,EAP,X...,L,Imputed using the Group Median procedure
+2018,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2018,EAP,X...,P,Imputed using Carry Forward procedure
+2018,EAP,X...,R,Reported
+2018,EAP,X...,Z,Implied zero;
+2018,SIS,FACSTAT,0,All full-time instructional staff
+2018,SIS,FACSTAT,10,"With faculty status, total"
+2018,SIS,FACSTAT,20,"With faculty status, tenured"
+2018,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2018,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2018,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2018,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2018,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2018,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2018,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2018,SIS,FACSTAT,50,Without faculty status
+2018,SIS,X...,A,Not applicable
+2018,SIS,X...,B,Institution left item blank
+2018,SIS,X...,C,Analyst corrected reported value
+2018,SIS,X...,D,Do not know
+2018,SIS,X...,G,Data generated from other data values
+2018,SIS,X...,H,Value not derived - data not usable
+2018,SIS,X...,J,Logical imputation
+2018,SIS,X...,K,Ratio adjustment
+2018,SIS,X...,L,Imputed using the Group Median procedure
+2018,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2018,SIS,X...,P,Imputed using Carry Forward procedure
+2018,SIS,X...,R,Reported
+2018,SIS,X...,Z,Implied zero;
+2018,EF,EFALEVEL,1,All students total
+2018,EF,EFALEVEL,21,Full-time students total
+2018,EF,X...,A,Not applicable
+2018,EF,X...,B,Institution left item blank
+2018,EF,X...,C,Analyst corrected reported value
+2018,EF,X...,D,Do not know
+2018,EF,X...,G,Data generated from other data values
+2018,EF,X...,H,Value not derived - data not usable
+2018,EF,X...,J,Logical imputation
+2018,EF,X...,K,Ratio adjustment
+2018,EF,X...,L,Imputed using the Group Median procedure
+2018,EF,X...,N,Imputed using Nearest Neighbor procedure
+2018,EF,X...,P,Imputed using Carry Forward procedure
+2018,EF,X...,R,Reported
+2018,EF,X...,Z,Implied zero;
+2018,F1A,X...,A,Not applicable
+2018,F1A,X...,B,Institution left item blank
+2018,F1A,X...,C,Analyst corrected reported value
+2018,F1A,X...,D,Do not know
+2018,F1A,X...,G,Data generated from other data values
+2018,F1A,X...,H,Value not derived - data not usable
+2018,F1A,X...,J,Logical imputation
+2018,F1A,X...,K,Ratio adjustment
+2018,F1A,X...,L,Imputed using the Group Median procedure
+2018,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2018,F1A,X...,P,Imputed using Carry Forward procedure
+2018,F1A,X...,R,Reported
+2018,F1A,X...,Z,Implied zero;
+2018,F2,X...,A,Not applicable
+2018,F2,X...,B,Institution left item blank
+2018,F2,X...,C,Analyst corrected reported value
+2018,F2,X...,D,Do not know
+2018,F2,X...,G,Data generated from other data values
+2018,F2,X...,H,Value not derived - data not usable
+2018,F2,X...,J,Logical imputation
+2018,F2,X...,K,Ratio adjustment
+2018,F2,X...,L,Imputed using the Group Median procedure
+2018,F2,X...,N,Imputed using Nearest Neighbor procedure
+2018,F2,X...,P,Imputed using Carry Forward procedure
+2018,F2,X...,R,Reported
+2018,F2,X...,Z,Implied zero;
+2019,HD,STABBR,AL,Alabama
+2019,HD,STABBR,AK,Alaska
+2019,HD,STABBR,AZ,Arizona
+2019,HD,STABBR,AR,Arkansas
+2019,HD,STABBR,CA,California
+2019,HD,STABBR,CO,Colorado
+2019,HD,STABBR,CT,Connecticut
+2019,HD,STABBR,DE,Delaware
+2019,HD,STABBR,DC,District of Columbia
+2019,HD,STABBR,FL,Florida
+2019,HD,STABBR,GA,Georgia
+2019,HD,STABBR,HI,Hawaii
+2019,HD,STABBR,ID,Idaho
+2019,HD,STABBR,IL,Illinois
+2019,HD,STABBR,IN,Indiana
+2019,HD,STABBR,IA,Iowa
+2019,HD,STABBR,KS,Kansas
+2019,HD,STABBR,KY,Kentucky
+2019,HD,STABBR,LA,Louisiana
+2019,HD,STABBR,ME,Maine
+2019,HD,STABBR,MD,Maryland
+2019,HD,STABBR,MA,Massachusetts
+2019,HD,STABBR,MI,Michigan
+2019,HD,STABBR,MN,Minnesota
+2019,HD,STABBR,MS,Mississippi
+2019,HD,STABBR,MO,Missouri
+2019,HD,STABBR,MT,Montana
+2019,HD,STABBR,NE,Nebraska
+2019,HD,STABBR,NV,Nevada
+2019,HD,STABBR,NH,New Hampshire
+2019,HD,STABBR,NJ,New Jersey
+2019,HD,STABBR,NM,New Mexico
+2019,HD,STABBR,NY,New York
+2019,HD,STABBR,NC,North Carolina
+2019,HD,STABBR,ND,North Dakota
+2019,HD,STABBR,OH,Ohio
+2019,HD,STABBR,OK,Oklahoma
+2019,HD,STABBR,OR,Oregon
+2019,HD,STABBR,PA,Pennsylvania
+2019,HD,STABBR,RI,Rhode Island
+2019,HD,STABBR,SC,South Carolina
+2019,HD,STABBR,SD,South Dakota
+2019,HD,STABBR,TN,Tennessee
+2019,HD,STABBR,TX,Texas
+2019,HD,STABBR,UT,Utah
+2019,HD,STABBR,VT,Vermont
+2019,HD,STABBR,VA,Virginia
+2019,HD,STABBR,WA,Washington
+2019,HD,STABBR,WV,West Virginia
+2019,HD,STABBR,WI,Wisconsin
+2019,HD,STABBR,WY,Wyoming
+2019,HD,STABBR,AS,American Samoa
+2019,HD,STABBR,FM,Federated States of Micronesia
+2019,HD,STABBR,GU,Guam
+2019,HD,STABBR,MH,Marshall Islands
+2019,HD,STABBR,MP,Northern Marianas
+2019,HD,STABBR,PW,Palau
+2019,HD,STABBR,PR,Puerto Rico
+2019,HD,STABBR,VI,Virgin Islands
+2019,HD,OBEREG,0,U.S. Service schools
+2019,HD,OBEREG,1,"New England (CT, ME, MA, NH, RI, VT)"
+2019,HD,OBEREG,2,"Mid East (DE, DC, MD, NJ, NY, PA)"
+2019,HD,OBEREG,3,"Great Lakes (IL, IN, MI, OH, WI)"
+2019,HD,OBEREG,4,"Plains (IA, KS, MN, MO, NE, ND, SD)"
+2019,HD,OBEREG,5,"Southeast (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)"
+2019,HD,OBEREG,6,"Southwest (AZ, NM, OK, TX)"
+2019,HD,OBEREG,7,"Rocky Mountains (CO, ID, MT, UT, WY)"
+2019,HD,OBEREG,8,"Far West (AK, CA, HI, NV, OR, WA)"
+2019,HD,OBEREG,9,"Other U.S. jurisdictions (AS, FM, GU, MH, MP, PR, PW, VI)"
+2019,HD,SECTOR,0,Administrative Unit
+2019,HD,SECTOR,1,"Public, 4-year or above"
+2019,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2019,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2019,HD,SECTOR,4,"Public, 2-year"
+2019,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2019,HD,SECTOR,6,"Private for-profit, 2-year"
+2019,HD,SECTOR,7,"Public, less-than 2-year"
+2019,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2019,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2019,HD,SECTOR,99,Sector unknown (not active)
+2019,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2019,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2019,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2019,HD,HDEGOFR1,14,Doctor's degree - other
+2019,HD,HDEGOFR1,20,Master's degree
+2019,HD,HDEGOFR1,30,Bachelor's degree
+2019,HD,HDEGOFR1,40,Associate's degree
+2019,HD,HDEGOFR1,0,Non-degree granting
+2019,HD,HDEGOFR1,-3,{Not available}
+2019,HD,DEGGRANT,1,Degree-granting
+2019,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2019,HD,DEGGRANT,-3,{Not available}
+2019,HD,MEDICAL,1,Yes
+2019,HD,MEDICAL,2,No
+2019,HD,MEDICAL,-1,Not reported
+2019,HD,MEDICAL,-2,Not applicable
+2019,HD,LOCALE,11,City: Large
+2019,HD,LOCALE,12,City: Midsize
+2019,HD,LOCALE,13,City: Small
+2019,HD,LOCALE,21,Suburb: Large
+2019,HD,LOCALE,22,Suburb: Midsize
+2019,HD,LOCALE,23,Suburb: Small
+2019,HD,LOCALE,31,Town: Fringe
+2019,HD,LOCALE,32,Town: Distant
+2019,HD,LOCALE,33,Town: Remote
+2019,HD,LOCALE,41,Rural: Fringe
+2019,HD,LOCALE,42,Rural: Distant
+2019,HD,LOCALE,43,Rural: Remote
+2019,HD,LOCALE,-3,{Not available}
+2019,HD,CYACTIVE,1,Yes
+2019,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2019,HD,PSET4FLG,1,Title IV postsecondary institution
+2019,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2019,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2019,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2019,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2019,HD,PSET4FLG,9,Institution is not active in current universe
+2019,IC,CALSYS,1,Semester
+2019,IC,CALSYS,2,Quarter
+2019,IC,CALSYS,3,Trimester
+2019,IC,CALSYS,4,Four-one-four plan
+2019,IC,CALSYS,5,Other academic year
+2019,IC,CALSYS,6,Differs by program
+2019,IC,CALSYS,7,Continuous
+2019,IC,CALSYS,-2,Not applicable
+2019,FLAGS,STAT_HR,1,Respondent
+2019,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2019,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2019,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2019,FLAGS,STAT_HR,-2,Not applicable
+2019,FLAGS,STAT_HR,-9,Not active
+2019,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2019,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2019,FLAGS,PRCH_HR,-2,Not applicable
+2019,FLAGS,IMP_HR,1,Carry foreward (CF)
+2019,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2019,FLAGS,IMP_HR,-2,Not applicable
+2019,FLAGS,TENURSYS,1,Has tenure system
+2019,FLAGS,TENURSYS,2,No tenure system
+2019,FLAGS,TENURSYS,-1,Not reported
+2019,FLAGS,TENURSYS,-2,Not applicable
+2019,FLAGS,STAT_EAP,1,Respondent
+2019,FLAGS,STAT_EAP,2,"Partial respondent, imputed"
+2019,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2019,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2019,FLAGS,STAT_EAP,-2,Not applicable
+2019,FLAGS,STAT_EAP,-9,Not active
+2019,FLAGS,STAT_EF,1,Respondent
+2019,FLAGS,STAT_EF,2,"Partial respondent, imputed"
+2019,FLAGS,STAT_EF,4,"Nonrespondent, imputed"
+2019,FLAGS,STAT_EF,5,"Nonrespondent, not imputed"
+2019,FLAGS,STAT_EF,-2,Not applicable
+2019,FLAGS,STAT_EF,-9,Not active
+2019,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2019,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2019,FLAGS,PRCH_EF,-2,Not applicable
+2019,FLAGS,IMP_EF,1,Carry foreward (CF)
+2019,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2019,FLAGS,IMP_EF,-2,Not applicable
+2019,FLAGS,STAT_F,1,Respondent
+2019,FLAGS,STAT_F,2,"Partial respondent, imputed"
+2019,FLAGS,STAT_F,4,"Nonrespondent, imputed"
+2019,FLAGS,STAT_F,5,"Nonrespondent, not imputed"
+2019,FLAGS,STAT_F,-2,Not applicable
+2019,FLAGS,STAT_F,-9,Not active
+2019,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2019,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2019,FLAGS,PRCH_F,3,Partial child record - reports revenues/expenses. Assets/liabilties reported with parent
+2019,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes data from other branch campuses. Assets/liabilties reported with parent
+2019,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2019,FLAGS,PRCH_F,-2,Not applicable
+2019,FLAGS,IMP_F,1,Carry foreward (CF)
+2019,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2019,FLAGS,IMP_F,3,Group median (GM)
+2019,FLAGS,IMP_F,-2,Not applicable
+2019,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2019,FLAGS,FORM_F,2,FASB Reporting Standards
+2019,FLAGS,FORM_F,3,Private for-profit institutions
+2019,FLAGS,FORM_F,-2,Not applicable
+2019,EAP,EAPCAT,21000,"Instructional staff, total"
+2019,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2019,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2019,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2019,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2019,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2019,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2019,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2019,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2019,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2019,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2019,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2019,EAP,X...,A,Not applicable
+2019,EAP,X...,B,Institution left item blank
+2019,EAP,X...,C,Analyst corrected reported value
+2019,EAP,X...,D,Do not know
+2019,EAP,X...,G,Data generated from other data values
+2019,EAP,X...,H,Value not derived - data not usable
+2019,EAP,X...,J,Logical imputation
+2019,EAP,X...,K,Ratio adjustment
+2019,EAP,X...,L,Imputed using the Group Median procedure
+2019,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2019,EAP,X...,P,Imputed using Carry Forward procedure
+2019,EAP,X...,R,Reported
+2019,EAP,X...,Z,Implied zero;
+2019,SIS,FACSTAT,0,All full-time instructional staff
+2019,SIS,FACSTAT,10,"With faculty status, total"
+2019,SIS,FACSTAT,20,"With faculty status, tenured"
+2019,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2019,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2019,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2019,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2019,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2019,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2019,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2019,SIS,FACSTAT,50,Without faculty status
+2019,SIS,X...,A,Not applicable
+2019,SIS,X...,B,Institution left item blank
+2019,SIS,X...,C,Analyst corrected reported value
+2019,SIS,X...,D,Do not know
+2019,SIS,X...,G,Data generated from other data values
+2019,SIS,X...,H,Value not derived - data not usable
+2019,SIS,X...,J,Logical imputation
+2019,SIS,X...,K,Ratio adjustment
+2019,SIS,X...,L,Imputed using the Group Median procedure
+2019,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2019,SIS,X...,P,Imputed using Carry Forward procedure
+2019,SIS,X...,R,Reported
+2019,SIS,X...,Z,Implied zero;
+2019,EF,EFALEVEL,1,All students total
+2019,EF,EFALEVEL,21,Full-time students total
+2019,EF,X...,A,Not applicable
+2019,EF,X...,B,Institution left item blank
+2019,EF,X...,C,Analyst corrected reported value
+2019,EF,X...,D,Do not know
+2019,EF,X...,G,Data generated from other data values
+2019,EF,X...,H,Value not derived - data not usable
+2019,EF,X...,J,Logical imputation
+2019,EF,X...,K,Ratio adjustment
+2019,EF,X...,L,Imputed using the Group Median procedure
+2019,EF,X...,N,Imputed using Nearest Neighbor procedure
+2019,EF,X...,P,Imputed using Carry Forward procedure
+2019,EF,X...,R,Reported
+2019,EF,X...,Z,Implied zero;
+2019,F1A,X...,A,Not applicable
+2019,F1A,X...,B,Institution left item blank
+2019,F1A,X...,C,Analyst corrected reported value
+2019,F1A,X...,D,Do not know
+2019,F1A,X...,G,Data generated from other data values
+2019,F1A,X...,H,Value not derived - data not usable
+2019,F1A,X...,J,Logical imputation
+2019,F1A,X...,K,Ratio adjustment
+2019,F1A,X...,L,Imputed using the Group Median procedure
+2019,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2019,F1A,X...,P,Imputed using Carry Forward procedure
+2019,F1A,X...,R,Reported
+2019,F1A,X...,Z,Implied zero;
+2019,F2,X...,A,Not applicable
+2019,F2,X...,B,Institution left item blank
+2019,F2,X...,C,Analyst corrected reported value
+2019,F2,X...,D,Do not know
+2019,F2,X...,G,Data generated from other data values
+2019,F2,X...,H,Value not derived - data not usable
+2019,F2,X...,J,Logical imputation
+2019,F2,X...,K,Ratio adjustment
+2019,F2,X...,L,Imputed using the Group Median procedure
+2019,F2,X...,N,Imputed using Nearest Neighbor procedure
+2019,F2,X...,P,Imputed using Carry Forward procedure
+2019,F2,X...,R,Reported
+2019,F2,X...,Z,Implied zero;
+2020,HD,STABBR,AL,Alabama
+2020,HD,STABBR,AK,Alaska
+2020,HD,STABBR,AZ,Arizona
+2020,HD,STABBR,AR,Arkansas
+2020,HD,STABBR,CA,California
+2020,HD,STABBR,CO,Colorado
+2020,HD,STABBR,CT,Connecticut
+2020,HD,STABBR,DE,Delaware
+2020,HD,STABBR,DC,District of Columbia
+2020,HD,STABBR,FL,Florida
+2020,HD,STABBR,GA,Georgia
+2020,HD,STABBR,HI,Hawaii
+2020,HD,STABBR,ID,Idaho
+2020,HD,STABBR,IL,Illinois
+2020,HD,STABBR,IN,Indiana
+2020,HD,STABBR,IA,Iowa
+2020,HD,STABBR,KS,Kansas
+2020,HD,STABBR,KY,Kentucky
+2020,HD,STABBR,LA,Louisiana
+2020,HD,STABBR,ME,Maine
+2020,HD,STABBR,MD,Maryland
+2020,HD,STABBR,MA,Massachusetts
+2020,HD,STABBR,MI,Michigan
+2020,HD,STABBR,MN,Minnesota
+2020,HD,STABBR,MS,Mississippi
+2020,HD,STABBR,MO,Missouri
+2020,HD,STABBR,MT,Montana
+2020,HD,STABBR,NE,Nebraska
+2020,HD,STABBR,NV,Nevada
+2020,HD,STABBR,NH,New Hampshire
+2020,HD,STABBR,NJ,New Jersey
+2020,HD,STABBR,NM,New Mexico
+2020,HD,STABBR,NY,New York
+2020,HD,STABBR,NC,North Carolina
+2020,HD,STABBR,ND,North Dakota
+2020,HD,STABBR,OH,Ohio
+2020,HD,STABBR,OK,Oklahoma
+2020,HD,STABBR,OR,Oregon
+2020,HD,STABBR,PA,Pennsylvania
+2020,HD,STABBR,RI,Rhode Island
+2020,HD,STABBR,SC,South Carolina
+2020,HD,STABBR,SD,South Dakota
+2020,HD,STABBR,TN,Tennessee
+2020,HD,STABBR,TX,Texas
+2020,HD,STABBR,UT,Utah
+2020,HD,STABBR,VT,Vermont
+2020,HD,STABBR,VA,Virginia
+2020,HD,STABBR,WA,Washington
+2020,HD,STABBR,WV,West Virginia
+2020,HD,STABBR,WI,Wisconsin
+2020,HD,STABBR,WY,Wyoming
+2020,HD,STABBR,AS,American Samoa
+2020,HD,STABBR,FM,Federated States of Micronesia
+2020,HD,STABBR,GU,Guam
+2020,HD,STABBR,MH,Marshall Islands
+2020,HD,STABBR,MP,Northern Marianas
+2020,HD,STABBR,PW,Palau
+2020,HD,STABBR,PR,Puerto Rico
+2020,HD,STABBR,VI,Virgin Islands
+2020,HD,OBEREG,0,U.S. Service schools
+2020,HD,OBEREG,1,"New England (CT, ME, MA, NH, RI, VT)"
+2020,HD,OBEREG,2,"Mid East (DE, DC, MD, NJ, NY, PA)"
+2020,HD,OBEREG,3,"Great Lakes (IL, IN, MI, OH, WI)"
+2020,HD,OBEREG,4,"Plains (IA, KS, MN, MO, NE, ND, SD)"
+2020,HD,OBEREG,5,"Southeast (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)"
+2020,HD,OBEREG,6,"Southwest (AZ, NM, OK, TX)"
+2020,HD,OBEREG,7,"Rocky Mountains (CO, ID, MT, UT, WY)"
+2020,HD,OBEREG,8,"Far West (AK, CA, HI, NV, OR, WA)"
+2020,HD,OBEREG,9,"Other U.S. jurisdictions (AS, FM, GU, MH, MP, PR, PW, VI)"
+2020,HD,SECTOR,0,Administrative Unit
+2020,HD,SECTOR,1,"Public, 4-year or above"
+2020,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2020,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2020,HD,SECTOR,4,"Public, 2-year"
+2020,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2020,HD,SECTOR,6,"Private for-profit, 2-year"
+2020,HD,SECTOR,7,"Public, less-than 2-year"
+2020,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2020,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2020,HD,SECTOR,99,Sector unknown (not active)
+2020,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2020,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2020,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2020,HD,HDEGOFR1,14,Doctor's degree - other
+2020,HD,HDEGOFR1,20,Master's degree
+2020,HD,HDEGOFR1,30,Bachelor's degree
+2020,HD,HDEGOFR1,40,Associate's degree
+2020,HD,HDEGOFR1,0,Non-degree granting
+2020,HD,HDEGOFR1,-3,{Not available}
+2020,HD,DEGGRANT,1,Degree-granting
+2020,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2020,HD,DEGGRANT,-3,{Not available}
+2020,HD,MEDICAL,1,Yes
+2020,HD,MEDICAL,2,No
+2020,HD,MEDICAL,-1,Not reported
+2020,HD,MEDICAL,-2,Not applicable
+2020,HD,LOCALE,11,City: Large
+2020,HD,LOCALE,12,City: Midsize
+2020,HD,LOCALE,13,City: Small
+2020,HD,LOCALE,21,Suburb: Large
+2020,HD,LOCALE,22,Suburb: Midsize
+2020,HD,LOCALE,23,Suburb: Small
+2020,HD,LOCALE,31,Town: Fringe
+2020,HD,LOCALE,32,Town: Distant
+2020,HD,LOCALE,33,Town: Remote
+2020,HD,LOCALE,41,Rural: Fringe
+2020,HD,LOCALE,42,Rural: Distant
+2020,HD,LOCALE,43,Rural: Remote
+2020,HD,LOCALE,-3,{Not available}
+2020,HD,CYACTIVE,1,Yes
+2020,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2020,HD,PSET4FLG,1,Title IV postsecondary institution
+2020,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2020,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2020,HD,PSET4FLG,4,Non-Title IV NOT primarily postsecondary institution
+2020,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2020,HD,PSET4FLG,9,Institution is not active in current universe
+2020,IC,CALSYS,1,Semester
+2020,IC,CALSYS,2,Quarter
+2020,IC,CALSYS,3,Trimester
+2020,IC,CALSYS,4,Four-one-four plan
+2020,IC,CALSYS,5,Other academic year
+2020,IC,CALSYS,6,Differs by program
+2020,IC,CALSYS,7,Continuous
+2020,IC,CALSYS,-2,Not applicable
+2020,FLAGS,STAT_HR,1,Respondent
+2020,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2020,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2020,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2020,FLAGS,STAT_HR,-2,Not applicable
+2020,FLAGS,STAT_HR,-9,Not active
+2020,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2020,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2020,FLAGS,PRCH_HR,-2,Not applicable
+2020,FLAGS,IMP_HR,1,Carry foreward (CF)
+2020,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2020,FLAGS,IMP_HR,-2,Not applicable
+2020,FLAGS,TENURSYS,1,Has tenure system
+2020,FLAGS,TENURSYS,2,No tenure system
+2020,FLAGS,TENURSYS,-1,Not reported
+2020,FLAGS,TENURSYS,-2,Not applicable
+2020,FLAGS,STAT_EAP,1,Respondent
+2020,FLAGS,STAT_EAP,2,"Partial respondent, imputed"
+2020,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2020,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2020,FLAGS,STAT_EAP,-2,Not applicable
+2020,FLAGS,STAT_EAP,-9,Not active
+2020,FLAGS,STAT_EF,1,Respondent
+2020,FLAGS,STAT_EF,2,Partial respondent imputed
+2020,FLAGS,STAT_EF,4,Nonrespondent imputed
+2020,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2020,FLAGS,STAT_EF,-2,Not applicable
+2020,FLAGS,STAT_EF,-9,Not active
+2020,FLAGS,PRCH_EF,-2,Not applicable
+2020,FLAGS,IMP_EF,1,Carry foreward (CF)
+2020,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2020,FLAGS,IMP_EF,-2,Not applicable
+2020,FLAGS,STAT_F,1,Respondent
+2020,FLAGS,STAT_F,4,Nonrespondent imputed
+2020,FLAGS,STAT_F,5,Nonrespondent not imputed
+2020,FLAGS,STAT_F,-2,Not applicable
+2020,FLAGS,STAT_F,-9,Not active
+2020,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2020,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2020,FLAGS,PRCH_F,3,Partial child record - reports revenues/expenses. Assets/liabilties reported with parent
+2020,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes data from other branch campuses. Assets/liabilties reported with parent
+2020,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2020,FLAGS,PRCH_F,-2,Not applicable
+2020,FLAGS,IMP_F,1,Carry foreward (CF)
+2020,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2020,FLAGS,IMP_F,-2,Not applicable
+2020,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2020,FLAGS,FORM_F,2,FASB Reporting Standards
+2020,FLAGS,FORM_F,3,Private for-profit institutions
+2020,FLAGS,FORM_F,-1,Not reported
+2020,FLAGS,FORM_F,-2,Not applicable
+2020,EAP,EAPCAT,21000,"Instructional staff, total"
+2020,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2020,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2020,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2020,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2020,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2020,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2020,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2020,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2020,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2020,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2020,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2020,EAP,X...,A,Not applicable
+2020,EAP,X...,B,Institution left item blank
+2020,EAP,X...,C,Analyst corrected reported value
+2020,EAP,X...,D,Do not know
+2020,EAP,X...,G,Data generated from other data values
+2020,EAP,X...,H,Value not derived - data not usable
+2020,EAP,X...,J,Logical imputation
+2020,EAP,X...,K,Ratio adjustment
+2020,EAP,X...,L,Imputed using the Group Median procedure
+2020,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2020,EAP,X...,P,Imputed using Carry Forward procedure
+2020,EAP,X...,R,Reported
+2020,EAP,X...,Z,Implied zero;
+2020,SIS,FACSTAT,0,All full-time instructional staff
+2020,SIS,FACSTAT,10,"With faculty status, total"
+2020,SIS,FACSTAT,20,"With faculty status, tenured"
+2020,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2020,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2020,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2020,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2020,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2020,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2020,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2020,SIS,FACSTAT,50,Without faculty status
+2020,SIS,X...,A,Not applicable
+2020,SIS,X...,B,Institution left item blank
+2020,SIS,X...,C,Analyst corrected reported value
+2020,SIS,X...,D,Do not know
+2020,SIS,X...,G,Data generated from other data values
+2020,SIS,X...,H,Value not derived - data not usable
+2020,SIS,X...,J,Logical imputation
+2020,SIS,X...,K,Ratio adjustment
+2020,SIS,X...,L,Imputed using the Group Median procedure
+2020,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2020,SIS,X...,P,Imputed using Carry Forward procedure
+2020,SIS,X...,R,Reported
+2020,SIS,X...,Z,Implied zero;
+2020,EF,EFALEVEL,1,All students total
+2020,EF,EFALEVEL,21,Full-time students total
+2020,EF,X...,A,Not applicable
+2020,EF,X...,B,Institution left item blank
+2020,EF,X...,C,Analyst corrected reported value
+2020,EF,X...,D,Do not know
+2020,EF,X...,G,Data generated from other data values
+2020,EF,X...,H,Value not derived - data not usable
+2020,EF,X...,J,Logical imputation
+2020,EF,X...,K,Ratio adjustment
+2020,EF,X...,L,Imputed using the Group Median procedure
+2020,EF,X...,N,Imputed using Nearest Neighbor procedure
+2020,EF,X...,P,Imputed using Carry Forward procedure
+2020,EF,X...,R,Reported
+2020,EF,X...,Z,Implied zero;
+2020,F1A,X...,A,Not applicable
+2020,F1A,X...,B,Institution left item blank
+2020,F1A,X...,C,Analyst corrected reported value
+2020,F1A,X...,D,Do not know
+2020,F1A,X...,G,Data generated from other data values
+2020,F1A,X...,H,Value not derived - data not usable
+2020,F1A,X...,J,Logical imputation
+2020,F1A,X...,K,Ratio adjustment
+2020,F1A,X...,L,Imputed using the Group Median procedure
+2020,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2020,F1A,X...,P,Imputed using Carry Forward procedure
+2020,F1A,X...,R,Reported
+2020,F1A,X...,Z,Implied zero;
+2020,F2,X...,A,Not applicable
+2020,F2,X...,B,Institution left item blank
+2020,F2,X...,C,Analyst corrected reported value
+2020,F2,X...,D,Do not know
+2020,F2,X...,G,Data generated from other data values
+2020,F2,X...,H,Value not derived - data not usable
+2020,F2,X...,J,Logical imputation
+2020,F2,X...,K,Ratio adjustment
+2020,F2,X...,L,Imputed using the Group Median procedure
+2020,F2,X...,N,Imputed using Nearest Neighbor procedure
+2020,F2,X...,P,Imputed using Carry Forward procedure
+2020,F2,X...,R,Reported
+2020,F2,X...,Z,Implied zero;
+2021,HD,STABBR,AL,Alabama
+2021,HD,STABBR,AK,Alaska
+2021,HD,STABBR,AZ,Arizona
+2021,HD,STABBR,AR,Arkansas
+2021,HD,STABBR,CA,California
+2021,HD,STABBR,CO,Colorado
+2021,HD,STABBR,CT,Connecticut
+2021,HD,STABBR,DE,Delaware
+2021,HD,STABBR,DC,District of Columbia
+2021,HD,STABBR,FL,Florida
+2021,HD,STABBR,GA,Georgia
+2021,HD,STABBR,HI,Hawaii
+2021,HD,STABBR,ID,Idaho
+2021,HD,STABBR,IL,Illinois
+2021,HD,STABBR,IN,Indiana
+2021,HD,STABBR,IA,Iowa
+2021,HD,STABBR,KS,Kansas
+2021,HD,STABBR,KY,Kentucky
+2021,HD,STABBR,LA,Louisiana
+2021,HD,STABBR,ME,Maine
+2021,HD,STABBR,MD,Maryland
+2021,HD,STABBR,MA,Massachusetts
+2021,HD,STABBR,MI,Michigan
+2021,HD,STABBR,MN,Minnesota
+2021,HD,STABBR,MS,Mississippi
+2021,HD,STABBR,MO,Missouri
+2021,HD,STABBR,MT,Montana
+2021,HD,STABBR,NE,Nebraska
+2021,HD,STABBR,NV,Nevada
+2021,HD,STABBR,NH,New Hampshire
+2021,HD,STABBR,NJ,New Jersey
+2021,HD,STABBR,NM,New Mexico
+2021,HD,STABBR,NY,New York
+2021,HD,STABBR,NC,North Carolina
+2021,HD,STABBR,ND,North Dakota
+2021,HD,STABBR,OH,Ohio
+2021,HD,STABBR,OK,Oklahoma
+2021,HD,STABBR,OR,Oregon
+2021,HD,STABBR,PA,Pennsylvania
+2021,HD,STABBR,RI,Rhode Island
+2021,HD,STABBR,SC,South Carolina
+2021,HD,STABBR,SD,South Dakota
+2021,HD,STABBR,TN,Tennessee
+2021,HD,STABBR,TX,Texas
+2021,HD,STABBR,UT,Utah
+2021,HD,STABBR,VT,Vermont
+2021,HD,STABBR,VA,Virginia
+2021,HD,STABBR,WA,Washington
+2021,HD,STABBR,WV,West Virginia
+2021,HD,STABBR,WI,Wisconsin
+2021,HD,STABBR,WY,Wyoming
+2021,HD,STABBR,AS,American Samoa
+2021,HD,STABBR,FM,Federated States of Micronesia
+2021,HD,STABBR,GU,Guam
+2021,HD,STABBR,MH,Marshall Islands
+2021,HD,STABBR,MP,Northern Marianas
+2021,HD,STABBR,PW,Palau
+2021,HD,STABBR,PR,Puerto Rico
+2021,HD,STABBR,VI,Virgin Islands
+2021,HD,OBEREG,0,U.S. Service schools
+2021,HD,OBEREG,1,"New England (CT, ME, MA, NH, RI, VT)"
+2021,HD,OBEREG,2,"Mid East (DE, DC, MD, NJ, NY, PA)"
+2021,HD,OBEREG,3,"Great Lakes (IL, IN, MI, OH, WI)"
+2021,HD,OBEREG,4,"Plains (IA, KS, MN, MO, NE, ND, SD)"
+2021,HD,OBEREG,5,"Southeast (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)"
+2021,HD,OBEREG,6,"Southwest (AZ, NM, OK, TX)"
+2021,HD,OBEREG,7,"Rocky Mountains (CO, ID, MT, UT, WY)"
+2021,HD,OBEREG,8,"Far West (AK, CA, HI, NV, OR, WA)"
+2021,HD,OBEREG,9,"Other U.S. jurisdictions (AS, FM, GU, MH, MP, PR, PW, VI)"
+2021,HD,SECTOR,0,Administrative Unit
+2021,HD,SECTOR,1,"Public, 4-year or above"
+2021,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2021,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2021,HD,SECTOR,4,"Public, 2-year"
+2021,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2021,HD,SECTOR,6,"Private for-profit, 2-year"
+2021,HD,SECTOR,7,"Public, less-than 2-year"
+2021,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2021,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2021,HD,SECTOR,99,Sector unknown (not active)
+2021,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2021,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2021,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2021,HD,HDEGOFR1,14,Doctor's degree - other
+2021,HD,HDEGOFR1,20,Master's degree
+2021,HD,HDEGOFR1,30,Bachelor's degree
+2021,HD,HDEGOFR1,40,Associate's degree
+2021,HD,HDEGOFR1,0,Non-degree granting
+2021,HD,HDEGOFR1,-3,{Not available}
+2021,HD,DEGGRANT,1,Degree-granting
+2021,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2021,HD,DEGGRANT,-3,{Not available}
+2021,HD,MEDICAL,1,Yes
+2021,HD,MEDICAL,2,No
+2021,HD,MEDICAL,-1,Not reported
+2021,HD,MEDICAL,-2,Not applicable
+2021,HD,LOCALE,11,City: Large
+2021,HD,LOCALE,12,City: Midsize
+2021,HD,LOCALE,13,City: Small
+2021,HD,LOCALE,21,Suburb: Large
+2021,HD,LOCALE,22,Suburb: Midsize
+2021,HD,LOCALE,23,Suburb: Small
+2021,HD,LOCALE,31,Town: Fringe
+2021,HD,LOCALE,32,Town: Distant
+2021,HD,LOCALE,33,Town: Remote
+2021,HD,LOCALE,41,Rural: Fringe
+2021,HD,LOCALE,42,Rural: Distant
+2021,HD,LOCALE,43,Rural: Remote
+2021,HD,LOCALE,-3,{Not available}
+2021,HD,CYACTIVE,1,Yes
+2021,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2021,HD,PSET4FLG,1,Title IV postsecondary institution
+2021,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2021,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2021,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2021,HD,PSET4FLG,9,Institution is not active in current universe
+2021,IC,CALSYS,1,Semester
+2021,IC,CALSYS,2,Quarter
+2021,IC,CALSYS,3,Trimester
+2021,IC,CALSYS,4,Four-one-four plan
+2021,IC,CALSYS,5,Other academic year
+2021,IC,CALSYS,6,Differs by program
+2021,IC,CALSYS,7,Continuous
+2021,IC,CALSYS,-2,Not applicable
+2021,FLAGS,STAT_HR,1,Respondent
+2021,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2021,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2021,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2021,FLAGS,STAT_HR,-2,Not applicable
+2021,FLAGS,STAT_HR,-9,Not active
+2021,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2021,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2021,FLAGS,PRCH_HR,-2,Not applicable
+2021,FLAGS,IMP_HR,1,Carry foreward (CF)
+2021,FLAGS,IMP_HR,-2,Not applicable
+2021,FLAGS,TENURSYS,1,Has tenure system
+2021,FLAGS,TENURSYS,2,No tenure system
+2021,FLAGS,TENURSYS,-1,Not reported
+2021,FLAGS,TENURSYS,-2,Not applicable
+2021,FLAGS,STAT_EAP,1,Respondent
+2021,FLAGS,STAT_EAP,2,"Partial respondent, imputed"
+2021,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2021,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2021,FLAGS,STAT_EAP,-2,Not applicable
+2021,FLAGS,STAT_EAP,-9,Not active
+2021,FLAGS,STAT_EF,1,Respondent
+2021,FLAGS,STAT_EF,2,Partial respondent imputed
+2021,FLAGS,STAT_EF,4,Nonrespondent imputed
+2021,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2021,FLAGS,STAT_EF,-2,Not applicable
+2021,FLAGS,STAT_EF,-9,Not active
+2021,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2021,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2021,FLAGS,PRCH_EF,-2,Not applicable
+2021,FLAGS,IMP_EF,1,Carry foreward (CF)
+2021,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2021,FLAGS,IMP_EF,-2,Not applicable
+2021,FLAGS,STAT_F,1,Respondent
+2021,FLAGS,STAT_F,2,Partial respondent imputed
+2021,FLAGS,STAT_F,4,Nonrespondent imputed
+2021,FLAGS,STAT_F,5,Nonrespondent not imputed
+2021,FLAGS,STAT_F,-2,Not applicable
+2021,FLAGS,STAT_F,-9,Not active
+2021,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2021,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2021,FLAGS,PRCH_F,3,Partial child record - reports revenues/expenses. Assets/liabilties reported with parent
+2021,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes data from other branch campuses. Assets/liabilties reported with parent
+2021,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2021,FLAGS,PRCH_F,-2,Not applicable
+2021,FLAGS,IMP_F,1,Carry foreward (CF)
+2021,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2021,FLAGS,IMP_F,-2,Not applicable
+2021,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2021,FLAGS,FORM_F,2,FASB Reporting Standards
+2021,FLAGS,FORM_F,3,Private for-profit institutions
+2021,FLAGS,FORM_F,-1,Not reported
+2021,FLAGS,FORM_F,-2,Not applicable
+2021,EAP,EAPCAT,21000,"Instructional staff, total"
+2021,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2021,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2021,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2021,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2021,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2021,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2021,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2021,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2021,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2021,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2021,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2021,EAP,X...,A,Not applicable
+2021,EAP,X...,B,Institution left item blank
+2021,EAP,X...,C,Analyst corrected reported value
+2021,EAP,X...,D,Do not know
+2021,EAP,X...,G,Data generated from other data values
+2021,EAP,X...,H,Value not derived - data not usable
+2021,EAP,X...,J,Logical imputation
+2021,EAP,X...,K,Ratio adjustment
+2021,EAP,X...,L,Imputed using the Group Median procedure
+2021,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2021,EAP,X...,P,Imputed using Carry Forward procedure
+2021,EAP,X...,R,Reported
+2021,EAP,X...,Z,Implied zero;
+2021,SIS,FACSTAT,0,All full-time instructional staff
+2021,SIS,FACSTAT,10,"With faculty status, total"
+2021,SIS,FACSTAT,20,"With faculty status, tenured"
+2021,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2021,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2021,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2021,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2021,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2021,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2021,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2021,SIS,FACSTAT,50,Without faculty status
+2021,SIS,X...,A,Not applicable
+2021,SIS,X...,B,Institution left item blank
+2021,SIS,X...,C,Analyst corrected reported value
+2021,SIS,X...,D,Do not know
+2021,SIS,X...,G,Data generated from other data values
+2021,SIS,X...,H,Value not derived - data not usable
+2021,SIS,X...,J,Logical imputation
+2021,SIS,X...,K,Ratio adjustment
+2021,SIS,X...,L,Imputed using the Group Median procedure
+2021,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2021,SIS,X...,P,Imputed using Carry Forward procedure
+2021,SIS,X...,R,Reported
+2021,SIS,X...,Z,Implied zero;
+2021,EF,EFALEVEL,1,All students total
+2021,EF,EFALEVEL,21,Full-time students total
+2021,EF,X...,A,Not applicable
+2021,EF,X...,B,Institution left item blank
+2021,EF,X...,C,Analyst corrected reported value
+2021,EF,X...,D,Do not know
+2021,EF,X...,G,Data generated from other data values
+2021,EF,X...,H,Value not derived - data not usable
+2021,EF,X...,J,Logical imputation
+2021,EF,X...,K,Ratio adjustment
+2021,EF,X...,L,Imputed using the Group Median procedure
+2021,EF,X...,N,Imputed using Nearest Neighbor procedure
+2021,EF,X...,P,Imputed using Carry Forward procedure
+2021,EF,X...,R,Reported
+2021,EF,X...,Z,Implied zero;
+2021,F1A,X...,A,Not applicable
+2021,F1A,X...,B,Institution left item blank
+2021,F1A,X...,C,Analyst corrected reported value
+2021,F1A,X...,D,Do not know
+2021,F1A,X...,G,Data generated from other data values
+2021,F1A,X...,H,Value not derived - data not usable
+2021,F1A,X...,J,Logical imputation
+2021,F1A,X...,K,Ratio adjustment
+2021,F1A,X...,L,Imputed using the Group Median procedure
+2021,F1A,X...,N,Imputed using Nearest Neighbor procedure
+2021,F1A,X...,P,Imputed using Carry Forward procedure
+2021,F1A,X...,R,Reported
+2021,F1A,X...,Z,Implied zero;
+2021,F2,X...,A,Not applicable
+2021,F2,X...,B,Institution left item blank
+2021,F2,X...,C,Analyst corrected reported value
+2021,F2,X...,D,Do not know
+2021,F2,X...,G,Data generated from other data values
+2021,F2,X...,H,Value not derived - data not usable
+2021,F2,X...,J,Logical imputation
+2021,F2,X...,K,Ratio adjustment
+2021,F2,X...,L,Imputed using the Group Median procedure
+2021,F2,X...,N,Imputed using Nearest Neighbor procedure
+2021,F2,X...,P,Imputed using Carry Forward procedure
+2021,F2,X...,R,Reported
+2021,F2,X...,Z,Implied zero;
+2022,HD,STABBR,AL,Alabama
+2022,HD,STABBR,AK,Alaska
+2022,HD,STABBR,AZ,Arizona
+2022,HD,STABBR,AR,Arkansas
+2022,HD,STABBR,CA,California
+2022,HD,STABBR,CO,Colorado
+2022,HD,STABBR,CT,Connecticut
+2022,HD,STABBR,DE,Delaware
+2022,HD,STABBR,DC,District of Columbia
+2022,HD,STABBR,FL,Florida
+2022,HD,STABBR,GA,Georgia
+2022,HD,STABBR,HI,Hawaii
+2022,HD,STABBR,ID,Idaho
+2022,HD,STABBR,IL,Illinois
+2022,HD,STABBR,IN,Indiana
+2022,HD,STABBR,IA,Iowa
+2022,HD,STABBR,KS,Kansas
+2022,HD,STABBR,KY,Kentucky
+2022,HD,STABBR,LA,Louisiana
+2022,HD,STABBR,ME,Maine
+2022,HD,STABBR,MD,Maryland
+2022,HD,STABBR,MA,Massachusetts
+2022,HD,STABBR,MI,Michigan
+2022,HD,STABBR,MN,Minnesota
+2022,HD,STABBR,MS,Mississippi
+2022,HD,STABBR,MO,Missouri
+2022,HD,STABBR,MT,Montana
+2022,HD,STABBR,NE,Nebraska
+2022,HD,STABBR,NV,Nevada
+2022,HD,STABBR,NH,New Hampshire
+2022,HD,STABBR,NJ,New Jersey
+2022,HD,STABBR,NM,New Mexico
+2022,HD,STABBR,NY,New York
+2022,HD,STABBR,NC,North Carolina
+2022,HD,STABBR,ND,North Dakota
+2022,HD,STABBR,OH,Ohio
+2022,HD,STABBR,OK,Oklahoma
+2022,HD,STABBR,OR,Oregon
+2022,HD,STABBR,PA,Pennsylvania
+2022,HD,STABBR,RI,Rhode Island
+2022,HD,STABBR,SC,South Carolina
+2022,HD,STABBR,SD,South Dakota
+2022,HD,STABBR,TN,Tennessee
+2022,HD,STABBR,TX,Texas
+2022,HD,STABBR,UT,Utah
+2022,HD,STABBR,VT,Vermont
+2022,HD,STABBR,VA,Virginia
+2022,HD,STABBR,WA,Washington
+2022,HD,STABBR,WV,West Virginia
+2022,HD,STABBR,WI,Wisconsin
+2022,HD,STABBR,WY,Wyoming
+2022,HD,STABBR,AS,American Samoa
+2022,HD,STABBR,FM,Federated States of Micronesia
+2022,HD,STABBR,GU,Guam
+2022,HD,STABBR,MH,Marshall Islands
+2022,HD,STABBR,MP,Northern Marianas
+2022,HD,STABBR,PW,Palau
+2022,HD,STABBR,PR,Puerto Rico
+2022,HD,STABBR,VI,Virgin Islands
+2022,HD,OBEREG,0,U.S. Service schools
+2022,HD,OBEREG,1,"New England (CT, ME, MA, NH, RI, VT)"
+2022,HD,OBEREG,2,"Mid East (DE, DC, MD, NJ, NY, PA)"
+2022,HD,OBEREG,3,"Great Lakes (IL, IN, MI, OH, WI)"
+2022,HD,OBEREG,4,"Plains (IA, KS, MN, MO, NE, ND, SD)"
+2022,HD,OBEREG,5,"Southeast (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)"
+2022,HD,OBEREG,6,"Southwest (AZ, NM, OK, TX)"
+2022,HD,OBEREG,7,"Rocky Mountains (CO, ID, MT, UT, WY)"
+2022,HD,OBEREG,8,"Far West (AK, CA, HI, NV, OR, WA)"
+2022,HD,OBEREG,9,"Other U.S. jurisdictions (AS, FM, GU, MH, MP, PR, PW, VI)"
+2022,HD,SECTOR,0,Administrative Unit
+2022,HD,SECTOR,1,"Public, 4-year or above"
+2022,HD,SECTOR,2,"Private not-for-profit, 4-year or above"
+2022,HD,SECTOR,3,"Private for-profit, 4-year or above"
+2022,HD,SECTOR,4,"Public, 2-year"
+2022,HD,SECTOR,5,"Private not-for-profit, 2-year"
+2022,HD,SECTOR,6,"Private for-profit, 2-year"
+2022,HD,SECTOR,7,"Public, less-than 2-year"
+2022,HD,SECTOR,8,"Private not-for-profit, less-than 2-year"
+2022,HD,SECTOR,9,"Private for-profit, less-than 2-year"
+2022,HD,SECTOR,99,Sector unknown (not active)
+2022,HD,HDEGOFR1,11,Doctor's degree - research/scholarship and professional practice
+2022,HD,HDEGOFR1,12,Doctor's degree - research/scholarship
+2022,HD,HDEGOFR1,13,Doctor's degree - professional practice
+2022,HD,HDEGOFR1,14,Doctor's degree - other
+2022,HD,HDEGOFR1,20,Master's degree
+2022,HD,HDEGOFR1,30,Bachelor's degree
+2022,HD,HDEGOFR1,40,Associate's degree
+2022,HD,HDEGOFR1,0,Non-degree granting
+2022,HD,HDEGOFR1,-3,{Not available}
+2022,HD,DEGGRANT,1,Degree-granting
+2022,HD,DEGGRANT,2,"Nondegree-granting, primarily postsecondary"
+2022,HD,DEGGRANT,-3,{Not available}
+2022,HD,MEDICAL,1,Yes
+2022,HD,MEDICAL,2,No
+2022,HD,MEDICAL,-1,Not reported
+2022,HD,MEDICAL,-2,Not applicable
+2022,HD,LOCALE,11,City: Large
+2022,HD,LOCALE,12,City: Midsize
+2022,HD,LOCALE,13,City: Small
+2022,HD,LOCALE,21,Suburb: Large
+2022,HD,LOCALE,22,Suburb: Midsize
+2022,HD,LOCALE,23,Suburb: Small
+2022,HD,LOCALE,31,Town: Fringe
+2022,HD,LOCALE,32,Town: Distant
+2022,HD,LOCALE,33,Town: Remote
+2022,HD,LOCALE,41,Rural: Fringe
+2022,HD,LOCALE,42,Rural: Distant
+2022,HD,LOCALE,43,Rural: Remote
+2022,HD,LOCALE,-3,{Not available}
+2022,HD,CYACTIVE,1,Yes
+2022,HD,CYACTIVE,3,"No, closed, combined, or out-of-scope"
+2022,HD,PSET4FLG,1,Title IV postsecondary institution
+2022,HD,PSET4FLG,2,Non-Title IV postsecondary institution
+2022,HD,PSET4FLG,3,Title IV NOT primarily postsecondary institution
+2022,HD,PSET4FLG,6,Non-Title IV postsecondary institution that is NOT open to the public
+2022,HD,PSET4FLG,9,Institution is not active in current universe
+2022,IC,CALSYS,1,Semester
+2022,IC,CALSYS,2,Quarter
+2022,IC,CALSYS,3,Trimester
+2022,IC,CALSYS,4,Four-one-four plan
+2022,IC,CALSYS,5,Other academic year
+2022,IC,CALSYS,6,Differs by program
+2022,IC,CALSYS,7,Continuous
+2022,IC,CALSYS,-2,Not applicable
+2022,FLAGS,STAT_HR,1,Respondent
+2022,FLAGS,STAT_HR,2,"Partial respondent, imputed"
+2022,FLAGS,STAT_HR,4,"Nonrespondent, imputed"
+2022,FLAGS,STAT_HR,5,"Nonrespondent, not imputed"
+2022,FLAGS,STAT_HR,-2,Not applicable
+2022,FLAGS,STAT_HR,-9,Not active
+2022,FLAGS,PRCH_HR,1,Parent record includes data from child campuses
+2022,FLAGS,PRCH_HR,2,Child record - all data reported with parent campus
+2022,FLAGS,PRCH_HR,-2,Not applicable
+2022,FLAGS,IMP_HR,1,Carry foreward (CF)
+2022,FLAGS,IMP_HR,2,Nearest neighbor (NN)
+2022,FLAGS,IMP_HR,-2,Not applicable
+2022,FLAGS,TENURSYS,1,Has tenure system
+2022,FLAGS,TENURSYS,2,No tenure system
+2022,FLAGS,TENURSYS,-1,Not reported
+2022,FLAGS,TENURSYS,-2,Not applicable
+2022,FLAGS,STAT_EAP,1,Respondent
+2022,FLAGS,STAT_EAP,2,"Partial respondent, imputed"
+2022,FLAGS,STAT_EAP,4,"Nonrespondent, imputed"
+2022,FLAGS,STAT_EAP,5,"Nonrespondent, not imputed"
+2022,FLAGS,STAT_EAP,-2,Not applicable
+2022,FLAGS,STAT_EAP,-9,Not active
+2022,FLAGS,STAT_EF,1,Respondent
+2022,FLAGS,STAT_EF,2,Partial respondent imputed
+2022,FLAGS,STAT_EF,4,Nonrespondent imputed
+2022,FLAGS,STAT_EF,5,Nonrespondent not imputed
+2022,FLAGS,STAT_EF,-2,Not applicable
+2022,FLAGS,STAT_EF,-9,Not active
+2022,FLAGS,PRCH_EF,1,Parent record includes data from child campuses
+2022,FLAGS,PRCH_EF,2,Child record - data reported with parent campus
+2022,FLAGS,PRCH_EF,-2,Not applicable
+2022,FLAGS,IMP_EF,1,Carry foreward (CF)
+2022,FLAGS,IMP_EF,2,Nearest neighbor (NN)
+2022,FLAGS,IMP_EF,-2,Not applicable
+2022,FLAGS,STAT_F,1,Respondent
+2022,FLAGS,STAT_F,2,Partial respondent imputed
+2022,FLAGS,STAT_F,4,Nonrespondent imputed
+2022,FLAGS,STAT_F,5,Nonrespondent not imputed
+2022,FLAGS,STAT_F,-2,Not applicable
+2022,FLAGS,STAT_F,-9,Not active
+2022,FLAGS,PRCH_F,1,Parent record - includes data from branch campuses
+2022,FLAGS,PRCH_F,2,Child record - data reported with parent campus
+2022,FLAGS,PRCH_F,3,Partial child record - reports revenues/expenses. Assets/liabilties reported with parent
+2022,FLAGS,PRCH_F,6,Partial parent/child record - reports revenues/expenses that also includes data from other branch campuses. Assets/liabilties reported with parent
+2022,FLAGS,PRCH_F,5,Child record - reports partial data but other data is included with entity that is not a postsecondary institution
+2022,FLAGS,PRCH_F,-2,Not applicable
+2022,FLAGS,IMP_F,1,Carry foreward (CF)
+2022,FLAGS,IMP_F,2,Nearest neighbor (NN)
+2022,FLAGS,IMP_F,-2,Not applicable
+2022,FLAGS,FORM_F,4,GASB Reporting Standards 34/35
+2022,FLAGS,FORM_F,2,FASB Reporting Standards
+2022,FLAGS,FORM_F,3,Private for-profit institutions
+2022,FLAGS,FORM_F,-1,Not reported
+2022,FLAGS,FORM_F,-2,Not applicable
+2022,EAP,EAPCAT,21000,"Instructional staff, total"
+2022,EAP,EAPCAT,21010,"Instructional staff, With faculty status"
+2022,EAP,EAPCAT,21020,"Instructional staff, Tenured"
+2022,EAP,EAPCAT,21030,"Instructional staff, On Tenure Track"
+2022,EAP,EAPCAT,21040,"Instructional staff, Not on Tenure Track/No Tenure system"
+2022,EAP,EAPCAT,21042,"Instructional staff, Annual contract"
+2022,EAP,EAPCAT,21043,"Instructional staff, Less-than-annual contract"
+2022,EAP,EAPCAT,21041,"Instructional staff, Multi-year and indefinite contract"
+2022,EAP,EAPCAT,21044,"Instructional staff, Multi-year contract"
+2022,EAP,EAPCAT,21045,"Instructional staff, Indefinite contract"
+2022,EAP,EAPCAT,21050,"Instructional staff, Without faculty status"
+2022,EAP,EAPCAT,21060,"Instructional staff, Faculty/tenure status not applicable, nondegree-granting institutions"
+2022,EAP,X...,A,Not applicable
+2022,EAP,X...,B,Institution left item blank
+2022,EAP,X...,C,Analyst corrected reported value
+2022,EAP,X...,D,Do not know
+2022,EAP,X...,G,Data generated from other data values
+2022,EAP,X...,H,Value not derived - data not usable
+2022,EAP,X...,J,Logical imputation
+2022,EAP,X...,K,Ratio adjustment
+2022,EAP,X...,L,Imputed using the Group Median procedure
+2022,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2022,EAP,X...,P,Imputed using Carry Forward procedure
+2022,EAP,X...,R,Reported
+2022,EAP,X...,Z,Implied zero;
+2022,SIS,FACSTAT,0,All full-time instructional staff
+2022,SIS,FACSTAT,10,"With faculty status, total"
+2022,SIS,FACSTAT,20,"With faculty status, tenured"
+2022,SIS,FACSTAT,30,"With faculty status, on tenure track"
+2022,SIS,FACSTAT,40,"With faculty status not on tenure track/No tenure system, total"
+2022,SIS,FACSTAT,41,"With faculty status not on tenure track/No tenure system, multi-year and indefinite contracts"
+2022,SIS,FACSTAT,44,"With faculty status not on tenure track/No tenure system, multi-year contract"
+2022,SIS,FACSTAT,45,"With faculty status not on tenure track/No tenure system, indefinite contract"
+2022,SIS,FACSTAT,42,"With faculty status not on tenure track/No tenure system, annual contract"
+2022,SIS,FACSTAT,43,"With faculty status not on tenure track/No tenure system, less-than-annual contract"
+2022,SIS,FACSTAT,50,Without faculty status
+2022,SIS,X...,A,Not applicable
+2022,SIS,X...,B,Institution left item blank
+2022,SIS,X...,C,Analyst corrected reported value
+2022,SIS,X...,D,Do not know
+2022,SIS,X...,G,Data generated from other data values
+2022,SIS,X...,H,Value not derived - data not usable
+2022,SIS,X...,J,Logical imputation
+2022,SIS,X...,K,Ratio adjustment
+2022,SIS,X...,L,Imputed using the Group Median procedure
+2022,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2022,SIS,X...,P,Imputed using Carry Forward procedure
+2022,SIS,X...,R,Reported
+2022,SIS,X...,Z,Implied zero;
+2022,EF,EFALEVEL,1,All students total
+2022,EF,EFALEVEL,21,Full-time students total
+2022,EF,X...,A,Not applicable
+2022,EF,X...,B,Institution left item blank
+2022,EF,X...,C,Analyst corrected reported value
+2022,EF,X...,D,Do not know
+2022,EF,X...,G,Data generated from other data values
+2022,EF,X...,H,Value not derived - data not usable
+2022,EF,X...,J,Logical imputation
+2022,EF,X...,K,Ratio adjustment
+2022,EF,X...,L,Imputed using the Group Median procedure
+2022,EF,X...,N,Imputed using Nearest Neighbor procedure
+2022,EF,X...,P,Imputed using Carry Forward procedure
+2022,EF,X...,R,Reported
+2022,EF,X...,Z,Implied zero;
+2023,IC,X...,A,Not applicable
+2023,IC,X...,B,Institution left item blank
+2023,IC,X...,C,Analyst corrected reported value
+2023,IC,X...,D,Do not know
+2023,IC,X...,G,Data generated from other data values
+2023,IC,X...,H,Value not derived - data not usable
+2023,IC,X...,J,Logical imputation
+2023,IC,X...,K,Ratio adjustment
+2023,IC,X...,L,Imputed using the Group Median procedure
+2023,IC,X...,N,Imputed using Nearest Neighbor procedure
+2023,IC,X...,P,Imputed using Carry Forward procedure
+2023,IC,X...,R,Reported
+2023,IC,X...,Z,Implied zero
+2023,EAP,X...,A,Not applicable
+2023,EAP,X...,B,Institution left item blank
+2023,EAP,X...,C,Analyst corrected reported value
+2023,EAP,X...,D,Do not know
+2023,EAP,X...,G,Data generated from other data values
+2023,EAP,X...,H,Value not derived - data not usable
+2023,EAP,X...,J,Logical imputation
+2023,EAP,X...,K,Ratio adjustment
+2023,EAP,X...,L,Imputed using the Group Median procedure
+2023,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2023,EAP,X...,P,Imputed using Carry Forward procedure
+2023,EAP,X...,R,Reported
+2023,EAP,X...,Z,Implied zero
+2023,SIS,X...,A,Not applicable
+2023,SIS,X...,B,Institution left item blank
+2023,SIS,X...,C,Analyst corrected reported value
+2023,SIS,X...,D,Do not know
+2023,SIS,X...,G,Data generated from other data values
+2023,SIS,X...,H,Value not derived - data not usable
+2023,SIS,X...,J,Logical imputation
+2023,SIS,X...,K,Ratio adjustment
+2023,SIS,X...,L,Imputed using the Group Median procedure
+2023,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2023,SIS,X...,P,Imputed using Carry Forward procedure
+2023,SIS,X...,R,Reported
+2023,SIS,X...,Z,Implied zero
+2023,EF,X...,A,Not applicable
+2023,EF,X...,B,Institution left item blank
+2023,EF,X...,C,Analyst corrected reported value
+2023,EF,X...,D,Do not know
+2023,EF,X...,G,Data generated from other data values
+2023,EF,X...,H,Value not derived - data not usable
+2023,EF,X...,J,Logical imputation
+2023,EF,X...,K,Ratio adjustment
+2023,EF,X...,L,Imputed using the Group Median procedure
+2023,EF,X...,N,Imputed using Nearest Neighbor procedure
+2023,EF,X...,P,Imputed using Carry Forward procedure
+2023,EF,X...,R,Reported
+2023,EF,X...,Z,Implied zero
+2024,IC,X...,A,Not applicable
+2024,IC,X...,B,Institution left item blank
+2024,IC,X...,C,Analyst corrected reported value
+2024,IC,X...,D,Do not know
+2024,IC,X...,G,Data generated from other data values
+2024,IC,X...,H,Value not derived - data not usable
+2024,IC,X...,J,Logical imputation
+2024,IC,X...,K,Ratio adjustment
+2024,IC,X...,L,Imputed using the Group Median procedure
+2024,IC,X...,N,Imputed using Nearest Neighbor procedure
+2024,IC,X...,P,Imputed using Carry Forward procedure
+2024,IC,X...,R,Reported
+2024,IC,X...,Z,Implied zero
+2024,EAP,X...,A,Not applicable
+2024,EAP,X...,B,Institution left item blank
+2024,EAP,X...,C,Analyst corrected reported value
+2024,EAP,X...,D,Do not know
+2024,EAP,X...,G,Data generated from other data values
+2024,EAP,X...,H,Value not derived - data not usable
+2024,EAP,X...,J,Logical imputation
+2024,EAP,X...,K,Ratio adjustment
+2024,EAP,X...,L,Imputed using the Group Median procedure
+2024,EAP,X...,N,Imputed using Nearest Neighbor procedure
+2024,EAP,X...,P,Imputed using Carry Forward procedure
+2024,EAP,X...,R,Reported
+2024,EAP,X...,Z,Implied zero
+2024,SIS,X...,A,Not applicable
+2024,SIS,X...,B,Institution left item blank
+2024,SIS,X...,C,Analyst corrected reported value
+2024,SIS,X...,D,Do not know
+2024,SIS,X...,G,Data generated from other data values
+2024,SIS,X...,H,Value not derived - data not usable
+2024,SIS,X...,J,Logical imputation
+2024,SIS,X...,K,Ratio adjustment
+2024,SIS,X...,L,Imputed using the Group Median procedure
+2024,SIS,X...,N,Imputed using Nearest Neighbor procedure
+2024,SIS,X...,P,Imputed using Carry Forward procedure
+2024,SIS,X...,R,Reported
+2024,SIS,X...,Z,Implied zero
+2024,EF,X...,A,Not applicable
+2024,EF,X...,B,Institution left item blank
+2024,EF,X...,C,Analyst corrected reported value
+2024,EF,X...,D,Do not know
+2024,EF,X...,G,Data generated from other data values
+2024,EF,X...,H,Value not derived - data not usable
+2024,EF,X...,J,Logical imputation
+2024,EF,X...,K,Ratio adjustment
+2024,EF,X...,L,Imputed using the Group Median procedure
+2024,EF,X...,N,Imputed using Nearest Neighbor procedure
+2024,EF,X...,P,Imputed using Carry Forward procedure
+2024,EF,X...,R,Reported
+2024,EF,X...,Z,Implied zero
