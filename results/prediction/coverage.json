@@ -1,0 +1,41 @@
+{
+  "events": 174,
+  "issued": 4678,
+  "schools": 1203,
+  "scored": 4536,
+  "training_overlap": [
+    {
+      "baseline": 2018,
+      "cases_unseen": 3,
+      "issued_seen": 1121,
+      "issued_unseen": 53,
+      "scored_seen": 1096,
+      "scored_unseen": 47
+    },
+    {
+      "baseline": 2019,
+      "cases_unseen": 2,
+      "issued_seen": 1125,
+      "issued_unseen": 49,
+      "scored_seen": 1088,
+      "scored_unseen": 46
+    },
+    {
+      "baseline": 2020,
+      "cases_unseen": 2,
+      "issued_seen": 1130,
+      "issued_unseen": 34,
+      "scored_seen": 1099,
+      "scored_unseen": 33
+    },
+    {
+      "baseline": 2021,
+      "cases_unseen": 7,
+      "issued_seen": 1137,
+      "issued_unseen": 29,
+      "scored_seen": 1098,
+      "scored_unseen": 29
+    }
+  ],
+  "unscorable": 142
+}

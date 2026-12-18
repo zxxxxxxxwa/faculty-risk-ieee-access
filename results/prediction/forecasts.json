@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "C": 0.01,
+    "band": 5.0,
+    "leaf": 30,
+    "blend": 0.25,
+    "seed": 631213
+  },
+  "seed": 631213,
+  "scenarios": {
+    "main": [
+      50,
+      98,
+      "split"
+    ],
+    "merged": [
+      50,
+      98,
+      "merged"
+    ],
+    "enrollment100": [
+      50,
+      100,
+      "split"
+    ],
+    "faculty100": [
+      100,
+      98,
+      "split"
+    ]
+  },
+  "input_sha": "e6ea31806ef14f720ec2b0b6cc750b6e11f52c88298d67e3531ad813bfc2e23f",
+  "training_file_sha": "aca445eb93aa6f89e8a6c285b53bd734900cb90d460e3663e071db0895fa21b5",
+  "issued": {
+    "issued_classic.parquet": "5365a8ebdc36161990006256e2c3f2bf35f359ae0ca8c5b7f35aa0e7a0395733",
+    "issued_enrollment100.parquet": "14213e5ef98bea58233e6e56e4a0e3bb1752c877aa7dfdf861bc4fa9e7a16c7f",
+    "issued_faculty100.parquet": "6ca887e13e9bbc0d93070bd0d6ee90a16a35b071633da7d2fd88591593368a06",
+    "issued_main.parquet": "33a4616ce694d340977a1cbf0c8f8d1cb51c21d2715a12a4f70050ecdfacc72f"
+  }
+}

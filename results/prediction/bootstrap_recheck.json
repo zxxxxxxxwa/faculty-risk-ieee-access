@@ -1,0 +1,7 @@
+{
+  "draws": 100000,
+  "max_absolute_draw_difference": 4.7379634937616544e-17,
+  "max_absolute_score_endpoint_difference": 2.432886791331468e-13,
+  "score_endpoints": 20,
+  "sets": 5
+}
